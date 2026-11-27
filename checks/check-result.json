@@ -1,0 +1,21 @@
+{
+  "version": "V16",
+  "passed": true,
+  "method": "Node VM + DOM harness + application geometry; not a real browser",
+  "meshCheck": {
+    "meshes": 19155,
+    "vertices": 1830675,
+    "bad": []
+  },
+  "checkedIndoorRefrigerantNetworks": 96,
+  "connectionCount": 1644,
+  "wallHostedGasDrops": 40,
+  "inherited": {
+    "recordsBefore": 2860,
+    "recordsAfter": 2860,
+    "waterBefore": 1826,
+    "waterAfter": 1826,
+    "missingIds": []
+  },
+  "portToleranceMM": 0.01
+}

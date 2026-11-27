@@ -1,23 +1,33 @@
-TRỤ SỞ A VƯƠNG – V06 – BẢN TÁCH FILE CHO GITHUB
+TRỤ SỞ A VƯƠNG – V18
+3D · QUẢN LÝ TIẾN ĐỘ XL01 · GIAO DIỆN MỚI
 
-CẤU TRÚC
-index.html       Trang khởi động
-css/style.css    Giao diện
-js/              Mã 3D và dữ liệu danh mục bản vẽ
-images/          Ảnh bản vẽ nguyên chất lượng; không còn nhúng trong HTML
-.nojekyll        Tệp cấu hình phục vụ web tĩnh
+Đang dùng V17:
+1. Giải nén Cap_nhat_V17_len_V18.zip.
+2. Chép toàn bộ nội dung vào đúng thư mục V17, cho phép thay các tệp trùng tên; giữ nguyên cấu trúc css/js/schedule.
+3. Mở index.html. Nếu đang mở trên web, tải lại bằng Ctrl+F5 sau khi cập nhật các tệp.
 
-CÁCH ĐƯA LÊN REPOSITORY
-1. Giải nén gói ZIP này trên máy tính.
-2. Đưa index.html cùng các thư mục css, js, images lên cùng cấp ở thư mục gốc của repository.
-3. Giữ nguyên tên thư mục và tên file. Không chỉ tải riêng index.html.
-4. Nếu đang dùng GitHub Pages ở thư mục khác, đưa toàn bộ các thành phần trên vào cùng thư mục đang phục vụ trang.
-5. Mở lại trang và tải lại để trình duyệt nhận bản mới.
+Dùng bản đầy đủ:
+Giải nén Tru_so_A_Vuong_3D_V18_GitHub.zip vào một thư mục, mở index.html bằng Chrome/Edge. Không cần cài Node hoặc tải thư viện từ Internet. Các tệp riêng lẻ đều dưới 25 MiB để đưa lên GitHub; không tải nguyên ZIP lớn vào kho mã nguồn.
 
-Không tải nguyên file ZIP lên để chạy web. Phải giải nén rồi tải các file và thư mục bên trong.
-Có thể mở index.html trực tiếp trên máy, miễn là giữ đủ các thư mục đi kèm.
-Các đường dẫn là tương đối nên dùng được khi repository nằm dưới một đường dẫn con.
+THANH CHÍNH
+• Mô hình 3D: chọn bộ môn, tầng, lớp, cấu kiện và thiết bị.
+• Tiến độ thi công: bảng XL01 495 ngày tích hợp, có Gantt, kế hoạch gốc/điều chỉnh, cập nhật thực tế, lịch sử và xuất Excel/JSON/HTML.
+• Hồ sơ & bản vẽ: mở trình tra cứu bản vẽ đang có.
 
-PHẠM VI
-Đây là bản tách file của V06, giữ nguyên logic mô hình và tương tác.
-Chưa bổ sung hay thay đổi hình học kiến trúc trong lần đóng gói này.
+TRÊN KHUNG 3D
+• Chú giải: bật/tắt bảng tên và màu của các hệ; mặc định ẩn ở lần đầu để không che mô hình.
+• Nhãn 3D: bật/tắt chữ chú thích tầng/phòng/thiết bị/lớp cấu tạo; mặc định ẩn ở lần đầu. Thông tin cấu kiện vẫn xem được bằng cách chọn trực tiếp.
+• Tự xoay: xoay quanh mục tiêu đang xem; bấm Dừng xoay để dừng. Kéo chuột, thu phóng hoặc dùng đo cũng dừng tự xoay để thao tác thuận tiện. Đổi góc nhìn cố định hoặc Reset dừng xoay.
+
+CÁC NHÓM ĐIỀU KHIỂN
+Bên trái: Công trình (Kiến trúc/Kết cấu/Cốt thép); Hệ kỹ thuật (Điện/Điện nhẹ/BMS/Cấp thoát nước/Điều hòa/PCCC); Phối hợp tất cả hệ; các tầng và công cụ quan sát.
+Bên phải: Hiển thị – Tra cứu – Kiểm tra – Hồ sơ. Những nhóm theo bộ môn chỉ hiện khi phù hợp. Chọn một thiết bị sẽ chuyển sang Tra cứu để xem thuộc tính và nguồn.
+
+TIẾN ĐỘ
+Dùng đủ 84 dòng nguồn, 66 công việc chi tiết và 8 giai đoạn. Có sẵn PDF gốc trong tab tiến độ. Nếu đã cập nhật ở tệp quản lý tiến độ riêng, dùng Mở dữ liệu JSON để nạp bản sao lưu của mình.
+Ứng dụng tự lưu theo trình duyệt/máy. Dùng Lưu dữ liệu JSON hoặc Lưu HTML mang theo sau các đợt cập nhật quan trọng. Quay về 3D giữ góc nhìn, tầng và các bộ lọc; việc vẽ mô hình và xe được tạm dừng khi làm việc trong tiến độ.
+Các cập nhật tiến độ quản lý trong bảng; chưa tự suy diễn phần trăm xây dựng sang màu cấu kiện 3D.
+
+Kế thừa toàn bộ mô hình và hồ sơ V17. Các giới hạn hình học, đầu nối, khối lượng và điểm cần đối chiếu của các bộ môn vẫn xem tại phần Hồ sơ và các bảng kiểm tra.
+
+Nguyễn Minh Phong · Công ty Cổ phần Thủy điện A Vương.

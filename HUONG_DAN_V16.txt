@@ -1,0 +1,18 @@
+TRỤ SỞ A VƯƠNG – V16 – PHỐI HỢP MÁI
+
+Cài mới: giải nén Tru_so_A_Vuong_3D_V16_GitHub.zip rồi mở index.html.
+Có V15: sao lưu, giải nén Cap_nhat_V15_len_V16.zip vào đúng thư mục V15,
+ghi đè đúng đường dẫn; không xóa các tệp / ảnh khác. Ctrl+F5 khi đang mở trang.
+
+Mở Phối hợp & lựa chọn xem → Mái · nước + điều hòa.
+Bấm Kiểm tra phối hợp mái để xem kết quả kiểm đồng thời 2 hệ.
+Chọn Mặt bằng / Phối cảnh để xem vùng bồn và dàn nóng. PNG ở thanh trên cùng.
+
+V16 sửa vị trí dàn nóng, các tuyến gas mái và 2 nhánh nước B bị xuyên máy.
+Giữ vị trí hai bồn và bơm theo W16. Các thiết bị vệ sinh / cấp âm tường giữ nguyên.
+Chi tiết / giới hạn kiểm tra: PHOI_HOP_MAI_V16.md.
+Hướng dẫn các hệ khác vẫn có ở HUONG_DAN_V15.txt và các báo cáo cũ.
+Bộ đầy đủ có toàn bộ 48 trang HVAC, 56 trang nước và các nguồn trước đó.
+
+Không cần npm / máy chủ / kết nối Internet để xem.
+Gói cập nhật cần bản V15 đầy đủ; không mở độc lập.

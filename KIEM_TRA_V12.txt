@@ -1,0 +1,9 @@
+V12 — 19/11/2026
+Hình học / dữ liệu: PASS
+Logic nút và bộ lọc: PASS (DOM unit harness, không chạy trình duyệt)
+56 ảnh nguồn ngoại tuyến: PASS
+Giữ nguyên 1.034 MEP ngoài hệ nước: PASS
+Cốt thoát: tim = BOD + D/2; độ dốc theo chiều dài chiếu bằng XZ: PASS
+Số liệu / phạm vi còn cần đối chiếu: xem PHAM_VI_CAP_THOAT_NUOC_V12.md
+Quét AABB cục bộ: 778 cặp ứng viên, chưa kết luận xung đột thi công.
+Chưa kiểm thử lại WebGL trong trình duyệt ở lượt này.

@@ -1,0 +1,8 @@
+TRỤ SỞ A VƯƠNG · V17
+
+Giải nén rồi mở index.html. Chọn 10 · PCCC.
+Chọn tầng bên trái, lọc nhóm và mở bản vẽ bên phải.
+Dùng nút PNG trên thanh đầu để chụp hình nhanh.
+Nếu đã có V16: chép đè toàn bộ ZIP cập nhật vào đúng thư mục V16.
+Phạm vi và điểm cần đối chiếu: PHAM_VI_PCCC_V17.md.
+Tác giả: Nguyễn Minh Phong.

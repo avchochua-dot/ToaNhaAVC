@@ -1,0 +1,44 @@
+{
+  "geometry": {
+    "checks": 27925,
+    "records": 2564,
+    "water": 1530,
+    "inheritedNonwater": 1034,
+    "eligible": 742,
+    "excluded": 788,
+    "registeredConnections": 1052,
+    "devicePorts": 491,
+    "maxGapMetres": 1.7763568394002505e-15,
+    "elbows": 1529,
+    "renderSegments": 4141,
+    "counts": {
+      "toilets": 54,
+      "basins": 54,
+      "sinks": 5,
+      "urinals": 24,
+      "showers": 18,
+      "heaters": 7,
+      "tanks": 2,
+      "domesticPumps": 2,
+      "boosters": 2,
+      "sumpPumps": 8,
+      "blowers": 2,
+      "airlifts": 3
+    }
+  },
+  "clash": {
+    "primitiveCount": 7018,
+    "waterPrimitiveCount": 3257,
+    "eligibleRecords": 742,
+    "canonicalBoundsUnchanged": true,
+    "candidates": 1121,
+    "byKind": {
+      "contact": 105,
+      "overlap": 248,
+      "penetration": 768
+    },
+    "longElbowBoxes": 0
+  },
+  "renderedConnectionGaps": [],
+  "ui": "UI: port table, discrepancy list, source quantities, symbols, network filters, source actions, focus and reset passed\nPNG: fresh render, blob, fallback, double-click guard, failure and button recovery passed\n"
+}

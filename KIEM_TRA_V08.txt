@@ -1,0 +1,4 @@
+Đã kiểm tra các ca giao nhau / tiếp xúc / khoảng cách / tuyến gấp khúc bằng kiểm thử độc lập.
+Đã kiểm tra trên trình duyệt: hiện đồng thời các hệ, lọc hệ, lọc thiết bị và tuyến, chọn tầng, quét không phụ thuộc giãn tầng, chọn kết quả và đánh dấu, cô lập, phục hồi phạm vi, xuất báo cáo JSON, giới hạn accordion, reset và chế độ kiến trúc kế thừa.
+Môi trường kiểm tra sử dụng Canvas dự phòng; chưa xác minh GPU WebGL tại đây.
+Kiểm tra phần mềm không xác nhận tính chính xác thiết kế.

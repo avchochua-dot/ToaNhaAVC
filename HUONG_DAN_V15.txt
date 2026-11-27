@@ -1,0 +1,56 @@
+TRỤ SỞ A VƯƠNG — V15 — ĐIỀU HÒA / THÔNG GIÓ
+
+1. CÀI MỚI
+Giải nén Tru_so_A_Vuong_3D_V15_GitHub.zip thành một thư mục.
+Mở index.html bằng Chrome hoặc Edge. Giữ nguyên các thư mục js, css, vendor, images.
+Ứng dụng chạy ngoại tuyến, không cần npm hoặc máy chủ để xem.
+
+2. ĐANG CÓ BẢN V14
+Sao lưu thư mục V14. Giải nén Cap_nhat_V14_len_V15.zip vào đúng thư mục đó,
+ghi đè các tệp trùng tên và giữ nguyên các tệp còn lại. Mở lại index.html;
+nếu đang mở trên trang đã lưu bộ nhớ đệm, Ctrl+F5 để thấy V15.
+Gói cập nhật cần thư mục V14 đầy đủ; không mở độc lập gói cập nhật.
+
+3. XEM HVAC
+Bấm 09 · Điều hòa / thông gió ở khung trái.
+Chọn tầng, Toàn hệ thống, Dàn nóng mái, Thông gió hầm hoặc Hút vệ sinh.
+Lọc Điều hòa / Thông gió, lớp mô hình hoặc nhóm dàn nóng.
+Chọn phần tử để xem thông số, cổng nối và mở tờ nguồn.
+Dùng Bản vẽ thông gió tầng, Bản vẽ gas / ngưng tầng, Mặt cắt trục,
+Chi tiết lắp đặt để mở nguồn ngoại tuyến; có ảnh HD.
+Nút PNG trên thanh trên cùng chụp góc nhìn hiện tại.
+
+4. RÀ SOÁT
+Bật Hiện nhánh gas trong tường để kiểm tra phần âm. Mặc định phần đã kiểm
+nằm trong khối tường được ẩn; các đoạn qua trần và đầu nối vẫn có thể thấy.
+Nút Kiểm tra đầu nối kiểm tọa độ các quan hệ đã khai báo.
+Nút Quét bao với kết cấu tạo danh sách vị trí cần đối chiếu, không phải
+kết luận xung đột thi công. Bảo ôn vẫn tính vào bao quét khi tắt hiển thị.
+Giá treo / cửa thăm và quan hệ điều khiển có nút bật riêng.
+Điện điều khiển là quan hệ sơ đồ, chưa phải tuyến cáp thi công.
+Xem Điểm cần đối chiếu và PHAM_VI_DIEU_HOA_V15.md trước khi dùng kết quả.
+
+5. CÁC HỆ CŨ
+08 · Cấp / thoát nước kế thừa nguyên dữ liệu V14: nút PNG, cấp âm tường,
+đầu chờ, co bo, bồn inox sáng, bản vẽ 56 trang và các bảng kiểm vẫn còn.
+Các mục 01–07 vẫn sử dụng như trước.
+
+6. ĐƯA LÊN GITHUB
+Đưa NỘI DUNG đã giải nén (index.html, js, css, vendor, images...) lên repo;
+không đưa nguyên ZIP làm trang web. Không cần bước build. Tệp riêng lẻ <25 MiB.
+V15 có bổ sung ảnh nguồn HVAC, nên cần giữ đủ images/hvac cả ảnh thường và HD.
+
+7. TỆP KỸ THUẬT
+PHAM_VI_DIEU_HOA_V15.md: nội dung, phạm vi và kiểm tra.
+DOI_CHIEU_DIEU_HOA_V15.json: dữ liệu số hóa và khối lượng nguồn.
+checks/: kết quả kiểm tra tự động của bản phát hành.
+js/hvac-data.js: dữ liệu thiết bị, công suất và nguồn.
+js/hvac-geometry.js: sinh hình học, cổng nối và mạng.
+js/hvac-review.js: giao diện xem / kiểm tra / xuất.
+css/hvac.css: giao diện bổ sung.
+tools/: mã sinh dữ liệu và ảnh nguồn; không cần chạy để xem ứng dụng.
+tests/: bộ kiểm tra mô hình trong Node; không phải kiểm thử trình duyệt / GPU.
+
+Lưu ý phạm vi: 35 quạt 550 m³/h chưa định vị đủ được giữ trong bảng đối chiếu,
+chưa rải giả vào mô hình. Kích thước thân, nozzle, BOD và XY từ scan còn cần
+chốt với thiết bị / kiến trúc. Đầu chờ ngưng vào thoát mưa chưa định vị đủ.

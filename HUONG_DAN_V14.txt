@@ -1,0 +1,12 @@
+TRỤ SỞ A VƯƠNG — V14 — CẤP ÂM TƯỜNG / ĐẦU CHỜ THIẾT BỊ
+
+1. Cài mới: giải nén đầy đủ, giữ index.html cùng js/css/images; mở index.html.
+2. Cập nhật V13: giải nén Cap_nhat_V13_len_V14.zip vào thư mục cũ và ghi đè đúng đường dẫn. Không xóa images.
+3. Vào 08 · Cấp / thoát nước, chọn tầng, bấm Tường & đầu chờ WC.
+4. Bật Hiện ống âm tường để kiểm tuyến bên trong tường mờ / mặt cắt. Mặc định chỉ hiện đầu chờ, van và đoạn nối ngắn.
+5. Kiểm tra ống trong tường có kết quả theo khối tường. Chọn tuyến sẽ tự bật lớp âm tường.
+6. Nút ▣ PNG ở thanh trên lưu góc nhìn hiện tại. Bảng đầu nối và số lượng nguồn vẫn được giữ.
+7. Đọc PHAM_VI_CAP_THOAT_NUOC_V14.md và DOI_CHIEU_CAP_THOAT_NUOC_V14.json. Tường 150 mm / XY vẫn là số hóa cần chốt kiến trúc.
+8. GitHub: đưa các tệp đã giải nén lên đúng đường dẫn; Ctrl+F5 phải thấy V14. Không đưa nguyên ZIP làm trang web.
+
+Không cần npm / thư viện mạng / máy chủ để mở ngoại tuyến. Tệp dự án riêng lẻ <25 MiB.

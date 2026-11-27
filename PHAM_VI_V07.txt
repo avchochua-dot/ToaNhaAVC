@@ -1,0 +1,18 @@
+TRỤ SỞ A VƯƠNG · V07 · ĐIỆN / ĐIỆN NHẸ / BMS
+
+1. Giải nén toàn bộ thư mục, mở index.html bằng Chrome / Edge. Không tách index khỏi css, js, images.
+2. Có thể chép toàn bộ nội dung thư mục lên GitHub Pages như V06. Giữ .nojekyll; không cần cài đặt hay kết nối Internet để xem mô hình.
+3. Các nút 01–03 giữ kiến trúc, kết cấu và cốt thép kế thừa. Nút 04 Điện / 05 Điện nhẹ / 06 BMS mở lớp kỹ thuật mới.
+4. Chọn tầng ở bảng trái. Bảng phải: bật/tắt lớp; chọn Mờ / Đặc / Ẩn để quan sát; chọn thiết bị trong 3D hoặc Tra cứu thiết bị kỹ thuật.
+5. Thiết bị có nguồn bản vẽ gốc: E = Quyển 2.6 (trang PDF), L = Quyển 2.7 (trang PDF). Mã mô hình không thay mã thiết kế.
+6. Có thể xem toàn hệ thống, phòng điện tầng 1, server tầng 2, tầng hầm; xem kết nối biểu diễn; mở bảng điểm BMS gốc.
+7. Nhãn chính và góc nhìn đêm là tùy chọn minh họa. Không kết nối thiết bị thực, không điều khiển BMS thật.
+8. Mỗi bên chỉ mở một nhóm điều khiển, tối đa hai nhóm trên toàn màn hình.
+
+PHẠM VI / GIỚI HẠN
+V07 là bản phối hợp và số hóa sơ bộ từ scan, không phải mô hình thi công. Hình thiết bị đơn giản hóa; tọa độ ngang, cao độ ngoài phòng điện, thiết bị lặp, số lượng đèn, camera, Wi-Fi và nhiều nhánh cáp chưa trích đầy đủ từng ký hiệu. Không dùng số phần tử 3D để bóc khối lượng hoặc chứng minh độ phủ.
+Danh mục nguồn gồm 132 trang điện + 42 trang điện nhẹ/BMS, giữ cả các trang có tên giống nhau nhưng thể hiện tuyến khác.
+Các mâu thuẫn RMU, kiosk, MDB/TĐSC/ATS, máy phát và cao độ chống sét được ghi trong mô hình, chưa tự chọn làm thiết kế cuối.
+Hệ ống HVAC / cấp thoát nước / mạng PCCC đầy đủ chưa được dựng; BMS chỉ biểu diễn giao diện kết nối từ hồ sơ đã nhận.
+
+File mep-model-data.json ghi dữ liệu 3D và nguồn để tiếp tục hiệu chỉnh, không là danh mục thiết bị thiết kế đã kiểm đếm.

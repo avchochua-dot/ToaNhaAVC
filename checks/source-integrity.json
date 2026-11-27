@@ -1,0 +1,22 @@
+{
+  "version": "V16",
+  "baseline": "V15",
+  "missingInheritedFiles": [],
+  "changedInheritedFiles": [
+    "HUONG_DAN.txt",
+    "checks/check-result.json",
+    "checks/hvac-audit.json",
+    "checks/legacy-preserved.json",
+    "css/hvac.css",
+    "index.html",
+    "js/coordination.js",
+    "js/hvac-data.js",
+    "js/hvac-geometry.js",
+    "js/hvac-review.js",
+    "js/mep.js",
+    "tests/README.md",
+    "tests/check-hvac.cjs",
+    "tools/build_hvac_data.py"
+  ],
+  "individualFilesUnder25MiB": true
+}

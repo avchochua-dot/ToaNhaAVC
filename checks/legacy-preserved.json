@@ -1,0 +1,19 @@
+{
+  "version": "V16",
+  "baseline": "V15",
+  "unchangedMetadataRecords": 2858,
+  "changedWaterRouteIds": [
+    "W13-ROOF-CW-B-LOW",
+    "W13-ROOF-CW-B-HIGH"
+  ],
+  "reviewEligibilityFlagsChanged": [
+    "W-ROOF-1",
+    "W-ROOF-2",
+    "W-BOOST-1",
+    "W-BOOST-2",
+    "W-PRESSURE-100"
+  ],
+  "remainingMetadataSha256": "a4bce328e50590f7f17f13d4fe462662bcffbe53b7f915b92b12a2f36adef253",
+  "detail": "checks/roof-legacy-preserved.json",
+  "notice": "Hai nhánh nước đổi đường đi; đầu cuối / cỡ ống / cao độ được kiểm riêng. Báo cáo giữ nguyên toàn bộ 2860 phần tử là kết quả lịch sử của V15."
+}

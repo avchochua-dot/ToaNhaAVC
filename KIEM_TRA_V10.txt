@@ -1,0 +1,4 @@
+V10: Node geometry / business-logic checks PASSED.
+JS syntax, asset paths, unique IDs, RCP fixture counts / mount elevations / source refs, tray BOT / height, ceiling zones, beam SSL / depth and axis C, surface contacts, scoped indoor / facade light controls.
+Browser UI: not rerun in this turn; blocked preview session.
+Scope and remaining intersections: DOI_CHIEU_V10.md and DOI_CHIEU_HINH_HOC_V10.json.

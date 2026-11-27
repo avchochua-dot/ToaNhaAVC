@@ -1,0 +1,456 @@
+{
+  "byFloor": [
+    {
+      "level": 0,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 1,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 2,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 3,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 4,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 5,
+      "count": 8,
+      "rows": [
+        {
+          "a": {
+            "id": "KC:5:Tường · Sinh hoạt chung 2",
+            "name": "Tường · Sinh hoạt chung 2",
+            "cat": "wall",
+            "level": 5
+          },
+          "b": {
+            "id": "LUM-5-4",
+            "name": "Đèn trong nhà · Tầng 5 · 4",
+            "level": 5,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            450,
+            87.5,
+            120
+          ],
+          "center": [
+            20,
+            18.38625,
+            3
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:5:Tường · Sinh hoạt chung 1",
+            "name": "Tường · Sinh hoạt chung 1",
+            "cat": "wall",
+            "level": 5
+          },
+          "b": {
+            "id": "LUM-5-1",
+            "name": "Đèn trong nhà · Tầng 5 · 1",
+            "level": 5,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            450,
+            87.5,
+            120
+          ],
+          "center": [
+            3,
+            18.38625,
+            3
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:5:Tường · Sinh hoạt chung 2",
+            "name": "Tường · Sinh hoạt chung 2",
+            "cat": "wall",
+            "level": 5
+          },
+          "b": {
+            "id": "LUM-5-3",
+            "name": "Đèn trong nhà · Tầng 5 · 3",
+            "level": 5,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            450,
+            87.5,
+            120
+          ],
+          "center": [
+            15,
+            18.38625,
+            3
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:5:Tường · Sinh hoạt chung 1",
+            "name": "Tường · Sinh hoạt chung 1",
+            "cat": "wall",
+            "level": 5
+          },
+          "b": {
+            "id": "LUM-5-2",
+            "name": "Đèn trong nhà · Tầng 5 · 2",
+            "level": 5,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            450,
+            87.5,
+            120
+          ],
+          "center": [
+            8,
+            18.38625,
+            3
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:5:Tường · Nghỉ nhân viên 2",
+            "name": "Tường · Nghỉ nhân viên 2",
+            "cat": "wall",
+            "level": 5
+          },
+          "b": {
+            "id": "LUM-5-4",
+            "name": "Đèn trong nhà · Tầng 5 · 4",
+            "level": 5,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            450,
+            87.5,
+            85
+          ],
+          "center": [
+            20,
+            18.38625,
+            2.8175
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:5:Tường · Nghỉ nhân viên 1",
+            "name": "Tường · Nghỉ nhân viên 1",
+            "cat": "wall",
+            "level": 5
+          },
+          "b": {
+            "id": "LUM-5-1",
+            "name": "Đèn trong nhà · Tầng 5 · 1",
+            "level": 5,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            450,
+            87.5,
+            85
+          ],
+          "center": [
+            3,
+            18.38625,
+            2.8175
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:5:Tường · Nghỉ nhân viên 1",
+            "name": "Tường · Nghỉ nhân viên 1",
+            "cat": "wall",
+            "level": 5
+          },
+          "b": {
+            "id": "LUM-5-2",
+            "name": "Đèn trong nhà · Tầng 5 · 2",
+            "level": 5,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            450,
+            87.5,
+            85
+          ],
+          "center": [
+            8,
+            18.38625,
+            2.8175
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:5:Tường · Nghỉ nhân viên 2",
+            "name": "Tường · Nghỉ nhân viên 2",
+            "cat": "wall",
+            "level": 5
+          },
+          "b": {
+            "id": "LUM-5-3",
+            "name": "Đèn trong nhà · Tầng 5 · 3",
+            "level": 5,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            450,
+            87.5,
+            85
+          ],
+          "center": [
+            15,
+            18.38625,
+            2.8175
+          ]
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "count": 1,
+      "rows": [
+        {
+          "a": {
+            "id": "LUM-6-10",
+            "name": "Đèn trong nhà · Tầng 6 · 10",
+            "level": 6,
+            "cat": "lighting"
+          },
+          "b": {
+            "id": "ELV-H-6-C",
+            "name": "Máng điện nhẹ hành lang C · Tầng 6",
+            "level": 6,
+            "cat": "network"
+          },
+          "kind": "overlap",
+          "depth": [
+            450,
+            37.5,
+            200
+          ],
+          "center": [
+            7,
+            21.661250000000003,
+            10.9
+          ]
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 8,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 9,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 10,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 11,
+      "count": 0,
+      "rows": []
+    },
+    {
+      "level": 12,
+      "count": 6,
+      "rows": [
+        {
+          "a": {
+            "id": "KC:12:Tường · Phòng khách",
+            "name": "Tường · Phòng khách",
+            "cat": "wall",
+            "level": 12
+          },
+          "b": {
+            "id": "LUM-12-2",
+            "name": "Đèn trong nhà · Tầng 12 · 2",
+            "level": 12,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            120,
+            87.5,
+            450
+          ],
+          "center": [
+            8,
+            41.786249999999995,
+            3
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:12:Tường · Phục vụ / kỹ thuật",
+            "name": "Tường · Phục vụ / kỹ thuật",
+            "cat": "wall",
+            "level": 12
+          },
+          "b": {
+            "id": "LUM-12-2",
+            "name": "Đèn trong nhà · Tầng 12 · 2",
+            "level": 12,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            85,
+            87.5,
+            450
+          ],
+          "center": [
+            8.1825,
+            41.786249999999995,
+            3
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:12:Tường · Sảnh giải lao",
+            "name": "Tường · Sảnh giải lao",
+            "cat": "wall",
+            "level": 12
+          },
+          "b": {
+            "id": "LUM-12-11",
+            "name": "Đèn trong nhà · Tầng 12 · 11",
+            "level": 12,
+            "cat": "lighting"
+          },
+          "kind": "overlap",
+          "depth": [
+            85,
+            87.5,
+            450
+          ],
+          "center": [
+            13.1825,
+            41.786249999999995,
+            11
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:12:Tường · Hội nghị · 168 người",
+            "name": "Tường · Hội nghị · 168 người",
+            "cat": "wall",
+            "level": 12
+          },
+          "b": {
+            "id": "ELV-H-12-HALL",
+            "name": "Máng điện nhẹ phía hội nghị · Tầng 12",
+            "level": 12,
+            "cat": "network"
+          },
+          "kind": "overlap",
+          "depth": [
+            120,
+            100,
+            200
+          ],
+          "center": [
+            13.5,
+            42.73,
+            10.9
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:12:Tường · Sảnh giải lao",
+            "name": "Tường · Sảnh giải lao",
+            "cat": "wall",
+            "level": 12
+          },
+          "b": {
+            "id": "ELV-H-12-R",
+            "name": "Máng điện nhẹ hành lang R · Tầng 12",
+            "level": 12,
+            "cat": "network"
+          },
+          "kind": "overlap",
+          "depth": [
+            120,
+            100,
+            200
+          ],
+          "center": [
+            13.2,
+            42.5,
+            10.9
+          ]
+        },
+        {
+          "a": {
+            "id": "KC:12:Dầm BTCT · Tầng 12",
+            "name": "Dầm BTCT · Tầng 12",
+            "cat": "beam",
+            "level": 12
+          },
+          "b": {
+            "id": "ELV-H-12-HALL",
+            "name": "Máng điện nhẹ phía hội nghị · Tầng 12",
+            "level": 12,
+            "cat": "network"
+          },
+          "kind": "overlap",
+          "depth": [
+            180,
+            30,
+            200
+          ],
+          "center": [
+            13.489999999999998,
+            42.765,
+            10.9
+          ]
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "count": 0,
+      "rows": []
+    }
+  ],
+  "primitives": 4762,
+  "version": "V10",
+  "method": "Local AABB geometry review of indoor lamps and ELV-R/HALL with loaded structural geometry, surface contacts enabled",
+  "limitations": "Excludes additional V04 facade/access geometry. Dimensions / paths remain partly schematic. Not design approval; counts are not quantities."
+}

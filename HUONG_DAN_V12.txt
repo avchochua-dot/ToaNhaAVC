@@ -1,0 +1,10 @@
+TRỤ SỞ A VƯƠNG — V12 — CẤP THOÁT NƯỚC
+
+1. Giải nén toàn bộ. Mở index.html; giữ các thư mục js/css/images bên cạnh.
+2. Vào 08 · Cấp / thoát nước. Chọn Tất cả / Cấp nước / Thoát nước, rồi chọn tầng và lớp.
+3. Có góc nhìn WC, hố thu hầm, bơm cấp, mái và bể xử lý. Nguồn gồm đủ 56 trang Q2.5, xem ngoại tuyến.
+4. Xem Điểm cần đối chiếu và PHAM_VI_CAP_THOAT_NUOC_V12.md để đọc phần chưa chốt. Tệp V11 trong gói là lịch sử.
+5. Đưa các tệp đã giải nén lên GitHub. Không chỉ tải riêng HTML hoặc nguyên ZIP qua Upload files. Mỗi tệp riêng lẻ dưới 25 MiB.
+6. Sau cập nhật Ctrl+F5; phải thấy nhãn V12.
+
+KHÔNG CẦN npm / cài thư viện / kết nối máy chủ để mở mô hình.

@@ -1,0 +1,44 @@
+TRỤ SỞ A VƯƠNG — V09 — HIỆU CHỈNH TUYẾN ĐIỆN, ĐIỀU KHIỂN ĐÈN
+
+1. NHỮNG PHẦN ĐÃ SỬA
+- Kế thừa kiến trúc, kết cấu, cốt thép, xe và các lựa chọn phối hợp V08.
+- Bỏ tuyến trunking đi dọc X=2,15 qua vùng thang bộ; đưa tuyến về vùng sảnh thang / hành lang đọc trên scan E44–E49.
+- Không dùng một cao độ chung cho mọi tầng. Bảng BOT được ghi riêng trong mô hình và file CAO_DO_TUYEN_V09.csv. E/L là số trang PDF điện / điện nhẹ, không phải số hiệu bản vẽ.
+- Điểm của máng ngang biểu diễn ĐÁY (BOT); bao hình có đúng chiều cao tiết diện, không dùng BOT làm tim tấm mỏng 40 mm như V08.
+- Trunking 75×100 theo mặt cắt cáp: cao 75, rộng 100 mm. Thang phòng điện T1: rộng 500, cao 100, đáy FFL+3,065 (=+4,565 m), đỉnh +4,665 m theo E36.
+- ELV: BOT riêng theo L8–L13. Các đoạn sảnh T6 +2,680 và T12 +3,120 được giữ riêng với các đoạn +2,850 / +3,450. Chưa tự dựng co chuyển tại vị trí chưa được định vị.
+- Trunking T10: đoạn sảnh +2,400 và đoạn ngang +2,375; không nối tắt bằng đoạn xiên.
+- Bỏ hai đường cáp nối chéo tự suy diễn trạm–phòng điện và máy phát–ATS. Giữ điểm chờ để bổ sung tuyến theo bản vẽ.
+- Tách quan hệ kết nối BMS khỏi tuyến cáp vật lý. Busway 1.000 A chưa có tiết diện sản phẩm xác nhận nên chưa dựng bao hình lấy kích thước suy đoán; 1.000 A là dòng điện.
+- Trục thang cáp đứng 500×100 được đưa về vùng kỹ thuật điện theo scan. Không khoét sàn hoặc dầm khi chưa có lỗ chừa xác nhận; cảnh báo xuyên sàn được giữ.
+
+2. BẬT / TẮT ĐÈN
+- Nút Đèn trên đầu trang mở nhóm Điều khiển đèn trong Điện · Điện nhẹ · BMS.
+- Phạm vi Theo tầng chọn chỉ tác động tầng đang chọn; nếu đang chọn Toàn bộ công trình thì tác động toàn nhà. Chọn Toàn nhà để tác động mọi tầng dù chỉ đang xem một tầng.
+- Chọn riêng Trong nhà / Mặt đứng, rồi Bật đèn hoặc Tắt đèn.
+- Tắt đèn giữ thân thiết bị và chỉ tắt phát sáng / quầng sáng, không xóa hoặc ẩn thiết bị.
+- Bật đèn khôi phục bộ hiển thị thiết bị + tuyến và bỏ cô lập / khoanh vùng để các đèn có thể xuất hiện; vẫn giữ tầng và mặt cắt đang xem.
+- Nền ban đêm độc lập với trạng thái công tắc: chọn ban đêm không tự bật đèn; tắt đèn không tự trả nền ban ngày.
+- Trạng thái hiển thị số đèn BIỂU DIỄN đang bật và đang hiện; không là số lượng thiết kế đã kiểm đếm.
+- Ánh sáng / quầng sáng chỉ minh họa, không phải tính độ rọi, công suất, quang trắc, hay điều khiển thiết bị thật.
+- Reset tắt toàn bộ đèn và trả bộ lọc đèn về mặc định.
+
+3. RÀ GIAO NHAU
+- Bổ sung thang bộ / lan can vào nhóm đối chiếu. Dung sai mặc định 5 mm thay 20 mm.
+- Khi chọn một tầng, quét thêm sàn biên phía trên (thuộc nhóm tầng kế tiếp), tránh bỏ sót thang đứng xuyên sàn.
+- Hiệu ứng ánh sáng nằm ngoài hình học vật lý nên không làm phình khối bao hoặc phát sinh kết quả giao nhau giả.
+- Có 35 ký hiệu tuyến / kết nối chờ đủ dữ liệu: mặc định không hiện trong 3D; bật tại Tuyến điện & điểm cần bản vẽ nếu muốn xem ký hiệu. Không có đường đi 3D được xác nhận cho các ký hiệu này nên chúng không tham gia quét; số và danh sách bị loại được ghi rõ trong kết quả / JSON, không coi là đã kiểm tra đạt.
+- Thang cáp đứng 500×100 vẫn tham gia quét và vẫn có cảnh báo tại lỗ sàn chưa được dựng.
+- Dùng AABB theo từng đoạn / thiết bị, không phải kiểm tra thể tích rắn chính xác. Tiếp xúc hợp lệ, co, lỗ mở, bao hình sản phẩm, dầm và cầu thang sơ bộ cần đối chiếu thực tế. Kết quả không chứng minh thiết kế có hoặc không có xung đột.
+
+4. CẦN THÊM DỮ LIỆU ĐỂ CHỐT
+ER-01 — Điện nhẹ T1: L8 ghi BOT FFL+3,590; đỉnh +3,690. Dầm kế thừa có đáy +3,550 so FFL. Cần mặt bằng dầm cùng phiên bản và mặt cắt máng tại sảnh / hành lang để xác định xử lý thật; không tự hạ tuyến trái hồ sơ.
+ER-02 — Lỗ chừa trục điện: cần định vị theo trục, kích thước từng lỗ sàn, mặt cắt hộp kỹ thuật, tiết diện busway được chọn. E36/E61/E66 chưa đủ để tự khoét lỗ toàn nhà.
+ER-03 — Trạm–hầm–MDB và máy phát–ATS: cần mặt bằng tuyến đủ rõ, BOT từng đoạn, điểm đổi cao độ / qua tường. E44 có chỉ dẫn đi xuống hầm, không cho phép nối tắt qua nhà trên cao.
+ER-04 — ELV T6/T12: cần co chuyển BOT +2,850↔+2,680 và +3,450↔+3,120, phạm vi áp dụng mỗi cao độ; xem L10/L13.
+ER-05 — Trunking T10: cần chi tiết co 25 mm hoặc xác nhận hiệu chỉnh BOT +2,400 / +2,375 trong E48.
+ER-06 — Hầm / tum: cần tuyến máng chính, BOT và tiết diện riêng, không dùng tuyến tầng điển hình. Xem E43/E50/L7/L14.
+ER-07 — Lưới trục: khung kế thừa dùng Z(A/B/C) = 0/11,7/20,7 m; E45–E46 ghi A–B 11,7 và B–C 10,6 m. Cần mặt bằng KT và dầm sàn KC cùng phiên bản để đồng bộ trước khi chốt vị trí xuyên kết cấu. Chưa tự kéo giãn kiến trúc / cốt thép hoặc di chuyển toàn bộ lõi theo giả định.
+
+5. GIỚI HẠN CÒN LẠI
+Cao độ và tiết diện ghi “đã đọc” có nguồn cụ thể; tọa độ X/Z vẫn số hóa từ scan và chưa được xác nhận bằng CAD / mô hình thiết kế. Nhiều thiết bị lặp, nhánh NCC, vị trí tủ / rack, đầu nối, hệ ống và các hạng mục kế thừa vẫn sơ bộ. Phiên bản này sửa các lỗi tuyến đã có đủ căn cứ và công khai các điểm chưa đủ căn cứ; chưa là mô hình thi công hoàn chỉnh.

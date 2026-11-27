@@ -1,0 +1,58 @@
+[
+  {
+    "part": 1,
+    "filename": "8. QUYỂN 2.8 - PCCC_phan01_trang001-012.pdf",
+    "start": 1,
+    "end": 12,
+    "sha256": "4cbcdef2e6bb3feb58e4fc4ef31962c138ce5a6918e646d15312f22f2a3bf369"
+  },
+  {
+    "part": 2,
+    "filename": "8. QUYỂN 2.8 - PCCC_phan02_trang013-025(1).pdf",
+    "start": 13,
+    "end": 25,
+    "sha256": "09d5f42489beeebca6bcb67f7d084a47104d2a9c5740dbc4c791bac5fbc05d1b"
+  },
+  {
+    "part": 3,
+    "filename": "8. QUYỂN 2.8 - PCCC_phan03_trang026-039.pdf",
+    "start": 26,
+    "end": 39,
+    "sha256": "f4dabe21dabebf988b4733863575b862070fde8c04636ec2e5ed3ebf06d968f7"
+  },
+  {
+    "part": 4,
+    "filename": "8. QUYỂN 2.8 - PCCC_phan04_trang040-052.pdf",
+    "start": 40,
+    "end": 52,
+    "sha256": "6922bdf26b7125d5917c85b47a9a0d263db7fe0de2b05acb6d84b22c83cd0fcc"
+  },
+  {
+    "part": 5,
+    "filename": "8. QUYỂN 2.8 - PCCC_phan05_trang053-068.pdf",
+    "start": 53,
+    "end": 68,
+    "sha256": "ee8b2740af4ec6e7a80545bafa4a29408f687a2f49be63c374591955c492274c"
+  },
+  {
+    "part": 6,
+    "filename": "8. QUYỂN 2.8 - PCCC_phan06_trang069-091.pdf",
+    "start": 69,
+    "end": 91,
+    "sha256": "d20c02659de900bea634cbcf0e428dfdb5786e0b3a1ebb2018c1d03bb93f0ebb"
+  },
+  {
+    "part": 7,
+    "filename": "8. QUYỂN 2.8 - PCCC_phan07_trang092-115.pdf",
+    "start": 92,
+    "end": 115,
+    "sha256": "cb85c640037ba54787c43c7791393b85201bebab95a1d5d7154a4c66ee1c6b1b"
+  },
+  {
+    "part": 8,
+    "filename": "8. QUYỂN 2.8 - PCCC_phan08_trang116-135.pdf",
+    "start": 116,
+    "end": 135,
+    "sha256": "2f08b8e07879d1fb7b2df7fce87dd57256edef1ee8e4506746d08a82fee6c4fd"
+  }
+]

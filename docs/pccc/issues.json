@@ -1,0 +1,464 @@
+[
+  {
+    "id": "F-RFI-001",
+    "text": "Khác phiên bản QCVN 06 trong các ghi chú · MBTT-01: 2022/SĐ01:2023; MBTT-03: 2021. Chờ đối chiếu thuyết minh / hồ sơ áp dụng, chưa kết luận tuân thủ",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan01_trang001-012.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-002",
+    "text": "Số người 0 và mật độ 0 của hầm · TN-01. Giữ số nguồn, chờ giải trình trước khi mô phỏng tải người",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan01_trang001-012.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-003",
+    "text": "HK-15 ghi mái +44,850 m · Có mốc mới rõ; cần thống nhất với kiến trúc/kết cấu và các mốc 44,8/44,9 đã gặp",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-004",
+    "text": "Cốt bãi xe -3,340 / sảnh -3,300 · TN-01. Kiểm độ dốc và chuyển tiếp đường đi, không dựng bậc tùy ý",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan01_trang001-012.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-005",
+    "text": "DC1 / DC3 chưa có cấu tạo cửa tương ứng · MBTT-04, TN-01. Chờ lịch cửa / chi tiết; không suy E hoặc EI chỉ từ tên mã",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan01_trang001-012.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-006",
+    "text": "Hình chi tiết lối vào trên cao chưa đủ để bóc toàn nhà · MBTT-05. Cần vị trí từng ô trên mặt đứng / mặt bằng và vùng thông thoáng 1 m",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan01_trang001-012.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-007",
+    "text": "Hình bãi quay xe không thay cho kiểm quỹ đạo và tải trọng · MBTT-02. Giữ tam giác 7 m, bãi 15×6, đường 7,5 m; chưa gán tải / loại xe",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan01_trang001-012.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-008",
+    "text": "Chưa có nguyên lý và thông số tạo áp / hút khói · Tổng thể, TN-01 và nhóm 2.8.6. Không nối hoặc dùng chung thông số với HVAC khi chưa có nguồn",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan01_trang001-012.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-009",
+    "text": "Chưa có dữ liệu mạng chữa cháy / báo cháy / khí / EXIT · Mới nhận diện từ danh mục trang 003. Chờ các phần tiếp theo trước khi lập số lượng và tuyến",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan01_trang001-012.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-010",
+    "text": "Chiều cao PCCC khác mốc đỉnh mái · MBTT-05. Giữ 40,175 m và +44,900 m ở hai trường dữ liệu riêng",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan01_trang001-012.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-011",
+    "text": "Số người tầng 2 không trùng giữa nhãn phòng và bảng · TN-03: 6 + 25 + 2 + 14 = 47, bảng 45. Cần xác nhận phạm vi tải người/giả thiết đồng thời; chưa tự sửa thành 47",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan02_trang013-025.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-012",
+    "text": "Tổng chiều dài tầng 1 chưa khớp · TN-02: nhãn 4,35 + 19,66 = 24,01 m, bảng 23,3 m. Truy vết đầu/cuối đo trên bản gốc",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan02_trang013-025.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-013",
+    "text": "Tuyến hội nghị tầng 12 chưa giải thích đủ số tổng · TN-13: hai nhãn chính 8,19 + 7,27 = 15,46 m, bảng 24,3 m. Cần xác định đầy đủ tuyến, điểm dừng và trường hợp bất lợi; không lấy đường chéo 25.791 mm để bù",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan02_trang013-025.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-014",
+    "text": "Cột cửa thiết kế 1,94 m cần phân rã từng lối · TN-02 đến TN-13: bảng 1,94 m, nhiều cửa DC1 970 mm; tầng 1 còn cửa chính 2.290 mm. Xác nhận hai cửa nào, tải phân bổ và thông thủy từng cửa",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan02_trang013-025.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-015",
+    "text": "Yêu cầu 1,2 m ở tầng 6 và 12 cần rõ phạm vi · TN-07/TN-13: cột tối thiểu 1,2 m, mặt bằng có DC1 970 mm. Không dùng tổng 1,94 m để tự bỏ qua việc kiểm từng nút thắt",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan02_trang013-025.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-016",
+    "text": "Các nhãn đoạn và giá trị tổng còn cần truy vết · TN-04 đến TN-09: có đoạn nối không ghi số và chênh lệch độ chính xác/làm tròn. Giữ riêng chiều dài bảng, nhãn đoạn, tổng nhãn và chiều dài đo mô hình",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan02_trang013-025.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-017",
+    "text": "Chưa có tải người riêng/giả thiết đồng thời cho mọi không gian · Đặc biệt tầng 6: bảng 48 trùng khu ăn uống nhưng còn pha chế/nghỉ/thể thao; tầng 7 có phòng lãnh đạo chưa ghi người riêng. Không suy người bằng 0 cho phòng không có nhãn",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan02_trang013-025.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-018",
+    "text": "Cần nối đường thoát tới ngoài nhà và kiểm mọi đoạn · Phần này chủ yếu là đường trên tầng đến cửa thang/đệm. Bổ sung cầu thang, cửa tầng 1, đường ra sân, cốt +1,500/ngoài nhà và các điểm chuyển tiếp",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan02_trang013-025.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-019",
+    "text": "Chưa có địa chỉ, phân loop và topology các tuyến báo cháy/loa · BC-01–14 · Sơ đồ nguyên lý, bảng địa chỉ, danh mục thiết bị và bản vẽ tuyến",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-020",
+    "text": "Cặp S + S-TR có hai mặt phẳng lắp nhưng chưa chốt cao độ · Đại sảnh, hành lang, sảnh lõi, thể thao T6, kỹ thuật tum · Kiến trúc trần, mặt cắt, cao độ trần/kết cấu và chi tiết lắp",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-021",
+    "text": "Ghi chú đầu báo cách miệng thổi > 1 m chưa được kiểm chứng trong 3D · Ghi chú các tờ BC · Vị trí/biên dạng miệng thổi và đầu báo chính xác, cách đo áp dụng",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-022",
+    "text": "H thường, CZ và cuối tuyến ở hầm chưa chốt số lượng/nhánh · BC-01 · Kiểm đếm độc lập, bảng khối lượng, sơ đồ zone/nhánh và trị số cuối tuyến",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-023",
+    "text": "MFD mang ký hiệu I/O nhưng bảng chú giải gọi là giám sát · Hầm, tầng 1–12 · Sơ đồ I/O, mô tả van, tiếp điểm phản hồi và ma trận nguyên nhân–kết quả",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-024",
+    "text": "Chưa ghép chắc chắn SEAF/PAF/CKB với quạt, ống gió và tủ · BC-01, BC-14; đối chiếu HVAC/PCCC cơ khí · Mã quạt, vị trí, lưu lượng/áp, tủ, tín hiệu phản hồi, nguồn và logic",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-025",
+    "text": "FIRE PUMP và giám sát mức chưa đủ dữ liệu xác định hệ chữa cháy nước · BC-01 · Sơ đồ nước chữa cháy, bể, bơm, van, DN, cao độ, nguồn và tín hiệu",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-026",
+    "text": "HK cho 12 nhãn quạt, Q/Pa và vị trí · Rõ tải hơn; còn sơ đồ trục, phạm vi phục vụ, địa chỉ module và bảng liên động",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-027",
+    "text": "Chưa chốt số lượng chính thức, quy cách và cao độ các thiết bị · BC-01–14 · Bảng thiết bị/khối lượng, model, chi tiết lắp; đối chiếu bảng đếm sơ bộ mục 5",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-028",
+    "text": "Loa thoát nạn chưa có sơ đồ/vùng phát và quan hệ với FCP · BC-01–13 · Sơ đồ loa, tủ thông báo, vùng phát, nguồn và logic kích hoạt",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-029",
+    "text": "Chưa có quy cách cáp, ống SP, xuyên ngăn cháy và nguồn dự phòng · Ghi chú các tờ BC · Thuyết minh, chi tiết tuyến, chèn bịt, nguồn/ắc quy và thiết kế điện",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan03_trang026-039.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-030",
+    "text": "Số đầu báo S/S-TR/H trên BC-15 khác kiểm đếm sơ bộ mặt bằng · BC-01-15, bảng mục 4 · Bảng khối lượng, bảng địa chỉ, revision có hiệu lực và kiểm đếm độc lập",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan04_trang040-052.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-031",
+    "text": "Còi đèn địa chỉ ở mặt bằng nhưng loại thường trong danh mục · BC-01-15 · Model thực, sơ đồ module/nguồn, dây điều khiển và cách giám sát",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan04_trang040-052.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-032",
+    "text": "EX-15/16 ghi ống PVC, chi tiết PVC D20 · Mô tả SP/PVC giữa các tờ chưa được thay thế hoặc xác nhận thống nhất",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-033",
+    "text": "Cáp 2x1,5 trong danh mục và 2x1,0 trên sơ đồ · BC-15 · Bảng cáp, tải, chiều dài, sụt áp và yêu cầu chịu lửa theo tuyến",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan04_trang040-052.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-034",
+    "text": "Tủ 4 loop nhưng mới thấy nhóm LOOP 1-3 · BC-15 · Cấu hình card, dự trữ địa chỉ/tải và sơ đồ loop 4 nếu có",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan04_trang040-052.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-035",
+    "text": "CCK-15/16 có nguồn, zone, giám sát và đầu ra tủ xả về báo cháy tòa nhà · Đã rõ hơn giao diện khí; còn module/địa chỉ, chân I/O và phạm vi thiết bị liên động",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-036",
+    "text": "Có nút tay quạt tại cửa thang và nguồn đèn · Chưa thay thế bố trí phòng trực/tủ điện và bàn điều khiển",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-037",
+    "text": "CC-15 cho SPR2/SPR4 kết thúc T6, SPR1/SPR3 tiếp tục lên cao · Đã có căn cứ nguyên lý giải thích nhãn T7; còn kết thúc/định vị cụ thể để dựng",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan05_trang053-068.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-038",
+    "text": "CC-17 có chi tiết đầu trên/dưới ống gió và hai mặt phẳng đầu phun · Đã có chi tiết hướng lắp; còn Z theo khu vực và phối hợp bao che/trần/HVAC",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan05_trang053-068.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-039",
+    "text": "KL xác nhận cặp bơm chính Q198/H75, bơm bù lại ghi H85 · Chưa chốt bơm bù/thủy lực, nguồn nước và setpoint",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-040",
+    "text": "Phòng máy chủ T8 có CCK-09, bên cạnh T2 đã biết · Đã có căn cứ bảo vệ khí hai phòng máy chủ; phân bổ bình xách tay/tum vẫn cần đối chiếu",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-041",
+    "text": "Có H=2700 của SC/EXIT, H=200 biển thấp, các BOD ống HK · Bổ sung căn cứ Z; cần quy đổi theo datum sàn/trần, thân thiết bị và lớp bọc",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-042",
+    "text": "Thuyết minh <100 đầu và 3 dự phòng lặp T8-12 · Chưa kiểm đếm toàn bộ đầu từng tầng, không đóng theo số ghi chú",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan05_trang053-068.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-043",
+    "text": "Chức năng/tên chính thức HR-DN32; các nhánh DN25 và đầu xả về hố ga; phân biệt trục họng khô · CC-09-16 · Sơ đồ phân mạng có mũi dòng, chi tiết thử/xả và đích thoát thực",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan05_trang053-068.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-044",
+    "text": "Bể giai đoạn 1 342 m³, giai đoạn 2 54 m³, thông đáy DN100; phạm vi dung tích hữu ích · CC-15, hồ sơ CTN · Mặt bằng/mặt cắt bể, mực nước, giai đoạn áp dụng và kết nối thực",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan05_trang053-068.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-045",
+    "text": "Chi tiết nối DN65-100 có nhãn D150; ống góp DN200 và nhánh bơm DN150 cần quy cách riêng · CC-15-17 · Vật liệu, chiều dày/cấp ống, cấp bích, kiểu nối và chi tiết phù hợp từng DN",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan05_trang053-068.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-046",
+    "text": "Họng đơn DN65 tiếng Việt, double tiếng Anh, tủ hai họng DN50 ở chi tiết; nhãn tiếp nước vào bể/vào hệ · CC-01-16 · Danh mục tủ/họng theo vị trí, đường kính thực và tuyến đích từng trụ",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan05_trang053-068.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-047",
+    "text": "Kích thước bao hình đứng thang 6459 khác chuỗi 3720 mm; hành trình 39 m · CC-18/19, kiến trúc · Shopdrawing/chỉ định thang, kích thước giếng và danh sách tầng phục vụ",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan05_trang053-068.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-048",
+    "text": "SĐTN nhắc không dùng thang máy khi cháy · Chỉ dẫn người sử dụng, không thay thế chế độ thang chữa cháy/recall/điều khiển lực lượng chữa cháy",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-049",
+    "text": "CCK-17 có mô tả dừng HVAC/khóa cửa khi cảnh báo và CCK-16 có ngắt điều hòa/cửa gió · Chưa chốt quạt/MFD phòng bơm cụ thể, thời điểm, xác nhận đóng và điều kiện cho xả",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-050",
+    "text": "Có bảng tính lượng khí, bộ chính/dự phòng, tín hiệu, trễ và thuyết minh · Đã bổ sung nhiều dữ liệu; còn khác biệt DN, phạm vi cụm 2+2, tính thủy lực và cài đặt/ma trận đầy đủ",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-051",
+    "text": "S/H vẫn loại thường; có tủ FAEX và module giám sát công tắc áp xả theo chú giải · Chưa xác định dùng chung/tách riêng đầu báo, circuit và module giao diện với IRIS",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-052",
+    "text": "Cụm đầu phun chủ đạo/van giám sát/đồng hồ áp trên tum · CC-14/15 · Model, chức năng, cách thử và cấu tạo kết nối cụm, cao độ thực",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan05_trang053-068.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-053",
+    "text": "DN25 máy chủ T8 trên mặt bằng so với DN20 trong bảng; DN40/25 máy phát so với bảng DN32/DN20 · CCK-02/09/15 · Sơ đồ đẳng trục, bảng đầu phun và tính thủy lực/revision thống nhất",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-054",
+    "text": "Phạm vi khối 2 chính + 2 dự phòng và chữ “tầng 1-12” ở sơ đồ gộp · CCK-16 đối chiếu CCK-01-15 · Bảng phân vùng/bộ bình xác nhận và chú thích hiệu chỉnh nếu có",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-055",
+    "text": "Ngày bảng tính 11/06/2025 khác khung tên 20/5/2025; hàng đơn vị không thống nhất · CCK-15 · Bảng tính gốc có đơn vị đúng, lịch sử revision và bản phát hành áp dụng",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-056",
+    "text": "Trễ 30 s, dải 0-60 s, trễ sau nhả; ưu tiên xả tay/tạm dừng và thứ tự khói/nhiệt · CCK-15/16/17 · Ma trận nguyên nhân-kết quả, thông số tủ, logic hãng và cấu hình từng vùng",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-057",
+    "text": "HVAC/MFD, khóa cửa và tín hiệu báo xả; thời điểm tác động/xác nhận trước xả · CCK-15-17, CC-20, BC-15 · Danh sách tải/cửa/quạt/van, I/O, feedback và ma trận liên động",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-058",
+    "text": "EX-09-14 hoàn thành mặt bằng; EX-16 có chi tiết cửa, treo và cao độ · Giải quyết một phần chiều cao/kiểu lắp; còn hướng mặt nhìn, model, trần và kiểm tra tầm nhìn",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-059",
+    "text": "EX-15 có nguồn, dây 2×1,5 và chống cháy 30 phút riêng nhánh SC · Giải quyết một phần nguồn/dây; còn circuit, thiết bị bảo vệ, pin/chế độ của các loại chưa ghi và khác cách ghi nguồn EXIT/SC",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-060",
+    "text": "Thể tích vùng CO₂; L×W điện T1 không khớp S/V; chiều cao điện tum 1,50 m; lỗ mở/chiếm chỗ đều 0 · CCK-15, kiến trúc, HVAC · Kích thước vùng tính xác nhận, mặt cắt vùng kín, trần/sàn nâng nếu có, lỗ mở và dữ liệu tính lượng khí",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan06_trang069-091.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-061",
+    "text": "Nút nhấn báo cháy 1500 mm trên EX-16 khác 1250 mm trên BC-16; chuông 2500 và cách trần 300 cần ghép thực tế · EX-16, BC-16 · Chi tiết/revision lắp thống nhất, đường dóng và trần hoàn thiện",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-062",
+    "text": "Datum BOD theo tầng, mặt đo trước/sau bọc; nhiều cao độ tại T1/T12/hầm · HK-01-15, kiến trúc/trần · Quy ước cao độ, mặt cắt dầm/trần, chiều dày bọc và bảng tuyến 3D",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-063",
+    "text": "Phân vùng của PAF01/02/03/04/05/06; tách giếng, buồng đệm, hai thang và hầm · HK-01/14/15, BC · Sơ đồ trục, bảng thiết bị/phạm vi phục vụ và số cửa từng mạng",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-064",
+    "text": "Phối hợp mái/sân thượng: quạt, đầu xả, lấy gió, bồn nước inox, dàn nóng VRF; các mốc 5 m, 9140 mm và 2 m · HK-14/15, cấp nước, điều hòa, kiến trúc · Mặt bằng phối hợp cùng tọa độ/Z, kích thước hãng, bệ và vùng bảo trì/luồng gió",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-065",
+    "text": "Điều khiển theo tầng, thứ tự quạt/MFD, nút tay, feedback, nguồn và ưu tiên; giao diện CO₂ · HK, BC-15, CCK-15-17 · Ma trận nguyên nhân-kết quả, danh sách I/O/module/terminal, sơ đồ tủ và phân vùng khói",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-066",
+    "text": "Có 300°C/1 giờ cho hút khói, EI60, chi tiết bọc/treo/xuyên và nối mềm · Bổ sung nhiều thông số; còn model, chiều dày, cấu tạo được chỉ định và bảng vật tư/giá đỡ",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-067",
+    "text": "Phân phối Q cấp bù và tiết diện thực, nhất là 64.400 m³/h và nhánh/cửa 600×700 ở hầm · HK-01/13/14/15 · Bảng Q từng nhánh/cửa, tính tổn thất, số tuyến song song và bảng thiết bị",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-068",
+    "text": "Nhãn “miệng hút khói” 2000×550 tại phía xả hầm và ghi chú xả lên đất cách tường 26,35 m · HK-01, tổng mặt bằng · Chiều dòng, mặt cắt đầu xả, vị trí tọa độ ngoài nhà và tên miệng thống nhất",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-069",
+    "text": "Số biểu tượng rút gọn EX-15 khác mặt bằng; thông số biển thấp/EXIT hai hướng chưa đầy đủ · EX-01-16 · BOQ đèn/biển theo loại-tầng-mặt-hướng, bảng model/circuit và chế độ điện",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan07_trang092-115.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-070",
+    "text": "Q PAF03 20.100/21.000; dòng tạo áp 17.100/975 chưa khớp PAF06 19.000/650; hai PAF04 trong HK-18; alias CBK/CKB · HK-01/14-19, KL-01 · Bảng tag quạt thống nhất, Q/Pa/model, phạm vi phục vụ và revision",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-071",
+    "text": "Trục 1000×700/900×600/700×700/900×700, nhánh mặt bằng, đoạn hầm 1000×500 và số miệng đại diện khác thực · HK-01-19, KL-01 · Sơ đồ trục/chi tiết chuyển, kích thước thông thủy/ngoài bọc, kiểm đếm từng tầng",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-072",
+    "text": "Chênh áp 25-50 so với 20-50 Pa; mốc đầu xả 2 m theo mái/mặt đất, >5 m hoặc tối thiểu 5 m và cửa thu/cấp bù đứng ≥1,5 m · HK-16/18/19/20 · Điều kiện tính, datum đầu miệng, cấu tạo và yêu cầu thống nhất theo vùng",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-073",
+    "text": "BOQ nước khác H bơm bù, sâu tủ, bình xách tay và các dòng vật tư/phạm vi chưa khớp · CC, danh mục phần trước, KL-01 · Bảng thiết bị được chọn, phạm vi từng loại và bảng khối lượng/revision xác nhận",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-074",
+    "text": "2/5/2 module quạt, 13 module van hút khói, 14 module dòng chảy/van, loại còi đèn và phân nhóm đầu báo thường · BC, HK, KL-01 · Bảng I/O/địa chỉ, số kênh module, sơ đồ nhóm tải và BOQ theo tầng",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-075",
+    "text": "29 EXIT chỉ hướng có gồm loại cao hai hướng không; 273 ổ cắm bằng tổng cả biển thấp nhưng chưa rõ cấp điện · EX, KL-01 · BOQ phân loại, model nguồn/pin/biển, circuit và sơ đồ lắp điện",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-076",
+    "text": "Kích thước/vật liệu/hướng lắp SĐTN; nhiều điểm “Bạn đang ở đây”; bảng hầm ngang và thiếu SĐTN tum/mái trong tệp · SĐTN-01-13, TN, EX · Danh sách vị trí/mã bảng, artwork theo hướng nhìn, kích thước bảng hầm, Z và phạm vi bảng tum/mái nếu có",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  },
+  {
+    "id": "F-RFI-077",
+    "text": "Phạm vi khối lượng KL: đơn vị 100m, trục hộp xây gạch/ống tôn, tuyến nước DN150/200 và ống phân phối CO₂ chưa có dòng chiều dài rõ · KL-01, CC/CCK/HK, kiến trúc · Quy tắc đo bóc, bảng phạm vi các bộ môn và BOQ có đơn vị/nhóm đối tượng đầy đủ",
+    "noteFile": "AVuong_PCCC_Ghi_nhan_phan08_trang116-135.md",
+    "status": "Cần đối chiếu theo hồ sơ; xem ghi nhận cập nhật"
+  }
+]

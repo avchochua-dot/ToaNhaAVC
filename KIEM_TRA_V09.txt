@@ -1,0 +1,8 @@
+KIỂM TRA V09
+
+- 31 kiểm tra chức năng trong trình duyệt: đạt. Gồm BOT / đỉnh máng, tiết diện, các tầng có BOT khác nhau, loại đoạn nối chéo tự suy diễn, phân biệt kết nối sơ đồ / tuyến vật lý, thang bộ và sàn biên, giữ cảnh báo ELV T1 / lỗ sàn, xuất JSON, tách tầng không đổi kết quả quét, công tắc đèn theo tầng / nhóm / toàn nhà, ban đêm độc lập, Reset và accordion.
+- 13 kiểm tra bộ rà AABB: đạt (bộ kernel giữ nguyên từ V08).
+- Trunking tầng 3 sau sửa: không có giao bao với dầm / thang bộ trong hình học đang dựng. Điều này không chứng minh mọi tuyến hoặc thiết kế đều hết xung đột.
+- Vẫn có ứng viên giao nhau điện nhẹ T1 với dầm và thang đứng với sàn; cần đối chiếu các bản vẽ liệt kê trong PHAM_VI_V09.txt.
+- Trình duyệt kiểm tra không có WebGL nên chạy Canvas dự phòng. Đã kiểm tra giao diện và logic; chưa kiểm tra ánh sáng / hiệu ứng trên GPU WebGL thực.
+- Mã / ảnh / CSS tách riêng; không cần Internet để mở. Giải nén toàn bộ trước khi mở index.html.

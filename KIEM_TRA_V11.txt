@@ -1,0 +1,7 @@
+V11: local Node / Three.js geometry and source checks PASSED.
+1034 inherited MEP records keep their ID / geometry fields from V10.
+249 water representations, 44 eligible pipe records, 205 excluded schematic / unresolved envelopes.
+24 WC branch envelopes verified against source centre-line heights; OD25.
+IDs, finite coordinates, orthogonal route points, source paths, upstream references, JS syntax and floor/system filtering checked.
+Local water-to-structure AABB scan: 68 candidate pairs; see JSON and scope report. No construction clearance approval implied.
+Browser UI not rerun in this turn.

@@ -1,0 +1,11 @@
+{
+  "PCCC": true,
+  "HVAC": true,
+  "inheritedRecords": 5658,
+  "wetHeads": 1136,
+  "PCCCconnections": 3586,
+  "HVACconnections": 1644,
+  "roofWaterHVACOverlaps": 0,
+  "roofPCCCOverlaps": 0,
+  "roofPCCCRouteHits": 0
+}

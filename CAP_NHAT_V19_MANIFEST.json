@@ -1,0 +1,68 @@
+{
+  "from": "V18",
+  "to": "V19",
+  "files": [
+    {
+      "path": "HUONG_DAN_V19.txt",
+      "bytes": 982,
+      "sha256": "a070af2751bef9ddbc15294f7d4215193684c851afba25c4ff6e6270063c81ad",
+      "action": "add"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2767,
+      "sha256": "ca847889fa1a34bbdf41e23da25f887c6d2e0c2f751cbfaf9e13c935f22a4b50",
+      "action": "replace"
+    },
+    {
+      "path": "TIM_KIEM_THIET_BI_V19.md",
+      "bytes": 3528,
+      "sha256": "ea30131621adbc4b11029bbb7444448dbdea6eea5b144c9c0800a382e67da97f",
+      "action": "add"
+    },
+    {
+      "path": "checks/device-search-v19.json",
+      "bytes": 1134,
+      "sha256": "c2014153e7adeb4c5a672d97d075cfd3bb90a94f5d097075b84bc53aaae082bf",
+      "action": "add"
+    },
+    {
+      "path": "css/device-search.css",
+      "bytes": 4870,
+      "sha256": "c24eb8eab876c0e61fd9bf9e0da44838c2f58fbc020e53c66f4f9ea7ad6ea6b4",
+      "action": "add"
+    },
+    {
+      "path": "index.html",
+      "bytes": 22530,
+      "sha256": "02a7cabf34f9b0a836f246369d442710737f7663f6286ccd39df37632257c623",
+      "action": "replace"
+    },
+    {
+      "path": "js/desktop.js",
+      "bytes": 13185,
+      "sha256": "ccc18d3f1091059d1a759e7cc447e2bfb784309cef42ea8a4c51939b6212d904",
+      "action": "replace"
+    },
+    {
+      "path": "js/device-search.js",
+      "bytes": 10211,
+      "sha256": "0a6cbc82fc9af04e4bb886262a2f1a93f357086bc5339fdb7dc6928a15b02112",
+      "action": "add"
+    },
+    {
+      "path": "tests/check-device-search.cjs",
+      "bytes": 7196,
+      "sha256": "97c9a0e3fc67be243028816802cf8e607108c2f72821574b9037a7f967da3dbe",
+      "action": "add"
+    },
+    {
+      "path": "tools/package_v19.py",
+      "bytes": 2558,
+      "sha256": "31e82c83a73a711724d2fcd488c7a7e1c12164d99238d2866f9a2999151597dd",
+      "action": "add"
+    }
+  ],
+  "delete": [],
+  "apply": "Giải nén và chép toàn bộ nội dung vào thư mục V18, giữ đúng các thư mục con."
+}

@@ -1,0 +1,28 @@
+V08 bổ sung phối hợp đa hệ và rà bao hình sơ bộ; không thay đổi mức độ chính xác hình học V07.
+
+TRỤ SỞ A VƯƠNG · V08 · PHỐI HỢP ĐA HỆ
+
+QUAN TRỌNG: Nhấp phải ZIP → Extract All / Giải nén tất cả. Mở index.html trong thư mục vừa giải nén, không mở trực tiếp từ bên trong ZIP. Giữ css, js, images cạnh index.html.
+
+CÁCH XEM TẤT CẢ THIẾT BỊ
+1. Bấm nút 07 Phối hợp tất cả hệ ở bảng trái. Điện, điện nhẹ, BMS và các tuyến cùng xuất hiện trong mô hình.
+2. Chọn Toàn bộ công trình hoặc một tầng ở bảng trái.
+3. Trong Phối hợp & lựa chọn xem ở bảng phải, bật/tắt riêng Điện / Điện nhẹ / BMS. Chọn Thiết bị + tuyến / Chỉ thiết bị / Chỉ tuyến / Khung + hệ kỹ thuật.
+4. Chọn nền Mờ / Đặc / Ẩn; kéo độ đậm nền khi xem mờ. Dùng các góc nhìn mặt bằng / mặt đứng / phối cảnh hoặc cắt X / Y / cao độ.
+5. Kéo Tách tầng để nhìn tuyến và thiết bị từng tầng. Đây chỉ là cách xem, không làm thay đổi vị trí lắp đặt dùng để quét.
+6. Chọn một thiết bị trên 3D hoặc Tra cứu thiết bị kỹ thuật rồi Cô lập thiết bị / Xem lân cận 3 m. Khoanh vùng lọc nguyên phần tử có bao hình giao vùng, không phải cắt đặc sáu mặt phẳng.
+7. Bỏ cô lập / khoanh vùng để hiện lại. Có thể đặt tên và lưu tối đa 12 góc nhìn trên trình duyệt đang dùng.
+8. Các lớp nhỏ (đèn, camera, máng…) bật/tắt trong Điện · Điện nhẹ · BMS. Mỗi bên chỉ mở một nhóm điều khiển.
+
+RÀ GIAO NHAU SƠ BỘ
+1. Bật các hệ / lớp và chọn tầng muốn rà. Chọn preset Thiết bị + tuyến nếu muốn rà cả hai.
+2. Mở Kiểm tra giao nhau sơ bộ. Chọn giữa các phần tử kỹ thuật và/hoặc với kết cấu, tường. Chọn loại cột / dầm / vách / tường / sàn.
+3. Bấm Quét phạm vi đang bật. Mặt cắt, cô lập và tách tầng không làm thay đổi phạm vi hình học quét: quét toàn bộ các lớp / tầng đã bật, theo preset thiết bị / tuyến.
+4. Kết quả chia Bao hình giao nhau / Xuyên sàn cần đối chiếu / Khoảng cách gần (nếu bật). Bấm kết quả để phóng đến vùng đánh dấu và cô lập cặp liên quan; nền xung quanh được lọc theo vùng lân cận.
+5. Bấm Bỏ đánh dấu & trở về phạm vi quét để phục hồi tầng và bộ lọc đã quét. Nếu đổi bộ lọc, thông báo yêu cầu quét lại sẽ hiện.
+6. Có thể xuất CSV UTF-8 hoặc JSON. CSV dùng dấu chấm phẩy; nếu Excel không tự tách cột, dùng Data → From Text/CSV và chọn delimiter semicolon.
+
+GIỚI HẠN RÀ GIAO NHAU
+Dùng khối bao AABB theo thiết bị và từng đoạn tuyến, không kiểm tra thể tích rắn chính xác. Không tự loại được mọi đầu nối hợp lệ, phần tử nằm trong vỏ thiết bị, lỗ mở chưa dựng hoặc hình bao sản phẩm thay đổi. Tuyến xuyên sàn cần đối chiếu lỗ chừa. Dung sai chồng lấn mặc định 20 mm; khoảng cách gần 50 mm chỉ là lựa chọn quan sát, không là tiêu chuẩn bảo trì. Kết quả không xác nhận thiết kế có hoặc không có xung đột. Hệ chưa dựng không được kiểm tra.
+Mô hình kiến trúc, kết cấu và MEP kế thừa V07 có các vị trí / nhánh / thiết bị lặp sơ bộ; không dùng số lượng phần tử mô hình làm khối lượng thi công.
+

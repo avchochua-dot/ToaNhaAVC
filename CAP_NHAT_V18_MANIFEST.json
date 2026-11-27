@@ -1,0 +1,92 @@
+{
+  "from": "V17",
+  "to": "V18",
+  "files": [
+    {
+      "path": "GIAO_DIEN_TIEN_DO_V18.md",
+      "bytes": 2703,
+      "sha256": "dfcae85a1aa34698ccfd507442cf3d5d5a17f5dd64b1abb04b17309cba8198ec",
+      "action": "add"
+    },
+    {
+      "path": "HUONG_DAN.txt",
+      "bytes": 3096,
+      "sha256": "eb917fe2ee022beaa941fb9f9fee7b0800fc193c47ceabd90bd5754ef81aa0ff",
+      "action": "replace"
+    },
+    {
+      "path": "HUONG_DAN_V18.txt",
+      "bytes": 3096,
+      "sha256": "eb917fe2ee022beaa941fb9f9fee7b0800fc193c47ceabd90bd5754ef81aa0ff",
+      "action": "add"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2200,
+      "sha256": "0a68aede8994faee8d7e38ca69b3fa13890343ba0bcf72138253b651c5fd9c18",
+      "action": "replace"
+    },
+    {
+      "path": "checks/browser-v18.json",
+      "bytes": 716,
+      "sha256": "031076cb2038e5e28fc3b004b88594ea95889082e300566f9894cebc9f130305",
+      "action": "add"
+    },
+    {
+      "path": "checks/desktop-v18.json",
+      "bytes": 212,
+      "sha256": "22b5b8dca38763c0e14e45aadfe9dd1ac8c21f1216ad11a2510f1e5bd946f8ff",
+      "action": "add"
+    },
+    {
+      "path": "css/desktop.css",
+      "bytes": 11613,
+      "sha256": "cf01d7d6b66f9e315bcab7cd29c6016d7a0712f436707a7d071110779c846e2d",
+      "action": "add"
+    },
+    {
+      "path": "index.html",
+      "bytes": 22431,
+      "sha256": "bd300f050142aad32369b8b818a985e686a301e71ae0232d1197d24038a99061",
+      "action": "replace"
+    },
+    {
+      "path": "js/desktop.js",
+      "bytes": 13185,
+      "sha256": "ce6e9c05931bf0624380ff917c08482ad06b45ead87cdb4f789600ecf8144d63",
+      "action": "add"
+    },
+    {
+      "path": "js/model.js",
+      "bytes": 46232,
+      "sha256": "7292a354736f712d25b231ea9cdba439a4eab4a29ee76e57f7d8cd751cb9f09a",
+      "action": "replace"
+    },
+    {
+      "path": "js/traffic.js",
+      "bytes": 25639,
+      "sha256": "ed0dd9a7967c94e01687d468394837abc648d1f925c5651d55af8deb73e44c44",
+      "action": "replace"
+    },
+    {
+      "path": "schedule/index.html",
+      "bytes": 1135482,
+      "sha256": "292661e7d45a96c24cd4733b8b2d42d7a60ffbe9ffb86f4114987e083ee7fa40",
+      "action": "add"
+    },
+    {
+      "path": "tests/check-desktop.cjs",
+      "bytes": 6356,
+      "sha256": "f19149b5b76d34fa577ce03d0a9e78ae762bfcd1df8ad6a9b495faa4fc615b2c",
+      "action": "add"
+    },
+    {
+      "path": "tools/package_v18.py",
+      "bytes": 2413,
+      "sha256": "6b4f64068a834cf2ef90e5a0057c6b99f29b415ee890fb84820654362f5028d4",
+      "action": "add"
+    }
+  ],
+  "delete": [],
+  "apply": "Giải nén và chép toàn bộ nội dung lên thư mục V17, giữ đúng các thư mục con."
+}

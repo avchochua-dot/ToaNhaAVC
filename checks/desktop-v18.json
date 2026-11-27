@@ -1,0 +1,9 @@
+{
+  "version": "V18",
+  "passed": true,
+  "checks": 10,
+  "sourceRecords": 13271,
+  "fireRecords": 7613,
+  "sourcePages": 694,
+  "note": "Node model/DOM integration; screen layout checked separately in browser"
+}

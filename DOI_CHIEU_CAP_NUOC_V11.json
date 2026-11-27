@@ -1,0 +1,4656 @@
+{
+  "version": "V11",
+  "receivedPDFPages": [
+    1,
+    15
+  ],
+  "counts": {
+    "water": 249,
+    "eligible": 44,
+    "excluded": 205,
+    "sourceBranches": 24,
+    "roofTanks": 2,
+    "localHeaters20L": 4
+  },
+  "method": "Local AABB water-to-structure review, tolerance 5 mm, surface contacts included; excludes V04 added facade/access objects and unfinished water envelopes",
+  "exclusions": [
+    {
+      "id": "W-PCCC-1",
+      "name": "Bể PCCC 1 · 24,96 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-2",
+      "name": "Bể PCCC 2 · 62,4 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-3",
+      "name": "Bể PCCC 3 · 13,65 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-4",
+      "name": "Bể PCCC 4 · 41,73 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-5",
+      "name": "Bể PCCC 5 · 17,42 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-6",
+      "name": "Bể PCCC 6 · 67,34 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-7",
+      "name": "Bể PCCC 7 · 21,97 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-8",
+      "name": "Bể PCCC 8 · 31,72 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-9",
+      "name": "Bể PCCC 9 · 72,41 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-10",
+      "name": "Bể PCCC 10 · 41,08 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-11",
+      "name": "Bể PCCC 11 · 108,42 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-12",
+      "name": "Bể PCCC 12 · 107,38 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-13",
+      "name": "Bể PCCC 13 · 27,95 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PCCC-14",
+      "name": "Bể PCCC 14 · 11,98 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-SH-1",
+      "name": "Bể sinh hoạt 1 · 35,49 m³ ghi trên W9",
+      "reason": "Hình nước bán trong suốt theo ô mặt bằng số hóa. Cao độ neo dưới hầm và ranh hộp bao là quy ước; chưa mô hình tường / đáy / nắp bể và các đường thông bể DN200. Không lấy dung tích từ kích thước hộp 3D. Cần các tờ chi tiết bể sau trang 15.",
+      "refs": [
+        "W9",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PUMP-GROUP",
+      "name": "Cụm 2 bơm sinh hoạt lên mái",
+      "reason": "Ký hiệu quan hệ nguồn; chưa có kích thước / bản vẽ chi tiết phòng bơm để chốt hình bao sản phẩm.",
+      "refs": [
+        "W7",
+        "W9"
+      ]
+    },
+    {
+      "id": "W-PUMP-1",
+      "name": "Bơm sinh hoạt 1 · 20 m³/h / 70 m",
+      "reason": "Vùng phòng bơm số hóa từ W9. Thân, chân bơm và khoảng cách đặt là ký hiệu, không phải kích thước chế tạo. Không mô phỏng lệnh vận hành thật.",
+      "refs": [
+        "W7",
+        "W9"
+      ]
+    },
+    {
+      "id": "W-PUMP-2",
+      "name": "Bơm sinh hoạt 2 · 20 m³/h / 70 m",
+      "reason": "Vùng phòng bơm số hóa từ W9. Thân, chân bơm và khoảng cách đặt là ký hiệu, không phải kích thước chế tạo. Không mô phỏng lệnh vận hành thật.",
+      "refs": [
+        "W7",
+        "W9"
+      ]
+    },
+    {
+      "id": "W-ROOF-BANK",
+      "name": "Cụm bồn mái · 2 × 10 m³",
+      "reason": "Ký hiệu 3D đặt tham chiếu trên vùng mái để đọc hệ thống. Chưa có mặt bằng mái P-1008; không xác nhận vị trí, kích thước, tải trọng hay chân bồn. Không nối các ống mái thành tuyến thi công tự suy diễn.",
+      "refs": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W-ROOF-1",
+      "name": "Bồn mái 1 · 10 m³ · ký hiệu chờ định vị",
+      "reason": "Chỉ là ký hiệu 3D tham chiếu; chiều cao / đường kính biểu diễn không có giá trị thiết kế. Cần mặt bằng mái và chi tiết chân / bồn, đường cấp–xả–tràn.",
+      "refs": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W-ROOF-2",
+      "name": "Bồn mái 2 · 10 m³ · ký hiệu chờ định vị",
+      "reason": "Chỉ là ký hiệu 3D tham chiếu; chiều cao / đường kính biểu diễn không có giá trị thiết kế. Cần mặt bằng mái và chi tiết chân / bồn, đường cấp–xả–tràn.",
+      "refs": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W-BOOST-GROUP",
+      "name": "Cụm 2 bơm tăng áp mái",
+      "reason": "Ký hiệu nhóm bơm để tra nguồn CWP, không phải thiết bị vật lý riêng.",
+      "refs": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W-BOOST-1",
+      "name": "Bơm tăng áp 1 · 10 m³/h / 20 m",
+      "reason": "Thông số theo nguyên lý W7. Ký hiệu đặt cạnh bồn để đọc quan hệ; chưa chốt vị trí và kích thước cụm bơm trên mái.",
+      "refs": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W-BOOST-2",
+      "name": "Bơm tăng áp 2 · 10 m³/h / 20 m",
+      "reason": "Thông số theo nguyên lý W7. Ký hiệu đặt cạnh bồn để đọc quan hệ; chưa chốt vị trí và kích thước cụm bơm trên mái.",
+      "refs": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PRESSURE-100",
+      "name": "Bình áp lực 100 L · ký hiệu",
+      "reason": "Hình trụ quy ước, chưa có kích thước bình, áp suất cài đặt hoặc vị trí lắp được xác nhận.",
+      "refs": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-1",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 1",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W10"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-2",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 2",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W11"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-3",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 3",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W11"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-4",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 4",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W12"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-5",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 5",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W12"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-6",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 6",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W12"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-7",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 7",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W13"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-8",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 8",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W13"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-9",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 9",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-10",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 10",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-11",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 11",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-12",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tầng 12",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CW-A-LOW-13",
+      "name": "CW cấp vùng dưới · WC nam · HKT1 · Tum / mái",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-CW-A-HIGH-6",
+      "name": "CW cấp vùng trên · WC nam · HKT1 · Tầng 6",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W12"
+      ]
+    },
+    {
+      "id": "W-CW-A-HIGH-7",
+      "name": "CW cấp vùng trên · WC nam · HKT1 · Tầng 7",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W13"
+      ]
+    },
+    {
+      "id": "W-CW-A-HIGH-8",
+      "name": "CW cấp vùng trên · WC nam · HKT1 · Tầng 8",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W13"
+      ]
+    },
+    {
+      "id": "W-CW-A-HIGH-9",
+      "name": "CW cấp vùng trên · WC nam · HKT1 · Tầng 9",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CW-A-HIGH-10",
+      "name": "CW cấp vùng trên · WC nam · HKT1 · Tầng 10",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CW-A-HIGH-11",
+      "name": "CW cấp vùng trên · WC nam · HKT1 · Tầng 11",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CW-A-HIGH-12",
+      "name": "CW cấp vùng trên · WC nam · HKT1 · Tầng 12",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CW-A-HIGH-13",
+      "name": "CW cấp vùng trên · WC nam · HKT1 · Tum / mái",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-CWP-A-10",
+      "name": "CWP tăng áp · WC nam · HKT1 · Tầng 10",
+      "reason": "Phân hệ tăng áp cấp WC T10–12 theo W7; chưa chốt định vị từng ống trong hộp kỹ thuật và các co mái nên chưa đưa vào quét.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CWP-A-11",
+      "name": "CWP tăng áp · WC nam · HKT1 · Tầng 11",
+      "reason": "Phân hệ tăng áp cấp WC T10–12 theo W7; chưa chốt định vị từng ống trong hộp kỹ thuật và các co mái nên chưa đưa vào quét.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CWP-A-12",
+      "name": "CWP tăng áp · WC nam · HKT1 · Tầng 12",
+      "reason": "Phân hệ tăng áp cấp WC T10–12 theo W7; chưa chốt định vị từng ống trong hộp kỹ thuật và các co mái nên chưa đưa vào quét.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CWP-A-13",
+      "name": "CWP tăng áp · WC nam · HKT1 · Tum / mái",
+      "reason": "Phân hệ tăng áp cấp WC T10–12 theo W7; chưa chốt định vị từng ống trong hộp kỹ thuật và các co mái nên chưa đưa vào quét.",
+      "refs": [
+        "W7",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PRV-A-6",
+      "name": "Cụm van giảm áp · WC nam · HKT1 · vùng tầng 6",
+      "reason": "Cao độ lắp thân van và hình bao quy ước; không đặt thông số áp suất đầu ra khi chưa có thiết kế chi tiết.",
+      "refs": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-1",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 1",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W10"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-2",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 2",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W11"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-3",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 3",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W11"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-4",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 4",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W12"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-5",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 5",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W12"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-6",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 6",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W12"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-7",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 7",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W13"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-8",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 8",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W13"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-9",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 9",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-10",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 10",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-11",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 11",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-12",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tầng 12",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CW-B-LOW-13",
+      "name": "CW cấp vùng dưới · WC nữ · HKT2 · Tum / mái",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-CW-B-HIGH-6",
+      "name": "CW cấp vùng trên · WC nữ · HKT2 · Tầng 6",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W12"
+      ]
+    },
+    {
+      "id": "W-CW-B-HIGH-7",
+      "name": "CW cấp vùng trên · WC nữ · HKT2 · Tầng 7",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W13"
+      ]
+    },
+    {
+      "id": "W-CW-B-HIGH-8",
+      "name": "CW cấp vùng trên · WC nữ · HKT2 · Tầng 8",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W13"
+      ]
+    },
+    {
+      "id": "W-CW-B-HIGH-9",
+      "name": "CW cấp vùng trên · WC nữ · HKT2 · Tầng 9",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CW-B-HIGH-10",
+      "name": "CW cấp vùng trên · WC nữ · HKT2 · Tầng 10",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CW-B-HIGH-11",
+      "name": "CW cấp vùng trên · WC nữ · HKT2 · Tầng 11",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CW-B-HIGH-12",
+      "name": "CW cấp vùng trên · WC nữ · HKT2 · Tầng 12",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CW-B-HIGH-13",
+      "name": "CW cấp vùng trên · WC nữ · HKT2 · Tum / mái",
+      "reason": "W6 có bảng DN50 ↔ PP-R OD63 trong khi bảng riêng W7 dùng DN50 / OD50. Giữ mâu thuẫn để xác nhận, không dùng bao D50 này quét xung đột. Cụm trục vùng áp lực được biểu diễn từ sơ đồ; chưa bóc đủ mọi co / liên kết cân bằng áp.",
+      "refs": [
+        "W7",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-CWP-B-10",
+      "name": "CWP tăng áp · WC nữ · HKT2 · Tầng 10",
+      "reason": "Phân hệ tăng áp cấp WC T10–12 theo W7; chưa chốt định vị từng ống trong hộp kỹ thuật và các co mái nên chưa đưa vào quét.",
+      "refs": [
+        "W7",
+        "W14"
+      ]
+    },
+    {
+      "id": "W-CWP-B-11",
+      "name": "CWP tăng áp · WC nữ · HKT2 · Tầng 11",
+      "reason": "Phân hệ tăng áp cấp WC T10–12 theo W7; chưa chốt định vị từng ống trong hộp kỹ thuật và các co mái nên chưa đưa vào quét.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CWP-B-12",
+      "name": "CWP tăng áp · WC nữ · HKT2 · Tầng 12",
+      "reason": "Phân hệ tăng áp cấp WC T10–12 theo W7; chưa chốt định vị từng ống trong hộp kỹ thuật và các co mái nên chưa đưa vào quét.",
+      "refs": [
+        "W7",
+        "W15"
+      ]
+    },
+    {
+      "id": "W-CWP-B-13",
+      "name": "CWP tăng áp · WC nữ · HKT2 · Tum / mái",
+      "reason": "Phân hệ tăng áp cấp WC T10–12 theo W7; chưa chốt định vị từng ống trong hộp kỹ thuật và các co mái nên chưa đưa vào quét.",
+      "refs": [
+        "W7",
+        "W7"
+      ]
+    },
+    {
+      "id": "W-PRV-B-6",
+      "name": "Cụm van giảm áp · WC nữ · HKT2 · vùng tầng 6",
+      "reason": "Cao độ lắp thân van và hình bao quy ước; không đặt thông số áp suất đầu ra khi chưa có thiết kế chi tiết.",
+      "refs": [
+        "W7"
+      ]
+    },
+    {
+      "id": "W-VALVE-1-A",
+      "name": "Van khóa D25 · WC nam · Tầng 1",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-VALVE-1-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 1",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-WC-1-A-0",
+      "name": "Xí bệt minh họa · Tầng 1 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-LA-1-A-0",
+      "name": "Lavabo minh họa · Tầng 1 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-WC-1-A-1",
+      "name": "Xí bệt minh họa · Tầng 1 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-LA-1-A-1",
+      "name": "Lavabo minh họa · Tầng 1 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-WC-1-B-0",
+      "name": "Xí bệt minh họa · Tầng 1 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-LA-1-B-0",
+      "name": "Lavabo minh họa · Tầng 1 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-WC-1-B-1",
+      "name": "Xí bệt minh họa · Tầng 1 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-LA-1-B-1",
+      "name": "Lavabo minh họa · Tầng 1 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W10"
+      ]
+    },
+    {
+      "id": "W-VALVE-2-A",
+      "name": "Van khóa D25 · WC nam · Tầng 2",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-VALVE-2-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 2",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-WC-2-A-0",
+      "name": "Xí bệt minh họa · Tầng 2 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-LA-2-A-0",
+      "name": "Lavabo minh họa · Tầng 2 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-WC-2-A-1",
+      "name": "Xí bệt minh họa · Tầng 2 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-LA-2-A-1",
+      "name": "Lavabo minh họa · Tầng 2 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-WC-2-B-0",
+      "name": "Xí bệt minh họa · Tầng 2 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-LA-2-B-0",
+      "name": "Lavabo minh họa · Tầng 2 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-WC-2-B-1",
+      "name": "Xí bệt minh họa · Tầng 2 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-LA-2-B-1",
+      "name": "Lavabo minh họa · Tầng 2 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-VALVE-3-A",
+      "name": "Van khóa D25 · WC nam · Tầng 3",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-VALVE-3-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 3",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-WC-3-A-0",
+      "name": "Xí bệt minh họa · Tầng 3 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-LA-3-A-0",
+      "name": "Lavabo minh họa · Tầng 3 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-WC-3-A-1",
+      "name": "Xí bệt minh họa · Tầng 3 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-LA-3-A-1",
+      "name": "Lavabo minh họa · Tầng 3 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-WC-3-B-0",
+      "name": "Xí bệt minh họa · Tầng 3 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-LA-3-B-0",
+      "name": "Lavabo minh họa · Tầng 3 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-WC-3-B-1",
+      "name": "Xí bệt minh họa · Tầng 3 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-LA-3-B-1",
+      "name": "Lavabo minh họa · Tầng 3 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W11"
+      ]
+    },
+    {
+      "id": "W-VALVE-4-A",
+      "name": "Van khóa D25 · WC nam · Tầng 4",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-VALVE-4-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 4",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-4-A-0",
+      "name": "Xí bệt minh họa · Tầng 4 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-4-A-0",
+      "name": "Lavabo minh họa · Tầng 4 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-4-A-1",
+      "name": "Xí bệt minh họa · Tầng 4 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-4-A-1",
+      "name": "Lavabo minh họa · Tầng 4 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-4-B-0",
+      "name": "Xí bệt minh họa · Tầng 4 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-4-B-0",
+      "name": "Lavabo minh họa · Tầng 4 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-4-B-1",
+      "name": "Xí bệt minh họa · Tầng 4 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-4-B-1",
+      "name": "Lavabo minh họa · Tầng 4 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-VALVE-5-A",
+      "name": "Van khóa D25 · WC nam · Tầng 5",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-VALVE-5-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 5",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-5-A-0",
+      "name": "Xí bệt minh họa · Tầng 5 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-5-A-0",
+      "name": "Lavabo minh họa · Tầng 5 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-5-A-1",
+      "name": "Xí bệt minh họa · Tầng 5 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-5-A-1",
+      "name": "Lavabo minh họa · Tầng 5 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-5-B-0",
+      "name": "Xí bệt minh họa · Tầng 5 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-5-B-0",
+      "name": "Lavabo minh họa · Tầng 5 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-5-B-1",
+      "name": "Xí bệt minh họa · Tầng 5 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-5-B-1",
+      "name": "Lavabo minh họa · Tầng 5 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-VALVE-6-A",
+      "name": "Van khóa D25 · WC nam · Tầng 6",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-VALVE-6-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 6",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-6-A-0",
+      "name": "Xí bệt minh họa · Tầng 6 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-6-A-0",
+      "name": "Lavabo minh họa · Tầng 6 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-6-A-1",
+      "name": "Xí bệt minh họa · Tầng 6 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-6-A-1",
+      "name": "Lavabo minh họa · Tầng 6 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-6-B-0",
+      "name": "Xí bệt minh họa · Tầng 6 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-6-B-0",
+      "name": "Lavabo minh họa · Tầng 6 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-WC-6-B-1",
+      "name": "Xí bệt minh họa · Tầng 6 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-LA-6-B-1",
+      "name": "Lavabo minh họa · Tầng 6 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W12"
+      ]
+    },
+    {
+      "id": "W-VALVE-7-A",
+      "name": "Van khóa D25 · WC nam · Tầng 7",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-VALVE-7-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 7",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-WC-7-A-0",
+      "name": "Xí bệt minh họa · Tầng 7 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-LA-7-A-0",
+      "name": "Lavabo minh họa · Tầng 7 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-WC-7-A-1",
+      "name": "Xí bệt minh họa · Tầng 7 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-LA-7-A-1",
+      "name": "Lavabo minh họa · Tầng 7 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-WC-7-B-0",
+      "name": "Xí bệt minh họa · Tầng 7 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-LA-7-B-0",
+      "name": "Lavabo minh họa · Tầng 7 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-WC-7-B-1",
+      "name": "Xí bệt minh họa · Tầng 7 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-LA-7-B-1",
+      "name": "Lavabo minh họa · Tầng 7 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-VALVE-8-A",
+      "name": "Van khóa D25 · WC nam · Tầng 8",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-VALVE-8-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 8",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-WC-8-A-0",
+      "name": "Xí bệt minh họa · Tầng 8 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-LA-8-A-0",
+      "name": "Lavabo minh họa · Tầng 8 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-WC-8-A-1",
+      "name": "Xí bệt minh họa · Tầng 8 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-LA-8-A-1",
+      "name": "Lavabo minh họa · Tầng 8 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-WC-8-B-0",
+      "name": "Xí bệt minh họa · Tầng 8 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-LA-8-B-0",
+      "name": "Lavabo minh họa · Tầng 8 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-WC-8-B-1",
+      "name": "Xí bệt minh họa · Tầng 8 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-LA-8-B-1",
+      "name": "Lavabo minh họa · Tầng 8 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W13"
+      ]
+    },
+    {
+      "id": "W-VALVE-9-A",
+      "name": "Van khóa D25 · WC nam · Tầng 9",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-VALVE-9-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 9",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-WC-9-A-0",
+      "name": "Xí bệt minh họa · Tầng 9 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-LA-9-A-0",
+      "name": "Lavabo minh họa · Tầng 9 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-WC-9-A-1",
+      "name": "Xí bệt minh họa · Tầng 9 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-LA-9-A-1",
+      "name": "Lavabo minh họa · Tầng 9 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-WC-9-B-0",
+      "name": "Xí bệt minh họa · Tầng 9 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-LA-9-B-0",
+      "name": "Lavabo minh họa · Tầng 9 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-WC-9-B-1",
+      "name": "Xí bệt minh họa · Tầng 9 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-LA-9-B-1",
+      "name": "Lavabo minh họa · Tầng 9 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-VALVE-10-A",
+      "name": "Van khóa D25 · WC nam · Tầng 10",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-VALVE-10-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 10",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-WC-10-A-0",
+      "name": "Xí bệt minh họa · Tầng 10 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-LA-10-A-0",
+      "name": "Lavabo minh họa · Tầng 10 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-WC-10-A-1",
+      "name": "Xí bệt minh họa · Tầng 10 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-LA-10-A-1",
+      "name": "Lavabo minh họa · Tầng 10 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-WC-10-B-0",
+      "name": "Xí bệt minh họa · Tầng 10 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-LA-10-B-0",
+      "name": "Lavabo minh họa · Tầng 10 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-WC-10-B-1",
+      "name": "Xí bệt minh họa · Tầng 10 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-LA-10-B-1",
+      "name": "Lavabo minh họa · Tầng 10 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W14"
+      ]
+    },
+    {
+      "id": "W-VALVE-11-A",
+      "name": "Van khóa D25 · WC nam · Tầng 11",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-VALVE-11-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 11",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-WC-11-A-0",
+      "name": "Xí bệt minh họa · Tầng 11 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-LA-11-A-0",
+      "name": "Lavabo minh họa · Tầng 11 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-WC-11-A-1",
+      "name": "Xí bệt minh họa · Tầng 11 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-LA-11-A-1",
+      "name": "Lavabo minh họa · Tầng 11 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-WC-11-B-0",
+      "name": "Xí bệt minh họa · Tầng 11 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-LA-11-B-0",
+      "name": "Lavabo minh họa · Tầng 11 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-WC-11-B-1",
+      "name": "Xí bệt minh họa · Tầng 11 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-LA-11-B-1",
+      "name": "Lavabo minh họa · Tầng 11 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-VALVE-12-A",
+      "name": "Van khóa D25 · WC nam · Tầng 12",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-VALVE-12-B",
+      "name": "Van khóa D25 · WC nữ · Tầng 12",
+      "reason": "Hình van và tay vận hành quy ước, không dùng quét khoảng hở bảo trì.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-WC-12-A-0",
+      "name": "Xí bệt minh họa · Tầng 12 · A1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-LA-12-A-0",
+      "name": "Lavabo minh họa · Tầng 12 · A1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-WC-12-A-1",
+      "name": "Xí bệt minh họa · Tầng 12 · A2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-LA-12-A-1",
+      "name": "Lavabo minh họa · Tầng 12 · A2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-WC-12-B-0",
+      "name": "Xí bệt minh họa · Tầng 12 · B1",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-LA-12-B-0",
+      "name": "Lavabo minh họa · Tầng 12 · B1",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-WC-12-B-1",
+      "name": "Xí bệt minh họa · Tầng 12 · B2",
+      "reason": "Không dựng ống thoát từ ký hiệu thiết bị cấp nước. Hình bao và cao độ thiết bị chưa có mã sản phẩm; không tham gia quét.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-LA-12-B-1",
+      "name": "Lavabo minh họa · Tầng 12 · B2",
+      "reason": "Cần chi tiết cấp nước vệ sinh và mã sản phẩm để xác định chân chờ, ống mềm, chiều cao lắp.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-HEATER-11-1",
+      "name": "Bình nước nóng 20 L · T11 · 1",
+      "reason": "Thân và cao độ lắp bình chưa có chi tiết sản phẩm; không dùng quét. Không suy ra có trục nước nóng trung tâm từ chú thích chung.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-HW-11-1",
+      "name": "HW-D20 cục bộ · T11 · 1",
+      "reason": "Dạng nhánh minh họa quanh bình, chưa trích đủ dây ống chi tiết nên không đưa vào quét xung đột.",
+      "refs": [
+        "W15",
+        "W6"
+      ]
+    },
+    {
+      "id": "W-HEATER-11-2",
+      "name": "Bình nước nóng 20 L · T11 · 2",
+      "reason": "Thân và cao độ lắp bình chưa có chi tiết sản phẩm; không dùng quét. Không suy ra có trục nước nóng trung tâm từ chú thích chung.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-HW-11-2",
+      "name": "HW-D20 cục bộ · T11 · 2",
+      "reason": "Dạng nhánh minh họa quanh bình, chưa trích đủ dây ống chi tiết nên không đưa vào quét xung đột.",
+      "refs": [
+        "W15",
+        "W6"
+      ]
+    },
+    {
+      "id": "W-HEATER-11-3",
+      "name": "Bình nước nóng 20 L · T11 · 3",
+      "reason": "Thân và cao độ lắp bình chưa có chi tiết sản phẩm; không dùng quét. Không suy ra có trục nước nóng trung tâm từ chú thích chung.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-HW-11-3",
+      "name": "HW-D20 cục bộ · T11 · 3",
+      "reason": "Dạng nhánh minh họa quanh bình, chưa trích đủ dây ống chi tiết nên không đưa vào quét xung đột.",
+      "refs": [
+        "W15",
+        "W6"
+      ]
+    },
+    {
+      "id": "W-HEATER-11-4",
+      "name": "Bình nước nóng 20 L · T11 · 4",
+      "reason": "Thân và cao độ lắp bình chưa có chi tiết sản phẩm; không dùng quét. Không suy ra có trục nước nóng trung tâm từ chú thích chung.",
+      "refs": [
+        "W15"
+      ]
+    },
+    {
+      "id": "W-HW-11-4",
+      "name": "HW-D20 cục bộ · T11 · 4",
+      "reason": "Dạng nhánh minh họa quanh bình, chưa trích đủ dây ống chi tiết nên không đưa vào quét xung đột.",
+      "refs": [
+        "W15",
+        "W6"
+      ]
+    }
+  ],
+  "results": [
+    {
+      "key": "KC:1015|W-CP-4",
+      "a": {
+        "id": "KC:1015",
+        "name": "Bản sàn · Tầng 4",
+        "level": 4,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-4",
+        "name": "CP · lên mái D75 · Tầng 4",
+        "level": 4,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.384185648907078e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        12.300000011920929,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          12.275000011920929,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          12.32500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1023|W-CP-4",
+      "a": {
+        "id": "KC:1023",
+        "name": "Bản sàn · Tầng 4",
+        "level": 4,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-4",
+        "name": "CP · lên mái D75 · Tầng 4",
+        "level": 4,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.384185648907078e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        12.300000011920929,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          12.275000011920929,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          12.32500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1321|W-CP-5",
+      "a": {
+        "id": "KC:1321",
+        "name": "Bản sàn · Tầng 5",
+        "level": 5,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-5",
+        "name": "CP · lên mái D75 · Tầng 5",
+        "level": 5,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.3841858265427618e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        15.60000001192093,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          15.57500001192093,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          15.62500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1329|W-CP-5",
+      "a": {
+        "id": "KC:1329",
+        "name": "Bản sàn · Tầng 5",
+        "level": 5,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-5",
+        "name": "CP · lên mái D75 · Tầng 5",
+        "level": 5,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.3841858265427618e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        15.60000001192093,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          15.57500001192093,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          15.62500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:160|W-CP-1",
+      "a": {
+        "id": "KC:160",
+        "name": "Bản sàn · Tầng 1",
+        "level": 1,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-1",
+        "name": "CP · lên mái D75 · Tầng 1",
+        "level": 1,
+        "refs": [
+          "W7",
+          "W10"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 9.536743150739824e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        1.500000047683716,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          1.4750000476837162,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          1.525000047683716,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1627|W-CP-6",
+      "a": {
+        "id": "KC:1627",
+        "name": "Bản sàn · Tầng 6",
+        "level": 6,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-6",
+        "name": "CP · lên mái D75 · Tầng 6",
+        "level": 6,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 4.768371297814156e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        18.90000002384186,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          18.87500002384186,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          18.925000023841857,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1635|W-CP-6",
+      "a": {
+        "id": "KC:1635",
+        "name": "Bản sàn · Tầng 6",
+        "level": 6,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-6",
+        "name": "CP · lên mái D75 · Tầng 6",
+        "level": 6,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 4.768371297814156e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        18.90000002384186,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          18.87500002384186,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          18.925000023841857,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:168|W-CP-1",
+      "a": {
+        "id": "KC:168",
+        "name": "Bản sàn · Tầng 1",
+        "level": 1,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-1",
+        "name": "CP · lên mái D75 · Tầng 1",
+        "level": 1,
+        "refs": [
+          "W7",
+          "W10"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 9.536743150739824e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        1.500000047683716,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          1.4750000476837162,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          1.525000047683716,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1917|W-CP-7",
+      "a": {
+        "id": "KC:1917",
+        "name": "Bản sàn · Tầng 7",
+        "level": 7,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-7",
+        "name": "CP · lên mái D75 · Tầng 7",
+        "level": 7,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.38418529363571e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        22.500000011920932,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          22.475000011920933,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          22.52500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1925|W-CP-7",
+      "a": {
+        "id": "KC:1925",
+        "name": "Bản sàn · Tầng 7",
+        "level": 7,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-7",
+        "name": "CP · lên mái D75 · Tầng 7",
+        "level": 7,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.38418529363571e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        22.500000011920932,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          22.475000011920933,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          22.52500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2217|W-CP-8",
+      "a": {
+        "id": "KC:2217",
+        "name": "Bản sàn · Tầng 8",
+        "level": 8,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-8",
+        "name": "CP · lên mái D75 · Tầng 8",
+        "level": 8,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.384185648907078e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        25.800000011920933,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          25.775000011920934,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          25.82500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2225|W-CP-8",
+      "a": {
+        "id": "KC:2225",
+        "name": "Bản sàn · Tầng 8",
+        "level": 8,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-8",
+        "name": "CP · lên mái D75 · Tầng 8",
+        "level": 8,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.384185648907078e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        25.800000011920933,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          25.775000011920934,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          25.82500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2518|W-CP-9",
+      "a": {
+        "id": "KC:2518",
+        "name": "Bản sàn · Tầng 9",
+        "level": 9,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-9",
+        "name": "CP · lên mái D75 · Tầng 9",
+        "level": 9,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.38418529363571e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        29.100000011920933,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          29.075000011920935,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          29.125000011920932,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2526|W-CP-9",
+      "a": {
+        "id": "KC:2526",
+        "name": "Bản sàn · Tầng 9",
+        "level": 9,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-9",
+        "name": "CP · lên mái D75 · Tầng 9",
+        "level": 9,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.38418529363571e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        29.100000011920933,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          29.075000011920935,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          29.125000011920932,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2806|W-CP-10",
+      "a": {
+        "id": "KC:2806",
+        "name": "Bản sàn · Tầng 10",
+        "level": 10,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-10",
+        "name": "CP · lên mái D75 · Tầng 10",
+        "level": 10,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.384185648907078e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        32.40000001192092,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          32.375000011920925,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          32.42500001192092,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2814|W-CP-10",
+      "a": {
+        "id": "KC:2814",
+        "name": "Bản sàn · Tầng 10",
+        "level": 10,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-10",
+        "name": "CP · lên mái D75 · Tầng 10",
+        "level": 10,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.384185648907078e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        32.40000001192092,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          32.375000011920925,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          32.42500001192092,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3088|W-CP-11",
+      "a": {
+        "id": "KC:3088",
+        "name": "Bản sàn · Tầng 11",
+        "level": 11,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-11",
+        "name": "CP · lên mái D75 · Tầng 11",
+        "level": 11,
+        "refs": [
+          "W7",
+          "W15"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.384185648907078e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        35.700000011920935,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          35.675000011920936,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          35.72500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3096|W-CP-11",
+      "a": {
+        "id": "KC:3096",
+        "name": "Bản sàn · Tầng 11",
+        "level": 11,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-11",
+        "name": "CP · lên mái D75 · Tầng 11",
+        "level": 11,
+        "refs": [
+          "W7",
+          "W15"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.384185648907078e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        35.700000011920935,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          35.675000011920936,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          35.72500001192093,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:327|W-CP-0",
+      "a": {
+        "id": "KC:327",
+        "name": "Khu WC nam",
+        "level": 1,
+        "category": "wall"
+      },
+      "b": {
+        "id": "W-CP-0",
+        "name": "CP · lên mái D75 · Tầng hầm",
+        "level": 0,
+        "refs": [
+          "W7",
+          "W9"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.07500000298023224,
+        0,
+        0.012500001490113988
+      ],
+      "distance": 1.907348634588857e-8,
+      "volume": 0,
+      "center": [
+        3.3,
+        1.4999999904632568,
+        17.43125000074506
+      ],
+      "box": {
+        "min": [
+          3.2624999985098837,
+          1.474999990463257,
+          17.40625000074506
+        ],
+        "max": [
+          3.337500001490116,
+          1.5249999904632567,
+          17.456250000745058
+        ]
+      }
+    },
+    {
+      "key": "KC:3376|W-CP-12",
+      "a": {
+        "id": "KC:3376",
+        "name": "Bản sàn · Tầng 12",
+        "level": 12,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-12",
+        "name": "CP · lên mái D75 · Tầng 12",
+        "level": 12,
+        "refs": [
+          "W7",
+          "W15"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 9.536743306171047e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        39.00000004768371,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          38.975000047683714,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          39.02500004768371,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3384|W-CP-12",
+      "a": {
+        "id": "KC:3384",
+        "name": "Bản sàn · Tầng 12",
+        "level": 12,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-12",
+        "name": "CP · lên mái D75 · Tầng 12",
+        "level": 12,
+        "refs": [
+          "W7",
+          "W15"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 9.536743306171047e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        39.00000004768371,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          38.975000047683714,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          39.02500004768371,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3671|W-CP-13",
+      "a": {
+        "id": "KC:3671",
+        "name": "Bản sàn · Tum / mái",
+        "level": 13,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-13",
+        "name": "CP · lên mái D75 · Tum / mái",
+        "level": 13,
+        "refs": [
+          "W7",
+          "W7"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.07500000298023224,
+        2.3841863594498136e-8,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0,
+      "center": [
+        2.75,
+        43.19999998807907,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          43.17499998807907,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          43.22499998807907,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3676|W-CP-13",
+      "a": {
+        "id": "KC:3676",
+        "name": "Mái tum +44,90 m",
+        "level": 13,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-13",
+        "name": "CP · lên mái D75 · Tum / mái",
+        "level": 13,
+        "refs": [
+          "W7",
+          "W7"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.07500000298023224,
+        2.384185648907078e-8,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0,
+      "center": [
+        2.75,
+        44.90000001192092,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          44.875000011920925,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          44.92500001192092,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:463|W-CP-2",
+      "a": {
+        "id": "KC:463",
+        "name": "Bản sàn · Tầng 2",
+        "level": 2,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-2",
+        "name": "CP · lên mái D75 · Tầng 2",
+        "level": 2,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.3841858265427618e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        5.700000011920928,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          5.675000011920928,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          5.725000011920929,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:471|W-CP-2",
+      "a": {
+        "id": "KC:471",
+        "name": "Bản sàn · Tầng 2",
+        "level": 2,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-2",
+        "name": "CP · lên mái D75 · Tầng 2",
+        "level": 2,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.3841858265427618e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        5.700000011920928,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          5.675000011920928,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          5.725000011920929,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:739|W-CP-3",
+      "a": {
+        "id": "KC:739",
+        "name": "Bản sàn · Tầng 3",
+        "level": 3,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-3",
+        "name": "CP · lên mái D75 · Tầng 3",
+        "level": 3,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.3841858265427618e-8,
+      "volume": 0,
+      "center": [
+        2.731249999254942,
+        9.000000011920928,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          8.975000011920928,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          9.025000011920929,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:747|W-CP-3",
+      "a": {
+        "id": "KC:747",
+        "name": "Bản sàn · Tầng 3",
+        "level": 3,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-3",
+        "name": "CP · lên mái D75 · Tầng 3",
+        "level": 3,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "contact",
+      "depth": [
+        0.03750000149011612,
+        0,
+        0.07500000298023224
+      ],
+      "distance": 2.3841858265427618e-8,
+      "volume": 0,
+      "center": [
+        2.768750000745058,
+        9.000000011920928,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          8.975000011920928,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          9.025000011920929,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:128|W-CP-H-MAIN",
+      "a": {
+        "id": "KC:128",
+        "name": "Khu WC nam",
+        "level": 0,
+        "category": "wall"
+      },
+      "b": {
+        "id": "W-CP-H-MAIN",
+        "name": "CP D75 trên trần hầm · BOD +3.760",
+        "level": 0,
+        "refs": [
+          "W9",
+          "W6"
+        ]
+      },
+      "kind": "overlap",
+      "depth": [
+        1.25,
+        0.07500000298023313,
+        0.012500001490113988
+      ],
+      "distance": 0,
+      "volume": 0.0011718751862643344,
+      "center": [
+        4.975,
+        0.46,
+        17.43125000074506
+      ],
+      "box": {
+        "min": [
+          4.35,
+          0.42249999850988346,
+          17.40625000074506
+        ],
+        "max": [
+          5.6,
+          0.4975000014901166,
+          17.456250000745058
+        ]
+      }
+    },
+    {
+      "key": "KC:129|W-CP-H-MAIN",
+      "a": {
+        "id": "KC:129",
+        "name": "Khu WC nam",
+        "level": 0,
+        "category": "wall"
+      },
+      "b": {
+        "id": "W-CP-H-MAIN",
+        "name": "CP D75 trên trần hầm · BOD +3.760",
+        "level": 0,
+        "refs": [
+          "W9",
+          "W6"
+        ]
+      },
+      "kind": "overlap",
+      "depth": [
+        0.9499999999999997,
+        0.07500000298023313,
+        0.012500001490113988
+      ],
+      "distance": 0,
+      "volume": 0.0008906251415608939,
+      "center": [
+        3.875,
+        0.46,
+        17.43125000074506
+      ],
+      "box": {
+        "min": [
+          3.4000000000000004,
+          0.42249999850988346,
+          17.40625000074506
+        ],
+        "max": [
+          4.35,
+          0.4975000014901166,
+          17.456250000745058
+        ]
+      }
+    },
+    {
+      "key": "KC:130|W-CP-H-MAIN",
+      "a": {
+        "id": "KC:130",
+        "name": "Sảnh thang",
+        "level": 0,
+        "category": "wall"
+      },
+      "b": {
+        "id": "W-CP-H-MAIN",
+        "name": "CP D75 trên trần hầm · BOD +3.760",
+        "level": 0,
+        "refs": [
+          "W9",
+          "W6"
+        ]
+      },
+      "kind": "overlap",
+      "depth": [
+        0.15000000000000213,
+        0.07500000298023313,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0008437500670552487,
+      "center": [
+        5.6,
+        0.46,
+        17.4
+      ],
+      "box": {
+        "min": [
+          5.524999999999999,
+          0.42249999850988346,
+          17.362499998509882
+        ],
+        "max": [
+          5.675000000000001,
+          0.4975000014901166,
+          17.437500001490115
+        ]
+      }
+    },
+    {
+      "key": "KC:127|W-CP-0",
+      "a": {
+        "id": "KC:127",
+        "name": "Khu WC nam",
+        "level": 0,
+        "category": "wall"
+      },
+      "b": {
+        "id": "W-CP-0",
+        "name": "CP · lên mái D75 · Tầng hầm",
+        "level": 0,
+        "refs": [
+          "W7",
+          "W9"
+        ]
+      },
+      "kind": "overlap",
+      "depth": [
+        0.07500000298023224,
+        0.8399999809265135,
+        0.012500001490113988
+      ],
+      "distance": 0,
+      "volume": 0.000787500107288227,
+      "center": [
+        3.3,
+        0.8800000095367431,
+        17.43125000074506
+      ],
+      "box": {
+        "min": [
+          3.2624999985098837,
+          0.4600000190734863,
+          17.40625000074506
+        ],
+        "max": [
+          3.337500001490116,
+          1.2999999999999998,
+          17.456250000745058
+        ]
+      }
+    },
+    {
+      "key": "KC:127|W-CP-H-MAIN",
+      "a": {
+        "id": "KC:127",
+        "name": "Khu WC nam",
+        "level": 0,
+        "category": "wall"
+      },
+      "b": {
+        "id": "W-CP-H-MAIN",
+        "name": "CP D75 trên trần hầm · BOD +3.760",
+        "level": 0,
+        "refs": [
+          "W9",
+          "W6"
+        ]
+      },
+      "kind": "overlap",
+      "depth": [
+        0.10000004768371529,
+        0.07500000298023313,
+        0.012500001490113988
+      ],
+      "distance": 0,
+      "volume": 0.00009375005960463694,
+      "center": [
+        3.3499999761581423,
+        0.46,
+        17.43125000074506
+      ],
+      "box": {
+        "min": [
+          3.2999999523162846,
+          0.42249999850988346,
+          17.40625000074506
+        ],
+        "max": [
+          3.4,
+          0.4975000014901166,
+          17.456250000745058
+        ]
+      }
+    },
+    {
+      "key": "KC:173|W-CP-0",
+      "a": {
+        "id": "KC:173",
+        "name": "Bản sàn · Tầng 1",
+        "level": 1,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-0",
+        "name": "CP · lên mái D75 · Tầng hầm",
+        "level": 0,
+        "refs": [
+          "W7",
+          "W9"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.1999999809265136,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0011249999821185996,
+      "center": [
+        3.3,
+        1.399999990463257,
+        17.4
+      ],
+      "box": {
+        "min": [
+          3.2624999985098837,
+          1.3000000000000003,
+          17.362499998509882
+        ],
+        "max": [
+          3.337500001490116,
+          1.4999999809265137,
+          17.437500001490115
+        ]
+      }
+    },
+    {
+      "key": "KC:3671|W-CP-12",
+      "a": {
+        "id": "KC:3671",
+        "name": "Bản sàn · Tum / mái",
+        "level": 13,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-12",
+        "name": "CP · lên mái D75 · Tầng 12",
+        "level": 12,
+        "refs": [
+          "W7",
+          "W15"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.19999990463256978,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0011249995529651312,
+      "center": [
+        2.75,
+        43.09999995231628,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          43,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          43.19999990463256,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2806|W-CP-9",
+      "a": {
+        "id": "KC:2806",
+        "name": "Bản sàn · Tầng 10",
+        "level": 10,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-9",
+        "name": "CP · lên mái D75 · Tầng 9",
+        "level": 9,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814635,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482658,
+      "center": [
+        2.731249999254942,
+        32.299999988079065,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          32.19999999999999,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          32.39999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2814|W-CP-9",
+      "a": {
+        "id": "KC:2814",
+        "name": "Bản sàn · Tầng 10",
+        "level": 10,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-9",
+        "name": "CP · lên mái D75 · Tầng 9",
+        "level": 9,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814635,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482658,
+      "center": [
+        2.768750000745058,
+        32.299999988079065,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          32.19999999999999,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          32.39999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3376|W-CP-11",
+      "a": {
+        "id": "KC:3376",
+        "name": "Bản sàn · Tầng 12",
+        "level": 12,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-11",
+        "name": "CP · lên mái D75 · Tầng 11",
+        "level": 11,
+        "refs": [
+          "W7",
+          "W15"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814635,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482658,
+      "center": [
+        2.731249999254942,
+        38.899999988079074,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          38.8,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          38.99999997615815,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3384|W-CP-11",
+      "a": {
+        "id": "KC:3384",
+        "name": "Bản sàn · Tầng 12",
+        "level": 12,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-11",
+        "name": "CP · lên mái D75 · Tầng 11",
+        "level": 11,
+        "refs": [
+          "W7",
+          "W15"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814635,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482658,
+      "center": [
+        2.768750000745058,
+        38.899999988079074,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          38.8,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          38.99999997615815,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1627|W-CP-5",
+      "a": {
+        "id": "KC:1627",
+        "name": "Bản sàn · Tầng 6",
+        "level": 6,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-5",
+        "name": "CP · lên mái D75 · Tầng 5",
+        "level": 5,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.1999999761581428,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482558,
+      "center": [
+        2.731249999254942,
+        18.799999988079072,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          18.700000000000003,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          18.899999976158142,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1635|W-CP-5",
+      "a": {
+        "id": "KC:1635",
+        "name": "Bản sàn · Tầng 6",
+        "level": 6,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-5",
+        "name": "CP · lên mái D75 · Tầng 5",
+        "level": 5,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.1999999761581428,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482558,
+      "center": [
+        2.768750000745058,
+        18.799999988079072,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          18.700000000000003,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          18.899999976158142,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2518|W-CP-8",
+      "a": {
+        "id": "KC:2518",
+        "name": "Bản sàn · Tầng 9",
+        "level": 9,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-8",
+        "name": "CP · lên mái D75 · Tầng 8",
+        "level": 8,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.1999999761581428,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482558,
+      "center": [
+        2.731249999254942,
+        28.999999988079075,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          28.900000000000006,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          29.099999976158145,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2526|W-CP-8",
+      "a": {
+        "id": "KC:2526",
+        "name": "Bản sàn · Tầng 9",
+        "level": 9,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-8",
+        "name": "CP · lên mái D75 · Tầng 8",
+        "level": 8,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.1999999761581428,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482558,
+      "center": [
+        2.768750000745058,
+        28.999999988079075,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          28.900000000000006,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          29.099999976158145,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1015|W-CP-3",
+      "a": {
+        "id": "KC:1015",
+        "name": "Bản sàn · Tầng 4",
+        "level": 4,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-3",
+        "name": "CP · lên mái D75 · Tầng 3",
+        "level": 3,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814102,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482508,
+      "center": [
+        2.731249999254942,
+        12.199999988079071,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          12.100000000000001,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          12.29999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1023|W-CP-3",
+      "a": {
+        "id": "KC:1023",
+        "name": "Bản sàn · Tầng 4",
+        "level": 4,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-3",
+        "name": "CP · lên mái D75 · Tầng 3",
+        "level": 3,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814102,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482508,
+      "center": [
+        2.768750000745058,
+        12.199999988079071,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          12.100000000000001,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          12.29999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1321|W-CP-4",
+      "a": {
+        "id": "KC:1321",
+        "name": "Bản sàn · Tầng 5",
+        "level": 5,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-4",
+        "name": "CP · lên mái D75 · Tầng 4",
+        "level": 4,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814102,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482508,
+      "center": [
+        2.731249999254942,
+        15.499999988079072,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          15.400000000000002,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          15.599999976158141,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1329|W-CP-4",
+      "a": {
+        "id": "KC:1329",
+        "name": "Bản sàn · Tầng 5",
+        "level": 5,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-4",
+        "name": "CP · lên mái D75 · Tầng 4",
+        "level": 4,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814102,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482508,
+      "center": [
+        2.768750000745058,
+        15.499999988079072,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          15.400000000000002,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          15.599999976158141,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:739|W-CP-2",
+      "a": {
+        "id": "KC:739",
+        "name": "Bản sàn · Tầng 3",
+        "level": 3,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-2",
+        "name": "CP · lên mái D75 · Tầng 2",
+        "level": 2,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814102,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482508,
+      "center": [
+        2.731249999254942,
+        8.89999998807907,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          8.8,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          8.99999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:747|W-CP-2",
+      "a": {
+        "id": "KC:747",
+        "name": "Bản sàn · Tầng 3",
+        "level": 3,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-2",
+        "name": "CP · lên mái D75 · Tầng 2",
+        "level": 2,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615814102,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482508,
+      "center": [
+        2.768750000745058,
+        8.89999998807907,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          8.8,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          8.99999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2217|W-CP-7",
+      "a": {
+        "id": "KC:2217",
+        "name": "Bản sàn · Tầng 8",
+        "level": 8,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-7",
+        "name": "CP · lên mái D75 · Tầng 7",
+        "level": 7,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615813925,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482457,
+      "center": [
+        2.731249999254942,
+        25.69999998807907,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          25.6,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          25.79999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2225|W-CP-7",
+      "a": {
+        "id": "KC:2225",
+        "name": "Bản sàn · Tầng 8",
+        "level": 8,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-7",
+        "name": "CP · lên mái D75 · Tầng 7",
+        "level": 7,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615813925,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482457,
+      "center": [
+        2.768750000745058,
+        25.69999998807907,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          25.6,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          25.79999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3088|W-CP-10",
+      "a": {
+        "id": "KC:3088",
+        "name": "Bản sàn · Tầng 11",
+        "level": 11,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-10",
+        "name": "CP · lên mái D75 · Tầng 10",
+        "level": 10,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615813925,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482457,
+      "center": [
+        2.731249999254942,
+        35.59999998807907,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          35.5,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          35.69999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3096|W-CP-10",
+      "a": {
+        "id": "KC:3096",
+        "name": "Bản sàn · Tầng 11",
+        "level": 11,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-10",
+        "name": "CP · lên mái D75 · Tầng 10",
+        "level": 10,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999997615813925,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999776482457,
+      "center": [
+        2.768750000745058,
+        35.59999998807907,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          35.5,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          35.69999997615814,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1917|W-CP-6",
+      "a": {
+        "id": "KC:1917",
+        "name": "Bản sàn · Tầng 7",
+        "level": 7,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-6",
+        "name": "CP · lên mái D75 · Tầng 6",
+        "level": 6,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999995231628276,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999105930191,
+      "center": [
+        2.731249999254942,
+        22.399999976158142,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          22.3,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          22.499999952316283,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1925|W-CP-6",
+      "a": {
+        "id": "KC:1925",
+        "name": "Bản sàn · Tầng 7",
+        "level": 7,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-6",
+        "name": "CP · lên mái D75 · Tầng 6",
+        "level": 6,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.19999995231628276,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624999105930191,
+      "center": [
+        2.768750000745058,
+        22.399999976158142,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          22.3,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          22.499999952316283,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:463|W-CP-1",
+      "a": {
+        "id": "KC:463",
+        "name": "Bản sàn · Tầng 2",
+        "level": 2,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-1",
+        "name": "CP · lên mái D75 · Tầng 1",
+        "level": 1,
+        "refs": [
+          "W7",
+          "W10"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.199999904632568,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624997764825607,
+      "center": [
+        2.731249999254942,
+        5.599999952316284,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.706249999254942,
+          5.5,
+          17.762499998509885
+        ],
+        "max": [
+          2.756249999254942,
+          5.699999904632568,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:471|W-CP-1",
+      "a": {
+        "id": "KC:471",
+        "name": "Bản sàn · Tầng 2",
+        "level": 2,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-1",
+        "name": "CP · lên mái D75 · Tầng 1",
+        "level": 1,
+        "refs": [
+          "W7",
+          "W10"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.03750000149011612,
+        0.199999904632568,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0005624997764825607,
+      "center": [
+        2.768750000745058,
+        5.599999952316284,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.743750000745058,
+          5.5,
+          17.762499998509885
+        ],
+        "max": [
+          2.793750000745058,
+          5.699999904632568,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2971|W-CP-10",
+      "a": {
+        "id": "KC:2971",
+        "name": "WC nam",
+        "level": 10,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-10",
+        "name": "CP · lên mái D75 · Tầng 10",
+        "level": 10,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.025000000000005684,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0001406250111759031,
+      "center": [
+        2.75,
+        32.420500000000004,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          32.395500000000006,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          32.4455,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3253|W-CP-11",
+      "a": {
+        "id": "KC:3253",
+        "name": "WC nam",
+        "level": 11,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-11",
+        "name": "CP · lên mái D75 · Tầng 11",
+        "level": 11,
+        "refs": [
+          "W7",
+          "W15"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.025000000000005684,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0001406250111759031,
+      "center": [
+        2.75,
+        35.72050000000001,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          35.69550000000001,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          35.74550000000001,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:3561|W-CP-12",
+      "a": {
+        "id": "KC:3561",
+        "name": "WC nam",
+        "level": 12,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-12",
+        "name": "CP · lên mái D75 · Tầng 12",
+        "level": 12,
+        "refs": [
+          "W7",
+          "W15"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.025000000000005684,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0001406250111759031,
+      "center": [
+        2.75,
+        39.020500000000006,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          38.99550000000001,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          39.045500000000004,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:628|W-CP-2",
+      "a": {
+        "id": "KC:628",
+        "name": "WC nam",
+        "level": 2,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-2",
+        "name": "CP · lên mái D75 · Tầng 2",
+        "level": 2,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.025000000000000355,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.00014062501117587312,
+      "center": [
+        2.75,
+        5.7205,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          5.6955,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          5.745500000000001,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:345|W-CP-1",
+      "a": {
+        "id": "KC:345",
+        "name": "WC nam",
+        "level": 1,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-1",
+        "name": "CP · lên mái D75 · Tầng 1",
+        "level": 1,
+        "refs": [
+          "W7",
+          "W10"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.02499999999999991,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.0001406250111758706,
+      "center": [
+        2.75,
+        1.5205,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          1.4955,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          1.5454999999999999,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1180|W-CP-4",
+      "a": {
+        "id": "KC:1180",
+        "name": "WC nam",
+        "level": 4,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-4",
+        "name": "CP · lên mái D75 · Tầng 4",
+        "level": 4,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.02499999999999858,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.00014062501117586312,
+      "center": [
+        2.75,
+        12.3205,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          12.295499999999999,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          12.3455,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1486|W-CP-5",
+      "a": {
+        "id": "KC:1486",
+        "name": "WC nam",
+        "level": 5,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-5",
+        "name": "CP · lên mái D75 · Tầng 5",
+        "level": 5,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.02499999999999858,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.00014062501117586312,
+      "center": [
+        2.75,
+        15.620499999999998,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          15.595499999999998,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          15.645499999999998,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:1800|W-CP-6",
+      "a": {
+        "id": "KC:1800",
+        "name": "WC nam",
+        "level": 6,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-6",
+        "name": "CP · lên mái D75 · Tầng 6",
+        "level": 6,
+        "refs": [
+          "W7",
+          "W12"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.02499999999999858,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.00014062501117586312,
+      "center": [
+        2.75,
+        18.920499999999997,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          18.8955,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          18.945499999999996,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2082|W-CP-7",
+      "a": {
+        "id": "KC:2082",
+        "name": "WC nam",
+        "level": 7,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-7",
+        "name": "CP · lên mái D75 · Tầng 7",
+        "level": 7,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.02499999999999858,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.00014062501117586312,
+      "center": [
+        2.75,
+        22.5205,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          22.4955,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          22.545499999999997,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2382|W-CP-8",
+      "a": {
+        "id": "KC:2382",
+        "name": "WC nam",
+        "level": 8,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-8",
+        "name": "CP · lên mái D75 · Tầng 8",
+        "level": 8,
+        "refs": [
+          "W7",
+          "W13"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.02499999999999858,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.00014062501117586312,
+      "center": [
+        2.75,
+        25.8205,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          25.7955,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          25.845499999999998,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:2683|W-CP-9",
+      "a": {
+        "id": "KC:2683",
+        "name": "WC nam",
+        "level": 9,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-9",
+        "name": "CP · lên mái D75 · Tầng 9",
+        "level": 9,
+        "refs": [
+          "W7",
+          "W14"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.02499999999999858,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.00014062501117586312,
+      "center": [
+        2.75,
+        29.1205,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          29.0955,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          29.1455,
+          17.837500001490117
+        ]
+      }
+    },
+    {
+      "key": "KC:904|W-CP-3",
+      "a": {
+        "id": "KC:904",
+        "name": "WC nam",
+        "level": 3,
+        "category": "slab"
+      },
+      "b": {
+        "id": "W-CP-3",
+        "name": "CP · lên mái D75 · Tầng 3",
+        "level": 3,
+        "refs": [
+          "W7",
+          "W11"
+        ]
+      },
+      "kind": "penetration",
+      "depth": [
+        0.07500000298023224,
+        0.02499999999999858,
+        0.07500000298023224
+      ],
+      "distance": 0,
+      "volume": 0.00014062501117586312,
+      "center": [
+        2.75,
+        9.020499999999998,
+        17.8
+      ],
+      "box": {
+        "min": [
+          2.712499998509884,
+          8.995499999999998,
+          17.762499998509885
+        ],
+        "max": [
+          2.787500001490116,
+          9.045499999999999,
+          17.837500001490117
+        ]
+      }
+    }
+  ]
+}

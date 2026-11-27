@@ -1,0 +1,25 @@
+{
+  "version": "V18",
+  "method": "Chrome UI through CUA; technical data checked separately in Node",
+  "passed": true,
+  "observed": {
+    "embeddedSchedule": true,
+    "sourceRows": 84,
+    "executableTasks": 66,
+    "scheduleFilterMEP": 6,
+    "rotationStartStopLabels": [
+      "Dừng xoay",
+      "Tự xoay"
+    ],
+    "legendVisibleToggle": [
+      false,
+      true,
+      false
+    ],
+    "labelsEnabledPressed": true,
+    "progressStateRetainedOnReturn": true
+  },
+  "limitations": [
+    "Full-building all-systems redraw in the cloud browser is slow; first redraw after enabling annotations may delay the next browser action. Mobile layout is responsive CSS and was not tested on a physical phone."
+  ]
+}

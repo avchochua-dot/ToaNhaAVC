@@ -1,0 +1,146 @@
+{
+  "version": "V17",
+  "passed": true,
+  "method": "VM + DOM model harness; browser observations recorded separately",
+  "records": 7613,
+  "counts": {
+    "tankSymbol": 1,
+    "junction": 1303,
+    "pipe": 2568,
+    "pumpElectric": 1,
+    "valve": 64,
+    "pumpPanel": 3,
+    "pumpDiesel": 1,
+    "pumpJockey": 1,
+    "pressureVessel": 1,
+    "flowSwitch": 28,
+    "headUpright": 295,
+    "headUnderDuct": 22,
+    "hoseCabinet": 14,
+    "dryOutlet": 13,
+    "headPendant": 819,
+    "hydrant": 2,
+    "fdc": 3,
+    "facp": 1,
+    "heat": 62,
+    "logical": 696,
+    "conventionalHeat": 71,
+    "smoke": 220,
+    "smokeAbove": 70,
+    "mcp": 26,
+    "sounder": 26,
+    "speaker": 26,
+    "monitorModule": 17,
+    "co2Bottle": 58,
+    "gasNozzle": 20,
+    "gasPanel": 19,
+    "gasSmoke": 19,
+    "gasHeat": 26,
+    "gasRelease": 19,
+    "gasAbort": 19,
+    "gasEvacuate": 19,
+    "gasNoEntry": 19,
+    "pilotBottle": 19,
+    "exit": 59,
+    "lowSign": 56,
+    "exitDirection": 26,
+    "emergency": 119,
+    "escapeBoard": 36,
+    "fanSmoke": 3,
+    "fanMakeup": 3,
+    "fanPressure": 6,
+    "ductNode": 84,
+    "duct": 304,
+    "fireDamper": 12,
+    "grille": 139,
+    "externalTerminal": 6,
+    "fanPanel": 12,
+    "extinguisher": 59,
+    "automaticBall": 13,
+    "accessSymbol": 1,
+    "gasPressureSwitch": 19,
+    "gasBell": 19,
+    "gasHorn": 19,
+    "alarmValve": 4,
+    "support": 22,
+    "fireLiftInterface": 1
+  },
+  "connections": 3586,
+  "geometry": {
+    "routes": 2872,
+    "arcs": 1738,
+    "vertices": 1689454
+  },
+  "roof": {
+    "method": "Canonical AABB of fan + base and duct pieces versus inherited tanks / HVAC bodies; no manufacturer maintenance envelope",
+    "overlaps": [],
+    "routeHits": [],
+    "separation": [
+      {
+        "exhaust": "F-TM-SEF01-OUTSIDE",
+        "intake": "F-TM-CKB02-OUTSIDE",
+        "horizontalM": 16.32482771731451,
+        "verticalM": 3.3999999999999915,
+        "flag": false
+      },
+      {
+        "exhaust": "F-TM-SEF01-OUTSIDE",
+        "intake": "F-TM-CKB03-OUTSIDE",
+        "horizontalM": 10.252804494381037,
+        "verticalM": 1.749999999999993,
+        "flag": false
+      },
+      {
+        "exhaust": "F-TM-SEF01-OUTSIDE",
+        "intake": "F-TM-PAF03-OUTSIDE",
+        "horizontalM": 9.569221493935647,
+        "verticalM": 1.749999999999993,
+        "flag": false
+      },
+      {
+        "exhaust": "F-TM-SEF01-OUTSIDE",
+        "intake": "F-TM-PAF06-OUTSIDE",
+        "horizontalM": 11.38639539099183,
+        "verticalM": 3.3999999999999915,
+        "flag": false
+      },
+      {
+        "exhaust": "F-TM-SEF02-OUTSIDE",
+        "intake": "F-TM-CKB02-OUTSIDE",
+        "horizontalM": 20.082330542046158,
+        "verticalM": 3.3999999999999915,
+        "flag": false
+      },
+      {
+        "exhaust": "F-TM-SEF02-OUTSIDE",
+        "intake": "F-TM-CKB03-OUTSIDE",
+        "horizontalM": 14.4138821973818,
+        "verticalM": 1.749999999999993,
+        "flag": false
+      },
+      {
+        "exhaust": "F-TM-SEF02-OUTSIDE",
+        "intake": "F-TM-PAF03-OUTSIDE",
+        "horizontalM": 14.008925726121896,
+        "verticalM": 1.749999999999993,
+        "flag": false
+      },
+      {
+        "exhaust": "F-TM-SEF02-OUTSIDE",
+        "intake": "F-TM-PAF06-OUTSIDE",
+        "horizontalM": 15.917600321656524,
+        "verticalM": 3.3999999999999915,
+        "flag": false
+      }
+    ],
+    "notice": "Khoảng đầu miệng mới là tọa độ tâm biểu diễn. Chưa kiểm mọi cửa mở/miệng hút thực; chưa kết luận đáp ứng khoảng cách 5 m / 1,5 m / 2 m."
+  },
+  "batching": {
+    "batches": 273,
+    "triangles": 1625884,
+    "batchedRecords": 6767
+  },
+  "sourcePages": 135,
+  "unresolvedQuantityRows": 10,
+  "inheritedRecords": 5658
+}

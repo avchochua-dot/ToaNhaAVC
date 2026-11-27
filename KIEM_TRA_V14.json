@@ -1,0 +1,67 @@
+{
+  "geometry": {
+    "checks": 29726,
+    "records": 2860,
+    "water": 1826,
+    "inheritedNonwater": 1034,
+    "eligible": 786,
+    "excluded": 1040,
+    "registeredConnections": 1466,
+    "devicePorts": 905,
+    "maxGapMetres": 7.105427357601002e-15,
+    "elbows": 1058,
+    "renderSegments": 3385,
+    "counts": {
+      "toilets": 54,
+      "basins": 54,
+      "sinks": 5,
+      "urinals": 24,
+      "showers": 18,
+      "heaters": 7,
+      "tanks": 2,
+      "domesticPumps": 2,
+      "boosters": 2,
+      "sumpPumps": 8,
+      "blowers": 2,
+      "airlifts": 3
+    },
+    "retainedSourceRoutes": 528,
+    "movedDevices": 186,
+    "maxExposedTailMetres": 0.14000000000000012
+  },
+  "wallHosting": {
+    "hosts": 288,
+    "concealed": 561,
+    "transitions": 45,
+    "invalid": []
+  },
+  "independentSolids": {
+    "samples": 168762,
+    "unhosted": [],
+    "columnHits": [],
+    "bodyColumnHits": []
+  },
+  "clash": {
+    "primitiveCount": 6525,
+    "waterPrimitiveCount": 2584,
+    "eligibleRecords": 786,
+    "taggedHostPrimitives": 522,
+    "allowedHostPairs": 947,
+    "hiddenPipesStillChecked": true,
+    "canonicalBoundsUnchanged": true,
+    "candidates": 1363,
+    "byKind": {
+      "contact": 115,
+      "overlap": 481,
+      "penetration": 767
+    },
+    "wallHosting": {
+      "checkedParts": 561,
+      "invalid": 0,
+      "notice": "Chỉ bỏ qua bao giao nhau với đúng tường đỡ đã kiểm tra; cột, dầm và vách khác vẫn quét."
+    }
+  },
+  "renderedConnectionGaps": [],
+  "ui": "UI: port table, discrepancy list, source quantities, symbols, network filters, source actions, focus and reset passed\nPNG: fresh render, blob, fallback, double-click guard, failure and button recovery passed\n",
+  "browserTested": false
+}

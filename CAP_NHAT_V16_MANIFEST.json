@@ -1,0 +1,32 @@
+{
+  "version": "V16",
+  "base": "V15",
+  "instructions": "Giải nén vào đúng thư mục V15 đầy đủ và ghi đè theo đường dẫn; giữ nguyên tệp còn lại. Ctrl+F5.",
+  "replacementOrNewFiles": [
+    "DOI_CHIEU_DIEU_HOA_V16.json",
+    "HUONG_DAN.txt",
+    "HUONG_DAN_V16.txt",
+    "PHOI_HOP_MAI_V16.md",
+    "checks/browser-v16.json",
+    "checks/check-result.json",
+    "checks/hvac-audit.json",
+    "checks/legacy-preserved.json",
+    "checks/roof-legacy-preserved.json",
+    "checks/roof-v16.json",
+    "checks/source-integrity.json",
+    "css/hvac.css",
+    "index.html",
+    "js/coordination.js",
+    "js/hvac-data.js",
+    "js/hvac-geometry.js",
+    "js/hvac-review.js",
+    "js/mep.js",
+    "js/roof16-coordination.js",
+    "tests/README.md",
+    "tests/check-hvac.cjs",
+    "tests/check-roof.cjs",
+    "tools/build_hvac_data.py",
+    "CAP_NHAT_V16_MANIFEST.json"
+  ],
+  "deleteFiles": []
+}

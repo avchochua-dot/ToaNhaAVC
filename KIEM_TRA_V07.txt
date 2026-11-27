@@ -1,0 +1,4 @@
+Kiểm tra tài nguyên: không thiếu file tham chiếu.
+Kiểm tra giao diện: đổi hệ, chọn tầng, chọn cảm biến, mở đúng ảnh nguồn, phục hồi kiến trúc, kiểm tra hồi quy sân/ramp V06.
+Môi trường kiểm tra dùng Canvas dự phòng; chưa xác minh bằng GPU WebGL tại đây.
+Kiểm tra phần mềm không chứng minh độ chính xác thiết kế hoặc số lượng / vị trí toàn bộ thiết bị.

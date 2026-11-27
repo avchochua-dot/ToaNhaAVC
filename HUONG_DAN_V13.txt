@@ -1,0 +1,12 @@
+TRỤ SỞ A VƯƠNG — V13 — PNG NHANH / NỐI ỐNG / INOX
+
+1. Giải nén toàn bộ; mở index.html và giữ js/css/images bên cạnh.
+2. Nút ▣ PNG ở thanh trên lưu ngay góc nhìn hiện tại thành ảnh PNG có tên tầng / thời điểm.
+3. Vào 08 · Cấp / thoát nước. Chọn tầng, lớp và góc WC / bơm / bồn mái / bể xử lý.
+4. Xem Kiểm tra đầu nối & thiết bị và Thống kê nguồn / thiết bị 3D. Xem Điểm cần đối chiếu cho cao độ / số lượng chưa chốt.
+5. Đọc PHAM_VI_CAP_THOAT_NUOC_V13.md. Các tệp V11/V12 được giữ làm lịch sử.
+6. GitHub: đưa các tệp đã giải nén lên đúng thư mục. Không tải nguyên ZIP qua Upload files. Mỗi tệp dự án riêng lẻ <25 MiB.
+7. Cập nhật V12: giải nén gói Cap_nhat_V12_len_V13.zip, chép đè đúng thư mục cũ. Không xóa images.
+8. Ctrl+F5; phải thấy V13 và nút PNG ở phía trên.
+
+Không cần npm / thư viện ngoài / máy chủ để mở ngoại tuyến.

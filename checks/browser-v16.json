@@ -1,0 +1,16 @@
+{
+  "version": "V16",
+  "browser": "Chrome",
+  "checked": [
+    "combined roof view",
+    "top view stays centered",
+    "roof audit dialog"
+  ],
+  "observed": {
+    "devices": 14,
+    "equipmentOverlapPairs": 0,
+    "crossServicePipeEquipmentPairs": 0
+  },
+  "renderer": "CPU fallback; WebGL context unavailable",
+  "gpuPerformanceVerified": false
+}

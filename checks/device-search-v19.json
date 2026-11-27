@@ -1,0 +1,20 @@
+{
+  "version": "V19",
+  "passed": true,
+  "checks": [
+    "Find by Vietnamese name, unaccented name, code and compact storey name",
+    "Search covers other floors and disabled systems without changing the view",
+    "Floor and system filters combine, including empty and invalid queries",
+    "Equipment is the default; routes and connectors can be included explicitly",
+    "Search dialog paginates, retains its query, and Enter locates the first match",
+    "Selecting a hidden result exits progress, clears restrictions, reveals its floor and stops rotation",
+    "Roof tank lookup preserves its specifications and exposes the full inspector",
+    "HVAC equipment search clears group restrictions and shows capacity data",
+    "Batched fire equipment can be located individually with its design/source details",
+    "Concealed supply routes can be found and revealed without moving geometry",
+    "Missing code leaves the selected device intact; source metadata is unchanged"
+  ],
+  "indexedRecords": 13271,
+  "sourceMetadataUnchanged": true,
+  "note": "Full-data Node integration; native Chrome interaction checked separately."
+}

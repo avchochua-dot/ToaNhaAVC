@@ -1,0 +1,18 @@
+TRỤ SỞ A VƯƠNG · V19 · TÌM VÀ ĐỊNH VỊ THIẾT BỊ
+
+1. Mở index.html.
+2. Bấm Tìm thiết bị trên thanh chính hoặc nhấn Ctrl+K.
+3. Nhập tên/mã/thông số, ví dụ bon nuoc, camera tang3, dau bao, MDB.
+4. Lọc hệ và tầng nếu cần. Chọn kết quả hoặc nhấn Enter.
+5. Phần mềm đưa đến thiết bị trên 3D, mở đúng tầng và bảng thông tin.
+6. Bấm bản vẽ nguồn trong bảng thông tin để đối chiếu.
+
+Đang dùng V18: giải nén Cap_nhat_V18_len_V19.zip và chép nội dung
+vào thư mục V18, giữ nguyên các thư mục con. Khi dùng web nhấn Ctrl+F5
+sau khi cập nhật để nạp mã mới.
+
+Thông số hiển thị lấy từ dữ liệu hiện có. Nội dung chưa có hoặc chưa xác nhận
+được ghi rõ; không tự bổ sung thông số sản phẩm.
+
+Hướng dẫn chi tiết: TIM_KIEM_THIET_BI_V19.md.
+Nguyễn Minh Phong · Công ty Cổ phần Thủy điện A Vương.
