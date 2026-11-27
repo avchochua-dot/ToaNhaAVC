@@ -54,11 +54,12 @@ function parse(html,doc){
   }else{const e=new Elem('#text',doc);e._text=decode(tok);stack[stack.length-1].append(e);}
  }return root.children.slice();
 }
-function boot(root){
+function boot(root,options={}){
  const html=fs.readFileSync(path.join(root,'index.html'),'utf8'),doc={};doc.createElement=tag=>new Elem(tag,doc);doc.createElementNS=(_,tag)=>new Elem(tag,doc);doc.documentElement=new Elem('root',doc);doc.documentElement.append(...parse(html,doc));doc.body=doc.documentElement.querySelector('body');doc.getElementById=id=>doc.documentElement.querySelector('#'+id);doc.querySelectorAll=s=>doc.documentElement.querySelectorAll(s);doc.querySelector=s=>doc.documentElement.querySelector(s);doc.addEventListener=()=>{};
  const ls=new Map(),ctx={document:doc,console:{...console,warn:()=>{},error:()=>{}},devicePixelRatio:1,innerWidth:1740,innerHeight:960,requestAnimationFrame:()=>0,cancelAnimationFrame:()=>{},ResizeObserver:class{observe(){}},localStorage:{getItem:k=>ls.get(k)||null,setItem:(k,v)=>ls.set(k,String(v))},performance,Blob,URL,Image:class{},setTimeout:()=>0,clearTimeout(){},Event:class{constructor(type){this.type=type;}},addEventListener(){},removeEventListener(){},getComputedStyle:()=>({getPropertyValue:()=>''}),navigator:{userAgent:'Node CPU model checks'},atob:s=>Buffer.from(s,'base64').toString('binary')};ctx.window=ctx;ctx.self=ctx;ctx.globalThis=ctx;vm.createContext(ctx);
- for(const m of html.matchAll(/<script[^>]*src="([^"]+)"[^>]*>/g)){
-  const file=path.join(root,m[1]);try{vm.runInContext(fs.readFileSync(file,'utf8'),ctx,{filename:file,timeout:180000});}catch(e){e.message='Loading '+m[1]+': '+e.message;throw e;}
+ const scripts=options.scripts?options.scripts.map(s=>[null,s]):html.matchAll(/<script[^>]*src="([^"]+)"[^>]*>/g);
+ for(const m of scripts){
+  const file=path.join(root,m[1].split(/[?#]/)[0]);try{vm.runInContext(fs.readFileSync(file,'utf8'),ctx,{filename:file,timeout:180000});}catch(e){e.message='Loading '+m[1]+': '+e.message;throw e;}
  }
  return {ctx,doc,run:s=>vm.runInContext(s,ctx,{timeout:180000})};
 }

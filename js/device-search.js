@@ -24,12 +24,13 @@ function render(){
  const rows=find(S.query,S),shown=rows.slice(0,S.limit);$('deviceSearchClear').disabled=!S.query;
  $('deviceSearchCount').textContent=rows.length?`${rows.length.toLocaleString('vi')} kết quả · đang hiện ${shown.length.toLocaleString('vi')}`:'Không tìm thấy thiết bị phù hợp. Thử tên khác hoặc chọn “Thiết bị, tuyến & đầu nối”.';
  $('deviceSearchResults').replaceChildren();
- for(const r of shown){const b=document.createElement('button');b.type='button';b.className='deviceSearchResult';b.dataset.deviceId=r.id;const layer=MEP_LAYERS[r.layer],meta=[r.id,floorName(r),systems[layer?.[2]],r.room].filter(Boolean).join(' · ');b.innerHTML=`<span class="deviceSearchResultTop"><b>${mepEscape(r.name)}</b><span>Định vị 3D</span></span><small>${mepEscape(meta)}</small><p>${mepEscape(r.spec||'Chưa có thông số riêng; xem hồ sơ nguồn.')}</p><span class="deviceSearchStatus">${mepEscape(r.status||'Chưa xác nhận')} ${r.logicalOnly?'· Ký hiệu / quan hệ chờ đối chiếu':''}</span>`;b.onclick=()=>locate(r.id);$('deviceSearchResults').append(b);}
+ for(const r of shown){const b=document.createElement('button');b.type='button';b.className='deviceSearchResult';b.dataset.deviceId=r.id;const layer=MEP_LAYERS[r.layer],meta=[r.id,floorName(r),systems[layer?.[2]],r.room].filter(Boolean).join(' · ');b.innerHTML=`<span class="deviceSearchResultTop"><b>${mepEscape(r.name)}</b><span>${window.AVC.walkTour?.active?'Đi tới thiết bị':'Định vị 3D'}</span></span><small>${mepEscape(meta)}</small><p>${mepEscape(r.spec||'Chưa có thông số riêng; xem hồ sơ nguồn.')}</p><span class="deviceSearchStatus">${mepEscape(r.status||'Chưa xác nhận')} ${r.logicalOnly?'· Ký hiệu / quan hệ chờ đối chiếu':''}</span>`;b.onclick=()=>locate(r.id);$('deviceSearchResults').append(b);}
  $('deviceSearchMore').hidden=rows.length<=S.limit;
 }
 function open(){if(!dialog.open)dialog.showModal();render();$('deviceSearchInput').focus();}
 function locate(id){
  const r=MEP.byId.get(id);if(!r)return false;
+ if(window.AVC.walkTour?.active)return window.AVC.walkTour.walkToRecord(r);
  const system=MEP_LAYERS[r.layer]?.[2];if(!system)return false;
  window.AVC.switchWorkspace('model');window.AVC.setAutoRotate(false);if(V2.detail)closeAssembly();clearMeasure();
  // Clear view restrictions that could otherwise conceal a valid search result.

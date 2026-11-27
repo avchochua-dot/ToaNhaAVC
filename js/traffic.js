@@ -79,7 +79,21 @@ function returnTrafficView5(){V5.openRoof=false;V5.follow=null;$('trafficOpenRoo
 const sync4Traffic=sync;sync=function(){sync4Traffic();const normal=state.mode==='architecture'&&!V2.detail;for(const a of V5.actors)a.group.visible=normal&&(state.floor<1||V5.openRoof)&&a.delay<=0&&phase5(a).key!=='wait'&&(a.type==='car'?V5.showCars:V5.showMotos);for(const g of V5.parked)g.visible=normal&&V5.showParked&&(g.userData.type==='car'?V5.showCars:V5.showMotos)&&(V5.openRoof?g.userData.level===0:state.floor<0||g.userData.level===state.floor);marks.visible=normal&&V5.showMarks;for(const b of V5.bays)b.mark.visible=V5.openRoof?b.level===0:state.floor<0||b.level===state.floor;if(V5.openRoof&&normal){$('floorTitle').textContent='Tầng hầm · −3,30 m';$('floorDesc').textContent='Ô đỗ, đường xe và mô phỏng vào–đỗ–ra';$('currentFloor').textContent='HẦM MỞ MÁI';for(const m of objects){if(m.userData.level>0||m.userData.level===-2)m.visible=false;if(m.userData.level===-3){m.updateWorldMatrix(true,false);const bb=new THREE.Box3().setFromObject(m);if(bb.min.y>.1||/Sân nối|Sảnh cảnh quan|Lối bộ nối|Chiếu sảnh|Bồn cảnh quan|Mái đón|Thanh treo mái|Bậc lên sảnh/.test(m.userData.name||''))m.visible=false;}}for(const l of labels)l.visible=false;}if(!V2.detail)$('statusText').textContent='V06 · '+(V5.openRoof?'Hầm mở mái':state.mode==='rebar'?'Thép khái quát':'Kiến trúc & giao thông');};
 const mainMode4=setMainMode;setMainMode=function(mode){V5.openRoof=false;V5.follow=null;$('trafficOpenRoof').checked=false;mainMode4(mode);sync();};$('overviewBtn').onclick=()=>setMainMode('architecture');$('structureBtn').onclick=()=>setMainMode('structure');$('steelBtn').onclick=()=>setMainMode('rebar');
 const floorBefore5=focusFloor;focusFloor=function(i,keep=false){V5.openRoof=false;V5.follow=null;$('trafficOpenRoof').checked=false;floorBefore5(i,keep);sync();};const accessBefore5=accessView4;accessView4=function(kind){V5.openRoof=false;V5.follow=null;$('trafficOpenRoof').checked=false;accessBefore5(kind);sync();};
-const animate4Traffic=animate;let previousTrafficFrame=0,trafficAccumulator=0;animate=function(t){const dt=previousTrafficFrame?Math.max(0,(t-previousTrafficFrame)/1000):0;previousTrafficFrame=t;if(document.visibilityState==='hidden'||window.AVC_DESKTOP&&(window.AVC_DESKTOP.workspace!=='model'||MEP.active)){trafficAccumulator=0;animate4Traffic(t);return;}trafficAccumulator+=dt;if(t-V5.frame>(renderer.isFallback?120:33)){V5.frame=t;tickTraffic5(trafficAccumulator);trafficAccumulator=0;}animate4Traffic(t);};
+const animate4Traffic=animate;let previousTrafficFrame=0,trafficAccumulator=0;
+animate=function(t){
+ const dt=previousTrafficFrame?Math.max(0,(t-previousTrafficFrame)/1000):0;previousTrafficFrame=t;
+ // Vehicle animation remains available in architecture and technical views.
+ // A hidden browser tab or the progress workspace still suspends simulation.
+ if(document.visibilityState==='hidden'||window.AVC_DESKTOP&&window.AVC_DESKTOP.workspace!=='model'){
+  trafficAccumulator=0;animate4Traffic(t);return;
+ }
+ trafficAccumulator+=dt;
+ // Limit redraws in the dense technical model while retaining elapsed-time speed.
+ const technical=window.AVC_DESKTOP&&MEP.active;
+ const interval=renderer.isFallback?(technical?250:120):(technical?100:33);
+ if(t-V5.frame>interval){V5.frame=t;tickTraffic5(trafficAccumulator);trafficAccumulator=0;}
+ animate4Traffic(t);
+};
 $('trafficPlay').onclick=()=>{V5.playing=!V5.playing;trafficHUD5();};$('trafficReset').onclick=resetTraffic5;$('trafficBasement').onclick=basementView5;$('trafficReturn').onclick=returnTrafficView5;$('trafficOpenRoof').onchange=e=>e.target.checked?basementView5():returnTrafficView5();
 $('trafficParked').onchange=e=>{V5.showParked=e.target.checked;sync();};$('trafficCars').onchange=e=>{V5.showCars=e.target.checked;sync();};$('trafficMotos').onchange=e=>{V5.showMotos=e.target.checked;sync();};$('trafficMarks').onchange=e=>{V5.showMarks=e.target.checked;sync();};
 function speed5(v){V5.speed=Math.max(.5,Math.min(3,Math.round(v*10)/10));$('trafficSpeed').value=V5.speed;trafficHUD5();}$('trafficSpeed').oninput=e=>speed5(+e.target.value);$('trafficSlower').onclick=()=>speed5(V5.speed-.5);$('trafficFaster').onclick=()=>speed5(V5.speed+.5);

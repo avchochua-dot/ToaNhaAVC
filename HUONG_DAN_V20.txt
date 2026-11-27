@@ -1,0 +1,44 @@
+﻿CẬP NHẬT V19 → V20 · NHÂN VIÊN QUAN SÁT TỪNG TẦNG
+TRỤ SỞ A VƯƠNG
+
+CÁCH ĐƯA LÊN GITHUB
+1. Giải nén gói cập nhật này vào một thư mục tạm.
+2. Trong GitHub Desktop, chọn kho ToaNhaAVC → Repository → Show in Explorer.
+3. Mở thư mục vừa giải nén. Chép toàn bộ NỘI DUNG bên trong (index.html, js, css, tests, checks, docs và các tệp hướng dẫn) vào thư mục ToaNhaAVC vừa mở.
+   Chọn “Replace the files in the destination” khi Windows hỏi. Giữ nguyên các tệp còn lại trong kho.
+   index.html mới phải nằm ngay tại ToaNhaAVC/index.html. Không đặt thêm một thư mục bao ngoài.
+4. Quay lại GitHub Desktop. Nhập Summary: “Cap nhat V20 - nhan vien quan sat tung tang”.
+5. Bấm Commit to main → Push origin. Chờ việc triển khai GitHub Pages hoàn tất.
+6. Mở lại trang web và nhấn Ctrl+F5. Phần đầu trang phải hiện V20.
+
+Gói này cập nhật phần mềm V19 hiện có; không phải một website riêng để mở độc lập.
+Gói đã kèm bản sửa xe chạy trong chế độ phối hợp. Không cần chép thêm gói sửa xe cũ.
+
+SỬ DỤNG
+• Chọn một tầng → bấm “Quan sát tầng” ở phía trên khung 3D.
+  Hoặc mở “Đi quan sát từng tầng”, chọn tầng rồi bấm “Theo nhân viên”.
+• Có một nhân viên cho mỗi cao độ: tầng hầm, tầng 1–12 và tum/mái. Chỉ nhân viên của tầng đang chọn xuất hiện.
+• Chọn Theo sau hoặc Mắt nhân viên. Tốc độ có ba mức 0,35 / 0,6 / 1 m/s.
+• Chọn khu vực ở bảng trái để nhân viên đi theo lối có thể tiếp cận tới khu vực đó.
+• ◀ / ▶ chuyển đích đến, nhân viên vẫn đi theo tuyến. Tạm dừng để quan sát; kéo chuột để nhìn quanh.
+• Chọn Không gian phòng hoặc Thiết bị, đường ống; có thể bật Tường mờ và Hiện tuyến.
+• Tìm thiết bị khi đang theo nhân viên: chọn kết quả để đi tới điểm quan sát trong cùng tầng. Thiết bị khác tầng hoặc không có điểm tiếp cận sẽ hiện thông báo.
+• Chạm thiết bị để tạm dừng và xem thông số ở bảng phải. Nút PNG xuất đúng góc nhìn hiện tại.
+• Chuyển sang tiến độ, ẩn trang hoặc mở hộp thoại sẽ tạm dừng. Bấm Tiếp tục sau khi quay lại.
+• Hết tuyến, nhân viên dừng tại sảnh; bật Lặp tuyến nếu muốn đi lại. Bấm Thoát để trả góc nhìn và bộ lọc trước đó.
+• Phím Space tạm dừng/tiếp tục; Escape thoát; Home nhìn thẳng (khi đang thao tác trong khung 3D).
+
+PHẠM VI CẦN ĐỐI CHIẾU
+• Tuyến lấy từ hình học sàn, ô trống, tường, cửa, cột, nội thất và bao thiết bị rắn hiện có.
+• Không tự đục thêm cửa, đổi tường hoặc tạo thang trong hồ sơ kiến trúc để nối tuyến.
+• Một số phòng đang thiếu lối nối qua cửa hoặc bị vật cản trong mô hình. Chúng được ghi “Chưa có tuyến tiếp cận”.
+• Mái tum +44,90 m chưa có tuyến thang liên tục trong mô hình; tuyến đi hiện tại ở sân mái +43,20 m.
+• “Đã đi qua” chỉ ghi nhận các điểm đã tới trong phiên đang mở, không thay kết quả kiểm tra/ nghiệm thu. Tải lại trang sẽ bắt đầu phiên mới.
+• Mô hình hiện tại còn sơ bộ; bao thiết bị và nội thất minh họa có thể làm một số lối hẹp bị loại. Chi tiết cần rà ở docs/QUAN_SAT_TANG_V20.md.
+• Máy không có WebGL dùng Canvas dự phòng; xem đồng thời nhiều hệ có thể chậm hơn chế độ Không gian phòng.
+
+KIỂM TRA ĐÃ THỰC HIỆN
+• Tuyến và điểm đứng của 14 cao độ; tường kín, cửa, ô trống sàn, khe hẹp và không cắt góc.
+• Tạm dừng, đổi tầng, giữ camera, trả bộ lọc, trả cửa và tìm điểm quan sát thiết bị.
+• Thử trực tiếp bản đầy đủ trong trình duyệt: tầng 3, tầng hầm, mái, hai camera, tiến độ, tìm thiết bị và tải PNG.
+• Chi tiết máy đọc: checks/walk-tour-v20.json và checks/walk-browser-v20.json.

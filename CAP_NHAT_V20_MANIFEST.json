@@ -1,0 +1,102 @@
+{
+  "version": "V20",
+  "base": "V19 (equipment search), includes V19 coordinated-view traffic fix",
+  "installation": "Overlay these files at the root of the existing ToaNhaAVC checkout. No deletion required.",
+  "files": [
+    {
+      "path": "index.html",
+      "size": 22750,
+      "sha256": "e36cac07a6b048b4ad32683514e46e5aa6614e32d5f6c1cb2af112d5884a11b3"
+    },
+    {
+      "path": "js/model.js",
+      "size": 46919,
+      "sha256": "c4de383059bbf8aaccd548a2cb223f005998c0f0c8aac1d0445477ff8e2567ff"
+    },
+    {
+      "path": "js/traffic.js",
+      "size": 25985,
+      "sha256": "6117e764afe05d15159083deff80624b0f01db4b3851f6ed59726a4d9ab26bcb"
+    },
+    {
+      "path": "js/desktop.js",
+      "size": 13185,
+      "sha256": "3fa7761c3efd81e3b53afb09d30c58cbaf33cb8ef281797191bbee08aeeaa262"
+    },
+    {
+      "path": "js/device-search.js",
+      "size": 10345,
+      "sha256": "564548123e59bf44d1f435f1e67328219b3a0cb14e31965bab21bd81eb33d629"
+    },
+    {
+      "path": "js/walk-navigation.js",
+      "size": 5121,
+      "sha256": "c7b9f8adf0402845610b1d938820cca3af445dca88fcca89330bf2576e1f393a"
+    },
+    {
+      "path": "js/walk-floor.js",
+      "size": 5450,
+      "sha256": "43a62cea5550d3c6549fafc8d52c7a04c53ccf59d546791eb849195240f3414b"
+    },
+    {
+      "path": "js/walk-tour.js",
+      "size": 30092,
+      "sha256": "06dbca6505f6d871ec520d2271d9c92d4ba48593c1e60778bd54c572b0fc2b47"
+    },
+    {
+      "path": "css/walk-tour.css",
+      "size": 4505,
+      "sha256": "218fef60806874ed6f28cdbc57f933bc3efe47ec556110bb724f655839c30c1e"
+    },
+    {
+      "path": "tests/dom-harness.cjs",
+      "size": 10186,
+      "sha256": "60e71d161e965955f0e29a523b838abbe6773c37991ccfd90fc30da6e0556829"
+    },
+    {
+      "path": "tests/check-walk-tour.cjs",
+      "size": 7693,
+      "sha256": "dfc5e14cb6d7e72502ebfa03daafa8eb53f0163337deb088e6f04a7cfd2faf17"
+    },
+    {
+      "path": "tests/walk-fixtures.js",
+      "size": 1534,
+      "sha256": "78cc35688016e1798c4a3503bea207c569a6082687ff724a28ebf0c9aadd029e"
+    },
+    {
+      "path": "tests/check-traffic-technical.cjs",
+      "size": 3854,
+      "sha256": "e8693e3677d6eca1d00b0280d462ff17a629b7835d2ddc0230d2f90cb1be1e2c"
+    },
+    {
+      "path": "tests/fixtures/traffic-driver-v19.js",
+      "size": 512,
+      "sha256": "93ebd0d673af9011d2cc89d066323de7c3d99d690f155d1b85c4c4edbbe51470"
+    },
+    {
+      "path": "checks/walk-tour-v20.json",
+      "size": 25319,
+      "sha256": "583745f0206a9ae1aaf8ae2a0e134c43024917dfa4837909c06f8b2503ec425d"
+    },
+    {
+      "path": "checks/walk-browser-v20.json",
+      "size": 1191,
+      "sha256": "a0ee60d68e1fb20d5ab2b20777f8a57df3d2fc071ff44b726aeb59983f25238b"
+    },
+    {
+      "path": "checks/traffic-technical.json",
+      "size": 971,
+      "sha256": "74f1099b666d2ab6f1eea46210c461e7ab12505fa21dca7c700eb36b94f89ad2"
+    },
+    {
+      "path": "HUONG_DAN_V20.txt",
+      "size": 4329,
+      "sha256": "2e1e37500cc8fd3d36a1da6c02cd466ec2d35123ac6c5bd147cf335da62ed019"
+    },
+    {
+      "path": "docs/QUAN_SAT_TANG_V20.md",
+      "size": 3596,
+      "sha256": "7ccbc7ef6702a0876b0f4a24496971e4d35823ebb7bc2e9cf6ea1ff91c8c63f4"
+    }
+  ]
+}

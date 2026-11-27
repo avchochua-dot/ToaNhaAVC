@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "Original V19 reproduces the technical-view freeze",
+    "Architecture and technical modes both advance vehicle updates",
+    "Elapsed-time speed is retained with fewer technical redraws",
+    "Progress workspace suspends updates without a resume jump",
+    "Hidden tabs suspend updates without a resume jump",
+    "CPU fallback runs in coordination at a bounded redraw rate",
+    "Initialization before desktop and MEP extensions is supported",
+    "Parent renderer remains callable while traffic is suspended"
+  ],
+  "method": "Actual animation driver extracted from traffic.js; instrumented physics callback and renderer. Original V19 regression reproduced. Unchanged geometry and route code verified separately by packaging.",
+  "reason": "V19 animation driver suspended traffic whenever MEP.active was true.",
+  "fix": "Allow technical-view animation; retain inactive-tab and progress suspension; throttle dense-view redraws."
+}

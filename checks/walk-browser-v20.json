@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "surface": "Actual full V20 site, Chrome cloud browser, Canvas fallback (WebGL unavailable in QA browser).",
+  "observed": [
+    "Full V19 model and MEP data load; floor 3 tour begins with a perspective interior view.",
+    "Follow and employee-eye camera options work; pause/continue state changes visibly.",
+    "Switch to progress and back leaves employee paused.",
+    "Exit restores floor 3 overview and normal scene controls.",
+    "Equipment/pipe display and ghost walls show actual MEP overhead in the interior.",
+    "Search CAM-3-1 correctly reports no accessible viewing point.",
+    "Search CAM-3-3 starts a walking route and opens its actual ID, position and source inspector.",
+    "PNG download event completed; app displayed successful current-view PNG export.",
+    "Roof starts a tour with 19 points and marks upper +44.90 roof inaccessible.",
+    "Basement starts a tour with 45 points."
+  ],
+  "limits": [
+    "Automated all-level path tests use the live architecture with MEP/desktop adapters. Browser interaction tests use full MEP and cover floor 3, basement and roof.",
+    "WebGL-specific rendering was not available in this QA browser."
+  ]
+}
