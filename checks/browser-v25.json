@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "desktop": {
+    "viewportWidth": 1363,
+    "horizontalOverflow": false,
+    "mapHeight": 649.40625,
+    "selectedTab": "Tiến độ My Maps",
+    "observedGoogleMapTitle": "Trụ sở điều hành SXKD AVC",
+    "observedContent": "Satellite tiles, project marker and native My Maps toolbar rendered inside the application."
+  },
+  "phone": {
+    "viewportWidth": 390,
+    "documentScrollWidth": 390,
+    "horizontalOverflow": false,
+    "mapHeight": 410.5,
+    "tabOrder": [
+      "tabModel",
+      "tabSchedule",
+      "tabDocuments",
+      "tabMyMaps"
+    ],
+    "observedContent": "All four navigation entries, search and PWA install remain visible; satellite map and project marker rendered."
+  },
+  "scope": "Actual Chrome preview, navigation and screenshots inspected via UI. No sharing permission or Google map content was edited."
+}

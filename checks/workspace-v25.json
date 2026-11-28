@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "Actual full application starts in 3D and leaves both remote map and progress iframe unloaded",
+    "Switching 3D, XL01 and My Maps preserves camera, floor, filters and the progress iframe instance",
+    "Documents dialog remains available while My Maps is selected",
+    "Arrow navigation reaches the new tab and Home returns to 3D",
+    "Rotation pauses outside 3D without changing the stored camera",
+    "A walking employee pauses immediately when the map opens; returning preserves position",
+    "Reset safely returns from My Maps; the previous 3D inventory and sources remain intact"
+  ],
+  "method": "Actual complete application including the 13,271-element MEP model, inherited 3D/workflow code, new tab switch and map controller. Google content is external."
+}

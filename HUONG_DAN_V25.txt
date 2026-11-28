@@ -1,0 +1,34 @@
+CẬP NHẬT V25.1 – TAB TIẾN ĐỘ GOOGLE MY MAPS
+
+Tab mới nằm ngay sau Hồ sơ & bản vẽ:
+Mô hình 3D | Tiến độ thi công | Hồ sơ & bản vẽ | Tiến độ My Maps
+Trên màn hình điện thoại: 3D | Tiến độ | Hồ sơ | My Maps.
+
+CÁCH CẬP NHẬT
+1. Giải nén gói này và chép NỘI DUNG vào thư mục ToaNhaAVC hiện tại. Chọn thay thế tệp cùng tên.
+   index.html phải ở ngay trong ToaNhaAVC, cạnh js / css / images / schedule.
+2. GitHub Desktop: Commit to main, rồi Push origin. Chờ GitHub Pages hoàn tất.
+3. Mở lại website. Nếu PWA vẫn dùng bản cũ: Cài ứng dụng → Kiểm tra cập nhật → Dùng bản cập nhật và mở lại.
+   Trạng thái dữ liệu ngoại tuyến của bản mới ghi V25.1.
+
+Gói đã gộp mã và ảnh cập nhật V24, dùng được cho dự án V23 hoặc V24 có đủ các bản vẽ gốc.
+Không xóa thư mục hiện tại. Thư mục bản vẽ gốc và schedule được giữ lại khi chép đè.
+Nếu có dữ liệu tiến độ quan trọng, xuất JSON sao lưu bằng công cụ tiến độ trước khi cập nhật.
+
+SỬ DỤNG TAB MỚI
+- Bấm Tiến độ My Maps để xem bản đồ trong phần mềm.
+- Chọn điểm đánh dấu để xem thông tin do người quản lý bản đồ đã nhập.
+- Tải lại bản đồ: nạp lại nội dung từ Google sau khi có thay đổi.
+- Mở Google My Maps: mở đúng link chỉnh sửa đã cung cấp trong tab trình duyệt riêng; cập nhật bằng tài khoản có quyền.
+- Về mô hình 3D: trở về tầng, góc nhìn và bộ lọc trước đó.
+- Chuyển tab không nạp lại trang tiến độ XL01; thông tin đang nhập và iframe bản đồ được giữ lại.
+- Nhân viên đang đi quan sát được tạm dừng khi mở tab khác; trở lại 3D rồi bấm tiếp tục.
+
+BẢN ĐỒ NGUỒN
+https://www.google.com/maps/d/edit?mid=1e9HcAvMv46dGhNMZZwMn3xe0XjdIPpo&ll=16.062138269598478%2C108.2010743209062&z=15
+
+Bản đồ nhúng giữ nguyên mã bản đồ, tâm và mức thu phóng của link trên.
+Đã kiểm tra bản đồ Trụ sở điều hành SXKD AVC hiển thị trực tiếp ở khổ máy tính và khổ điện thoại 390 px.
+Bản đồ cần Internet. Khi ngoại tuyến, phần mềm có thông báo và vẫn cho trở lại 3D / bảng XL01 đã lưu.
+Cập nhật điểm bản đồ được thực hiện trong Google My Maps; bảng XL01 tiếp tục dùng dữ liệu tiến độ hiện có của phần mềm.
+Quyền xem / sửa bản đồ do tài khoản quản lý Google quyết định. Gói mã không thay đổi quyền chia sẻ.

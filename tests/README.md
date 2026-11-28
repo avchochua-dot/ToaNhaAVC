@@ -30,3 +30,7 @@ Chạy `node tests/check-interior24.cjs`, `node tests/check-walk-tour.cjs`, `nod
 Kiểm nội thất đo bao hình học thật của 388 cụm: trong phòng, ngoài WC, không chồng nhau, không chạm vách/cột/cánh cửa, giữ khoảng tiếp cận 650 mm quanh cửa. Đây là kiểm tra bố trí hình học, không thay thế tiêu chuẩn tiếp cận / thoát nạn. Kiểm tuyến dùng bán kính người 240 mm, lưới 200 mm và kiểm từng đoạn ở bước tối đa 80 mm; kiểm chuyển động thật của camera và avatar. Kiểm tích hợp nạp toàn bộ 13.271 phần tử kỹ thuật, chạy lại audit điều hòa / mái / PCCC.
 
 Nếu có `V23_BASELINE=/path/mep-v23-snapshot.json`, kiểm tích hợp còn xuất các trường dữ liệu thay đổi để đối chiếu. Các ảnh và PDF nguồn giữ nguyên; không coi ảnh Canvas là kiểm GPU.
+
+## V25 – My Maps
+
+`node tests/check-mymaps.cjs` kiểm đúng nguồn, tải khi mở tab, tải lại, ngoại tuyến và liên kết mở riêng. `node tests/check-workspace25.cjs` nạp toàn bộ ứng dụng, kiểm chuyển ba không gian làm việc, giữ camera / tầng / iframe XL01, truy cập hồ sơ và tạm dừng nhân viên. `node tests/check-pwa.cjs` tiếp tục kiểm bộ nhớ ngoại tuyến và phạm vi bỏ qua nguồn Google. Báo cáo Chrome thực tế nằm trong `checks/browser-v25.json`.

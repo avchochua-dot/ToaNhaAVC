@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "checks": [
+    "Map follows Documents in the main navigation and names its own panel",
+    "Supplied map ID, centre and zoom are retained in both URLs; iframe uses embed",
+    "Map is lazy; return visits preserve its existing iframe and zoom state",
+    "Offline blocks reload and shows a useful fallback; reconnect opens the visible map",
+    "Iframe load never claims Google content or permissions were verified",
+    "Back action returns to the model workspace"
+  ],
+  "mapId": "1e9HcAvMv46dGhNMZZwMn3xe0XjdIPpo",
+  "verification": "Actual My Maps controller in deterministic DOM. Cross-origin Google content and sharing permissions are not introspected."
+}

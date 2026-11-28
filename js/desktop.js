@@ -2,7 +2,7 @@
 (function(){'use strict';
 const UI_KEY='AVC_V18_interface';
 let preferences={};try{preferences=JSON.parse(localStorage.getItem(UI_KEY)||'{}')||{};}catch(e){}
-const D={version:'V24',workspace:'model',inspector:'display',legend:preferences.legend===true,labels:preferences.labels===true,scheduleLoaded:false};
+const D={version:'V25',workspace:'model',inspector:'display',legend:preferences.legend===true,labels:preferences.labels===true,scheduleLoaded:false};
 window.AVC_DESKTOP=D;
 function savePreferences(){try{localStorage.setItem(UI_KEY,JSON.stringify({legend:D.legend,labels:D.labels}));}catch(e){/* Model and progress exports remain available without local preferences. */}}
 function buildModeSelector(){
@@ -48,17 +48,20 @@ function activateInspector(key,openFirst=false){
 }
 const previousOpenGroup=openGroup;openGroup=function(el){if(el&&el.closest('.right')===right){if(el.dataset.inspectorGroup)activateInspector(el.dataset.inspectorGroup);else el.classList.remove('inspectorDormant');}previousOpenGroup(el);};
 function keyboardTabs(el,selector){el.addEventListener('keydown',e=>{if(!['ArrowLeft','ArrowRight','Home','End'].includes(e.key))return;const buttons=Array.from(el.querySelectorAll(selector)),i=buttons.indexOf(e.target);if(i<0)return;const j=e.key==='Home'?0:e.key==='End'?buttons.length-1:(i+(e.key==='ArrowRight'?1:-1)+buttons.length)%buttons.length;e.preventDefault();buttons[j].click();buttons[j].focus();});}
-keyboardTabs(inspectorBar,'[role="tab"]');keyboardTabs(document.querySelector('.workspaceTabs'),'[role="tab"]');
+keyboardTabs(inspectorBar,'[role="tab"]');keyboardTabs(document.querySelector('.workspaceTabs'),'[role="tab"],#tabDocuments');
 function switchWorkspace(name){
- if(!['model','schedule'].includes(name))return;
- if(name==='schedule'&&state.measure)clearMeasure();
- D.workspace=name;const schedule=name==='schedule';$('modelWorkspace').hidden=schedule;$('scheduleWorkspace').hidden=!schedule;document.body.classList.toggle('scheduleOpen',schedule);
- for(const[id,key]of [['tabModel','model'],['tabSchedule','schedule']]){const selected=key===name;$(id).setAttribute('aria-selected',String(selected));$(id).classList.toggle('active',selected);$(id).tabIndex=selected?0:-1;}
- $('workspaceContext').textContent=schedule?'XL01 · Kế hoạch gốc 495 ngày':'14 cao độ · Mô hình đa hệ';
+ if(!['model','schedule','mymaps'].includes(name))return;
+ if(name!=='model'&&state.measure)clearMeasure();
+ if(name!=='model'&&window.AVC.walkTour?.active)window.AVC.walkTour.pause(name==='mymaps'?'Đang xem tiến độ My Maps':'Đang xem tiến độ thi công');
+ D.workspace=name;const schedule=name==='schedule',map=name==='mymaps';$('modelWorkspace').hidden=name!=='model';$('scheduleWorkspace').hidden=!schedule;$('mymapsWorkspace').hidden=!map;document.body.classList.toggle('scheduleOpen',schedule);document.body.classList.toggle('mymapsOpen',map);
+ for(const[id,key]of [['tabModel','model'],['tabSchedule','schedule'],['tabMyMaps','mymaps']]){const selected=key===name;$(id).setAttribute('aria-selected',String(selected));$(id).classList.toggle('active',selected);$(id).tabIndex=selected?0:-1;}
+ $('workspaceContext').textContent=map?'Theo dõi tiến độ · Google My Maps':schedule?'XL01 · Kế hoạch gốc 495 ngày':'14 cao độ · Mô hình đa hệ';
  if(schedule){if(!D.scheduleLoaded){$('scheduleFrame').setAttribute('src',$('scheduleFrame').getAttribute('data-src'));D.scheduleLoaded=true;}}
+ else if(map)window.AVC.myMaps.open();
  else{needsRender=true;requestAnimationFrame(()=>{resize();updateCamera();});}
 }
-$('tabModel').onclick=()=>switchWorkspace('model');$('tabSchedule').onclick=()=>switchWorkspace('schedule');$('backTo3D').onclick=()=>switchWorkspace('model');$('tabDocuments').onclick=()=>{$('source').click();};
+$('tabModel').onclick=()=>switchWorkspace('model');$('tabSchedule').onclick=()=>switchWorkspace('schedule');$('tabMyMaps').onclick=()=>switchWorkspace('mymaps');$('backTo3D').onclick=()=>switchWorkspace('model');$('tabDocuments').onclick=()=>{$('source').click();};
+
 function updateSceneTools(){
  for(const[id,on]of [['toggleLegend',D.legend],['toggleLabels',D.labels],['toggleAutoRotate',state.auto]]){$(id).classList.toggle('active',on);$(id).setAttribute('aria-pressed',String(on));}
  $('autoRotateText').textContent=state.auto?'Dừng xoay':'Tự xoay';$('autorotate').checked=state.auto;document.body.classList.toggle('sceneLegendHidden',!D.legend);
@@ -72,13 +75,13 @@ $('autorotate').addEventListener('change',()=>updateSceneTools());
 $('coRun').addEventListener('click',()=>activateInspector('review',true));
 renderer.domElement.addEventListener('pointerdown',()=>{if(state.auto)setAutoRotate(false);},{capture:true});renderer.domElement.addEventListener('wheel',()=>{if(state.auto)setAutoRotate(false);},{passive:true});
 for(const id of ['measure','measureSide'])$(id).addEventListener('click',()=>setAutoRotate(false));
-const displayVersion=t=>String(t||'').replace(/\bV(?:0?[1-9]|1[0-9]|2[0-3])\b/g,'V24');
+const displayVersion=t=>String(t||'').replace(/\bV(?:0?[1-9]|1[0-9]|2[0-4])\b/g,'V25');
 const previousShowInfo=showInfo;showInfo=function(title,body,tag){previousShowInfo(displayVersion(title),body,tag);};
 const previousUpdateCamera=updateCamera;updateCamera=function(){previousUpdateCamera();updateSceneTools();};
 const previousView=view;view=function(name){setAutoRotate(false);previousView(name);};
 const previousSync=sync;sync=function(){previousSync();applyAnnotationVisibility();updateSceneTools();updateInspector();$('statusText').textContent=displayVersion($('statusText').textContent);$('infoTitle').textContent=displayVersion($('infoTitle').textContent);const names={electric:'Điện',elv:'Điện nhẹ',bms:'BMS',water:'Cấp thoát nước',hvac:'Điều hòa & thông gió',fire:'PCCC',all:'Phối hợp đa hệ'};const activeName=MEP.active&&!V2.detail?names[MEP.mode]:state.mode==='structure'?'Kết cấu':state.mode==='rebar'?'Cốt thép':'Kiến trúc';document.querySelectorAll('.modeChoice,.modeCombined').forEach(b=>{const active=b=== $('coLaunch')?MEP.active&&MEP.mode==='all':b.dataset.mepMode?MEP.active&&MEP.mode===b.dataset.mepMode:b.id==='waterLaunch'?MEP.active&&MEP.mode==='water':b.id==='hvacLaunch'?MEP.active&&MEP.mode==='hvac':b.id==='fireLaunch'?MEP.active&&MEP.mode==='fire':!MEP.active&&b.id==={architecture:'overviewBtn',structure:'structureBtn',rebar:'steelBtn'}[state.mode];b.classList.toggle('active',!!active);b.setAttribute('aria-pressed',String(!!active));});$('viewport').setAttribute('aria-label','Mô hình 3D · '+(activeName||'Công trình'));};
 const previousReset=reset;reset=function(){if(D.workspace!=='model')switchWorkspace('model');setAutoRotate(false);previousReset();setLabels(D.labels);activateInspector('display',true);};$('reset').onclick=reset;
 $('scope').querySelector('.scopeBody').insertAdjacentHTML('afterbegin','<h3>V18 · Mô hình 3D và quản lý tiến độ</h3><p>Thanh chính chuyển giữa mô hình và bảng tiến độ XL01 (495 ngày). Trên 3D có Chú giải, Nhãn 3D, Tự xoay. Các bộ môn được nhóm ở bảng trái; bảng phải tách Hiển thị, Tra cứu, Kiểm tra và Hồ sơ. Chuyển sang tiến độ giữ góc nhìn, tầng và bộ lọc 3D. Dữ liệu tiến độ cập nhật và xuất ngay trong tab; nếu đã nhập ở bản riêng, mở JSON sao lưu để dùng tiếp.</p>');
-Object.assign(window.AVC,{version:'V24',desktop:D,switchWorkspace,setSceneLabels:setLabels,setSceneLegend:on=>{D.legend=!!on;updateSceneTools();savePreferences();},setAutoRotate,activateInspector,sync:()=>sync(),reset:()=>reset()});
+Object.assign(window.AVC,{version:'V25',desktop:D,switchWorkspace,setSceneLabels:setLabels,setSceneLegend:on=>{D.legend=!!on;updateSceneTools();savePreferences();},setAutoRotate,activateInspector,sync:()=>sync(),reset:()=>reset()});
 setLabels(D.labels);activateInspector('display',true);switchWorkspace('model');sync();
 })();
