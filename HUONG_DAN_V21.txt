@@ -1,0 +1,49 @@
+﻿CẬP NHẬT V21 · PWA, NHÂN VIÊN EVN VÀ BẢN ĐỒ TẦNG
+TRỤ SỞ A VƯƠNG
+
+ĐƯA LÊN GITHUB
+1. Giải nén gói cập nhật này vào một thư mục tạm.
+2. GitHub Desktop → kho ToaNhaAVC → Repository → Show in Explorer.
+3. Chép toàn bộ NỘI DUNG bên trong gói (index.html, js, css, icons, sw.js, manifest.webmanifest, pwa-assets.js và các thư mục/tệp khác) vào thư mục ToaNhaAVC. Chọn Replace the files in the destination.
+   index.html và sw.js phải nằm ngay trong ToaNhaAVC, không nằm dưới một thư mục bao ngoài.
+   Giữ nguyên các tệp khác của dự án; không cần xóa thư mục cũ.
+4. Quay lại GitHub Desktop. Nhập Summary: “Cap nhat V21 - PWA, nhan vien EVN, ban do tang”.
+5. Commit to main → Push origin. Chờ GitHub Pages triển khai xong.
+6. Mở trang hiện tại, nhấn Ctrl+F5. Đầu trang phải hiện V21.
+
+Đây là bản cập nhật cho phần mềm đang có, không phải website độc lập để mở riêng.
+Gói tích hợp các thay đổi quan sát tầng V20 và sửa xe chạy của V19; áp dụng được trên V19 hoặc V20 hiện tại.
+
+THU GỌN THANH ĐIỀU KHIỂN
+• Chọn tầng → Quan sát tầng → đặt góc nhìn, tốc độ và các thông số cần dùng.
+• Bấm Thu gọn ở đầu thanh điều khiển để hạ xuống thành dải nhỏ phía dưới.
+• Dải nhỏ vẫn có Tạm dừng / Tiếp tục, Hiện điều khiển và Thoát.
+• Thao tác thu gọn không đổi thông số và không dừng nhân viên. Lựa chọn thu gọn được nhớ trên trình duyệt.
+
+NHÂN VIÊN VÀ BẢN ĐỒ
+• Nhân viên mô hình 3D theo phong cách ảnh tham khảo: đồng phục cam, dải phản quang, mũ trắng có dấu hiệu EVN, tóc buộc, máy tính bảng và giày bảo hộ.
+• Mỗi cao độ có một nhân viên; chỉ nhân viên của tầng đang chọn được hiện.
+• Bản đồ mờ ở góc phải thể hiện mặt bằng thật từ hình học đang dùng để tính tuyến.
+• Chấm vàng là vị trí nhân viên; vệt hướng cho biết hướng đi / nhìn; nét đứt là đoạn đường tới đích hiện tại.
+• Có thể thu gọn riêng bản đồ, hoặc bỏ chọn Bản đồ trong thanh điều khiển.
+• Các phòng chưa có lối tiếp cận và mái tum +44,90 m vẫn được ghi rõ như V20; không tự thay đổi tường hoặc dựng thêm thang.
+
+CÀI LÊN ĐIỆN THOẠI
+• Mở địa chỉ web hiện tại bằng trình duyệt điện thoại. Bản web tiếp tục hoạt động như trước.
+• Android: Chrome → nút Cài ứng dụng trong phần mềm. Nếu trình duyệt chưa hiện hộp cài, chọn menu ⋮ → Cài đặt ứng dụng hoặc Thêm vào màn hình chính.
+• iPhone / iPad: Safari → Chia sẻ → Thêm vào MH chính → Thêm.
+• Sau đó mở biểu tượng A Vương BIM trên màn hình chính để sử dụng ở dạng ứng dụng.
+• Lần đầu cần có mạng. Trong mục Cài ứng dụng, chờ dòng “Đã sẵn sàng: mô hình 3D và bảng tiến độ”.
+• Mô hình và bảng tiến độ được lưu để mở lại khi mất mạng. Bản vẽ chỉ được lưu dần khi đã mở; không tải trước toàn bộ bộ bản vẽ.
+• Nếu có bản mới, vào Cài ứng dụng → Kiểm tra cập nhật → Dùng bản cập nhật và mở lại. Hoàn tất/lưu phần đang sửa trước khi bấm mở lại.
+
+DỮ LIỆU TIẾN ĐỘ
+• Việc cài PWA không tạo máy chủ dữ liệu mới và không tự đồng bộ tiến độ giữa điện thoại và máy tính.
+• Dữ liệu tiến độ lưu trên thiết bị / trình duyệt đang dùng. Dùng chức năng xuất JSON sao lưu và nhập JSON khi chuyển thiết bị.
+• Cập nhật ứng dụng chỉ quản lý bộ nhớ tệp chương trình; không xóa dữ liệu tiến độ trong localStorage.
+
+KIỂM TRA
+• 14 nhóm kiểm tra tuyến/nhân viên/bản đồ/thu gọn và phản hồi ở kích thước điện thoại.
+• 10 nhóm kiểm tra PWA: đường dẫn dự án GitHub, tệp chương trình, ngoại tuyến mô hình và tiến độ, cập nhật chủ động, bộ nhớ đầy và phạm vi bộ nhớ đệm.
+• Đã thử trực tiếp giao diện đầy đủ trên trình duyệt desktop và khung 390 px. Việc cài biểu tượng thực tế cần làm trên điện thoại của bạn.
+• Chi tiết: docs/NANG_CAP_V21.md và các tệp checks/*v21.json.

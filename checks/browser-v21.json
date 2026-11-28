@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "surface": "Chrome cloud browser, actual complete model with Canvas fallback; desktop and actual app iframe at 390 x 820 CSS px.",
+  "observed": [
+    "Employee wears orange PPE with reflective bands, white EVN hardhat and ponytail; back emblem visible in follow view.",
+    "Controls collapse to a small bottom rail, with pause/continue, restore controls and exit.",
+    "Minimap floor plan, route, heading and live employee coordinates update while walking.",
+    "PWA dialog reports the complete offline shell ready (V21.1, then V21.2 and V21.3 during update tests).",
+    "Update discovery shows a waiting version; only clicking update reloads the page.",
+    "At phone width 390 px, navigation and installation action fit; follow view, minimap and compact rail operate; settings reopen."
+  ],
+  "limits": [
+    "Physical Android/iOS installation was not available in the QA browser; platform installation instructions and manifest are supplied.",
+    "Offline routing, cache cleanup, quota failure and both 3D/progress fallback documents tested using actual worker with deterministic adapters.",
+    "WebGL was unavailable; actual UI checks used the existing Canvas fallback. Final worker release V21.6 adds tested cache-error failover; mobile toolbar spacing was refined after the phone check."
+  ]
+}

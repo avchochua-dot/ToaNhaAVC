@@ -11,7 +11,7 @@ test('Slab holes and narrow gaps are excluded; diagonal corner cutting is preven
  const nav=N.build({surfaces:[rect(0,0,10,3),rect(0,3,3,4),rect(7,3,3,4),rect(0,7,10,3)],seed:{x:1,z:5}}),p=nav.path(nav.start,nav.nearest({x:9,z:5}));assert(p);assert(nav.length(p)>10);p.slice(1).forEach((v,i)=>assert(nav.lineSafe(p[i],v)));assert(!nav.safe(5,5));
  const blocked=N.build({surfaces:[rect(0,0,4,4)],obstacles:[rect(1.8,0,.4,1.8),rect(1.8,2.2,.4,1.8)],radius:.24,seed:{x:1,z:2}});assert.equal(blocked.path(blocked.start,blocked.nearest({x:3,z:2})),null);
 });
-const app=boot(root,{scripts:['js/three.min.js','js/drawings.js','js/model.js','js/structure.js','js/reinforcement.js','js/access.js','js/traffic.js','js/review.js','tests/walk-fixtures.js','js/walk-navigation.js','js/walk-floor.js','js/walk-tour.js']});
+const app=boot(root,{scripts:['js/three.min.js','js/drawings.js','js/model.js','js/structure.js','js/reinforcement.js','js/access.js','js/traffic.js','js/review.js','tests/walk-fixtures.js','js/walk-navigation.js','js/walk-floor.js','js/evn-worker.js','js/walk-minimap.js','js/walk-tour.js']});
 // Timers run immediately only in this deterministic harness; browser uses the actual async paint yield.
 app.ctx.setTimeout=f=>{f();return 1;};const run=app.run;
 test('Exactly 14 worker avatars; only the selected floor is visible',()=>{
@@ -52,5 +52,18 @@ test('Device navigation finds a reachable viewing point, pauses on arrival, resu
 test('Changing floors exits follow cleanly and removes stale perspective state',()=>{
  run('AVC.walkTour.enter(3);focusFloor(4)');assert(!run('AVC.walkTour.active'));assert.equal(run('state.floor'),4);assert(run('camera.isOrthographicCamera'));
 });
-fs.mkdirSync(path.join(root,'checks'),{recursive:true});fs.writeFileSync(path.join(root,'checks/walk-tour-v20.json'),JSON.stringify({passed:true,checks,method:'Actual navigation kernel, live V19 architecture with V04/V05 corrections, actual V20 tour runtime with minimal MEP/desktop adapters. Full MEP browser checks recorded separately.',floors:audit},null,2));
+test('EVN character uses articulated PPE geometry on each floor',()=>{
+ assert(run('AVC.walkTour.workers.every(w=>w.group.userData.uniform==="EVN"&&w.legs.length===2&&w.arms.length===2)'));
+ assert(run('AVC.walkTour.workers[3].group.userData.ppe.includes("Mũ trắng EVN")'));
+});
+test('Collapsed controls preserve walking and camera settings; minimap tracks world X/Z',()=>{
+ run('AVC.walkTour.enter(3);AVC.walkTour.state.mode="eye";AVC.walkTour.setControlsCollapsed(true)');
+ assert(run('$("walkSettings").hidden'));assert(run('AVC.walkTour.state.playing'));assert.equal(run('AVC.walkTour.state.mode'),'eye');
+ run('AVC.walkTour.tick(.1)');const a=run('AVC.walkTour.miniMap.marker.world'),b=run('AVC.walkTour.workers[3].group.position');assert(Math.abs(a.x-b.x)<1e-9&&Math.abs(a.z-b.z)<1e-9);
+ run('AVC.walkTour.setControlsCollapsed(false)');assert(!run('$("walkSettings").hidden'));run('AVC.walkTour.exit()');assert(run('AVC.walkTour.miniMap.element.hidden'));
+});
+test('Phone follow closes side panels and restores them on exit',()=>{
+ app.ctx.innerWidth=390;run('document.body.classList.remove("leftClosed","rightClosed");AVC.walkTour.enter(3)');assert(run('document.body.classList.contains("leftClosed")&&document.body.classList.contains("rightClosed")'));run('AVC.walkTour.exit()');assert(!run('document.body.classList.contains("leftClosed")'));assert(!run('document.body.classList.contains("rightClosed")'));app.ctx.innerWidth=1740;
+});
+fs.mkdirSync(path.join(root,'checks'),{recursive:true});fs.writeFileSync(path.join(root,'checks/walk-tour-v21.json'),JSON.stringify({passed:true,checks,method:'Actual navigation kernel, live V19 architecture with V04/V05 corrections, actual V21 tour runtime with minimal MEP/desktop adapters. Full MEP browser checks recorded separately.',floors:audit},null,2));
 console.log('PASS',checks.length,'checks;',audit.reduce((a,f)=>a+f.points,0),'observation points across 14 levels');
