@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "release": "V23.5",
+  "surface": "Full actual application in Chrome cloud browser, Canvas fallback; full application inside 390×820 CSS-pixel frame.",
+  "observed": [
+    "Original AVC/EVNGENCO2 header logo loads with its aspect ratio preserved.",
+    "Blue plaques show white Vietnamese room names and the supplied EVN emblem; floor 7 and 11 plans reviewed.",
+    "Room signs remain visible with device annotations off; independent toggle operates.",
+    "Employee following still opens; existing minimap and controls remain available.",
+    "At 390px the header fits and the scene toolbar fits in one row using the shorter Biển label.",
+    "PWA update was explicitly applied from V23.3 to V23.5; dialog reports offline shell ready."
+  ],
+  "limits": [
+    "Physical Android/iOS installation is not re-tested; this update uses the existing PWA.",
+    "WebGL is unavailable in the QA browser; the real Canvas path and its texture projection/occlusion are tested.",
+    "The present architecture has merged or unmodelled design rooms. Labels cover 121 surviving model room areas; no claim of reconstructed missing partitions."
+  ]
+}

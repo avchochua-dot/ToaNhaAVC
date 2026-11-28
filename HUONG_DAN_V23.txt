@@ -1,0 +1,45 @@
+﻿CẬP NHẬT V23 · BIỂN TÊN PHÒNG EVN VÀ LOGO A VƯƠNG
+
+Áp dụng cho dự án V21 hoặc V22 hiện có. Gói này bao gồm phần sửa bàn ghế trong WC của V22.
+Đây là gói cập nhật, không phải bộ dự án độc lập.
+
+CÁCH ĐƯA LÊN GITHUB
+1. Giải nén gói vào thư mục tạm.
+2. GitHub Desktop → ToaNhaAVC → Repository → Show in Explorer.
+3. Chép toàn bộ NỘI DUNG gói vào ngay thư mục ToaNhaAVC, thay thế tệp trùng tên. Không xóa các tệp khác, không chép lồng thư mục bao ngoài.
+   Đặc biệt chép cả thư mục assets/brand chứa 2 logo và các thư mục js, css.
+4. Summary: “Cap nhat V23 - bien ten phong EVN va logo A Vuong”.
+5. Commit to main → Push origin. Chờ GitHub Pages triển khai xong.
+6. Mở web bằng Ctrl+F5. Nếu đã dùng PWA: Cài ứng dụng → Kiểm tra cập nhật → Dùng bản cập nhật và mở lại.
+   Lưu dữ liệu đang sửa trước khi mở lại. Đầu trang phải hiện V23, bộ ngoại tuyến V23.5.
+
+CÁCH XEM BIỂN TÊN
+• Chọn một tầng trong chế độ kiến trúc. Biển mặc định bật.
+• Nút “Biển phòng” ở thanh công cụ 3D bật/tắt độc lập với “Nhãn 3D”. Trên điện thoại, nhãn nút rút gọn thành “Biển”.
+• Khi nhìn phối cảnh / theo nhân viên: biển đặt trên mặt tường tại cửa hoặc vùng tiếp cận của phòng.
+• Khi chọn Góc quan sát → Mặt bằng, tên phòng được thể hiện bằng biển nằm ngang để đọc rõ từ trên. Lớp này là nhãn xem mặt bằng, không phải biển đặt trên sàn thi công.
+• Chỉ hiện biển của tầng đang chọn; chế độ tổng thể ẩn biển để tránh rối.
+• Chọn biển để xem tên và tờ nguồn trong ô thông tin.
+• Mẫu biển nền xanh, chữ trắng, logo EVN bên trái. Logo đầu phần mềm dùng đúng ảnh EVNGENCO2 / Công ty CP Thủy điện A Vương được cung cấp.
+
+PHẠM VI VÀ ĐỐI CHIẾU
+• Đã gắn tên cho 121 vùng phòng hiện có từ tầng 1 đến tum, gồm 7 WC riêng tầng 10–11.
+• Tên đối chiếu với các mặt bằng KT1011–KT1017. Tầng 2 dùng hình học đã hiệu chỉnh trong V16; tên y tế, máy chờ và Đảng đoàn khớp vùng còn tồn tại sau khi hiệu chỉnh.
+• Không tự tạo mã số phòng thiết kế. Mã RS-* trong bảng CSV chỉ là mã nội bộ để kiểm tra biển.
+• Bảng đầy đủ: docs/BIEN_PHONG_V23.csv. Mỗi dòng ghi tên cũ, tên biển, tầng và tờ nguồn.
+• KT1013 ghi “Căn tin pha chế” / “Phòng nghỉ nhân viên căn tin”, khác tên Bếp / Kho thực phẩm của bản mô phỏng cũ. Biển dùng chữ trên mặt bằng.
+• KT1014 ghi “P. MÁY CHỜ” và “P. TBTTĐ VÀ DVKT”. Biển giữ nội dung này; nếu tên vận hành đã thay đổi cần cập nhật theo hồ sơ được chấp thuận.
+
+CÁC PHÒNG CHƯA ĐƯỢC DỰNG TÁCH RIÊNG
+• Khối Ban kiểm soát ở tầng 9 đang gộp; KT1015 có phòng thành viên và phòng trưởng phòng. Lần này biển ghi nhóm Ban kiểm soát.
+• Khối phục vụ / kỹ thuật tầng 12 đang gộp; KT1016 tách phục vụ và hậu cần. Lần này biển ghi nhóm Phục vụ · Hậu cần.
+• Các phòng nghỉ riêng của lãnh đạo và một số phòng kỹ thuật nhỏ chưa có đủ vách / cửa riêng trong bản dựng; chưa gắn biển riêng vào vị trí suy đoán.
+• Tầng hầm hiện chưa dựng các vùng phòng kiến trúc thành phòng riêng tương ứng KT1010. Không gắn tên suy đoán vào lõi lặp tầng.
+• Đây là cập nhật biển tên cho hình học hiện có; chưa phải bản tái dựng toàn bộ vách, cửa và phòng còn thiếu trong hồ sơ thiết kế. Vị trí XY và kích thước hình học vẫn là phần số hóa đang dùng.
+
+KIỂM TRA
+• 10 nhóm kiểm tra biển tên: phạm vi, nguồn tên, WC riêng, mặt đặt biển, ẩn hiện, mặt bằng, tách tầng, logo ngoại tuyến và che khuất.
+• 14 nhóm kiểm tra tuyến nhân viên trên 14 cao độ; 325 điểm quan sát trong bộ mô phỏng kiểm tra kiến trúc.
+• 10 nhóm kiểm tra PWA, 72 tệp chương trình / tài sản trong bộ ngoại tuyến.
+• Đã xem giao diện thực tế trên desktop và khung điện thoại 390px; đã thử cập nhật PWA đến V23.5.
+• Giữ nguyên hình học tường/cửa, thông số và cổng nối thiết bị; các biển không tham gia lối đi hoặc thống kê thiết bị MEP.

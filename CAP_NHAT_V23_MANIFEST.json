@@ -1,0 +1,149 @@
+{
+  "version": "V23",
+  "pwa_release": "V23.5",
+  "base": "V21 or V22; cumulative WC fix included",
+  "rooms": 121,
+  "limits": "Labels cover existing room geometry; merged or missing design rooms are listed in HUONG_DAN_V23.txt.",
+  "files": [
+    {
+      "path": "HUONG_DAN_V23.txt",
+      "size": 4727,
+      "sha256": "40a8fc93dc9603ab91a792e2ecefb8f33e1f12bf2377a55c60532220e7c43cf9"
+    },
+    {
+      "path": "assets/brand/avc-logo.png",
+      "size": 29132,
+      "sha256": "4e747bdc1b3db30c34176429c37d120bf9dbe78e33f9938bee7ea455e30b3f4d"
+    },
+    {
+      "path": "assets/brand/evn-logo.png",
+      "size": 7356,
+      "sha256": "fa56a292d4d51a63a4068d89d9349ec9902f18a0cb91ab298a5cae719f53cffa"
+    },
+    {
+      "path": "checks/browser-v23.json",
+      "size": 1158,
+      "sha256": "03168fad85c18792628b08e9a5596f87c6e176ce4e09d1814e2cf26c350ce300"
+    },
+    {
+      "path": "checks/pwa-v23.json",
+      "size": 1054,
+      "sha256": "cb2caa111a5c3e5d7ddbdb2af0f7db8ca997ceee3f5d8b02db8af4c1f58c00e6"
+    },
+    {
+      "path": "checks/room-signs-v23.json",
+      "size": 3046,
+      "sha256": "a06aa4d137150b9faab1eccb7d0dacf51bfb56cd6020a4b813b6195f060c3c93"
+    },
+    {
+      "path": "checks/walk-tour-v23.json",
+      "size": 27346,
+      "sha256": "d3c183a42a9a5d0cd26700a8979ccaff1504856d26b1895cdf01bcb950688d30"
+    },
+    {
+      "path": "css/room-signs.css",
+      "size": 1667,
+      "sha256": "c520b271a5536de35b510e26e01074c1a23ab54bd50d789b329dd4c0d9a4cc05"
+    },
+    {
+      "path": "docs/BIEN_PHONG_V23.csv",
+      "size": 10672,
+      "sha256": "1384e68eb9226023c465cf62de88d9e09c24e217e063d927cbe502f510ae821f"
+    },
+    {
+      "path": "index.html",
+      "size": 24001,
+      "sha256": "c56d1048d4e57772611c3747b58e671556c351b11b81bf88ffe6df452e45a265"
+    },
+    {
+      "path": "js/desktop.js",
+      "size": 13192,
+      "sha256": "d2406b3cfc784c7f27aca8cd2a29cdbb31fdd47d556ac0c6667a469577447603"
+    },
+    {
+      "path": "js/model.js",
+      "size": 49890,
+      "sha256": "ab6f5239d479ac928e1af9551aae93c9ac812641abdc94b5262f87d8db148e5a"
+    },
+    {
+      "path": "js/plumbing14.js",
+      "size": 21217,
+      "sha256": "1ac57ead65145a73670a6808b0c2fed05accfedc0de2a8e76aa31b6a2b2fc3a7"
+    },
+    {
+      "path": "js/room-names.js",
+      "size": 4387,
+      "sha256": "c0cccf0eec2df98babdc7184e45d28f277504d51e0364f4d63a5db59c19db7ae"
+    },
+    {
+      "path": "js/room-signs.js",
+      "size": 8571,
+      "sha256": "2eaf646713afa6a15f9e7dd5d6b9605af44577e0cf8c2ab92c05d1a1e184ceb0"
+    },
+    {
+      "path": "js/sanitary-context.js",
+      "size": 3036,
+      "sha256": "dfdc01404eb17e2f6cc2f5cc50ecbbfaaa5c4951cce04db763b49fb61885dcfd"
+    },
+    {
+      "path": "js/sanitary-layout.js",
+      "size": 1412,
+      "sha256": "ab7588a5ab869ca2d668c228e9d06e0ca2179ac62cad75c85c4e967a44542616"
+    },
+    {
+      "path": "js/walk-floor.js",
+      "size": 5805,
+      "sha256": "83e8fc24aabc795c1ae082238dd08687b0559cb531ff4779ec0fcc136c293b27"
+    },
+    {
+      "path": "js/walk-navigation.js",
+      "size": 5153,
+      "sha256": "85563fae157d18477d9beff7b61e9fbae49af431c3eaef063c9e3e9f6af7b50e"
+    },
+    {
+      "path": "js/walk-tour.js",
+      "size": 30170,
+      "sha256": "d170319b26c0b6c922f5a3f53bea88f8a5b2e978a210faad87c383b37df0f787"
+    },
+    {
+      "path": "pwa-assets.js",
+      "size": 2255,
+      "sha256": "8d232917c26e0529910ad94b92b70fc83bb5a476438b2d905ff00933001dfcba"
+    },
+    {
+      "path": "sw.js",
+      "size": 3873,
+      "sha256": "4a32df578690363b36ae723becf9bc1b79c7aa7cfee132b17f1944dbe03625b6"
+    },
+    {
+      "path": "tests/check-pwa.cjs",
+      "size": 7887,
+      "sha256": "4a343c7d859f638f7d5243ab0c7465f3ac8684915c481615538f23023aa7a363"
+    },
+    {
+      "path": "tests/check-room-signs.cjs",
+      "size": 7659,
+      "sha256": "f771b9c1517c3b2c396c1d6ca19f5fbde416d0c5d2b55bd843841300579a0973"
+    },
+    {
+      "path": "tests/check-sanitary-context.cjs",
+      "size": 4717,
+      "sha256": "50f9d9f33ddabfa4cdc6fe7ddcfbe06b0db44811cc8776bb0dd7816479182d80"
+    },
+    {
+      "path": "tests/check-walk-tour.cjs",
+      "size": 9532,
+      "sha256": "76a97c82e9cdb3017cd68b9495d03ec2943e25561c724e61284779e70f7e1c33"
+    },
+    {
+      "path": "tests/sanitary-fixtures.js",
+      "size": 1513,
+      "sha256": "1adacb01b7f60f87424fbe3ce8205ee685a8171d8b5469fdb52c9d09293f0b35"
+    },
+    {
+      "path": "tools/build_pwa_assets.py",
+      "size": 1410,
+      "sha256": "fe921e3b5c1b66516c5ffa1126c2d4f8e347d5b36579e7f0c4c45c72a65baaef"
+    }
+  ]
+}

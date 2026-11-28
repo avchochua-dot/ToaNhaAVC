@@ -11,7 +11,7 @@ test('Slab holes and narrow gaps are excluded; diagonal corner cutting is preven
  const nav=N.build({surfaces:[rect(0,0,10,3),rect(0,3,3,4),rect(7,3,3,4),rect(0,7,10,3)],seed:{x:1,z:5}}),p=nav.path(nav.start,nav.nearest({x:9,z:5}));assert(p);assert(nav.length(p)>10);p.slice(1).forEach((v,i)=>assert(nav.lineSafe(p[i],v)));assert(!nav.safe(5,5));
  const blocked=N.build({surfaces:[rect(0,0,4,4)],obstacles:[rect(1.8,0,.4,1.8),rect(1.8,2.2,.4,1.8)],radius:.24,seed:{x:1,z:2}});assert.equal(blocked.path(blocked.start,blocked.nearest({x:3,z:2})),null);
 });
-const app=boot(root,{scripts:['js/three.min.js','js/drawings.js','js/sanitary-layout.js','js/model.js','js/structure.js','js/reinforcement.js','js/access.js','js/traffic.js','js/review.js','tests/walk-fixtures.js','js/plumbing13.js','js/plumbing14.js','tests/sanitary-fixtures.js','js/sanitary-context.js','js/walk-navigation.js','js/walk-floor.js','js/evn-worker.js','js/walk-minimap.js','js/walk-tour.js']});
+const app=boot(root,{scripts:['js/three.min.js','js/drawings.js','js/sanitary-layout.js','js/model.js','js/structure.js','js/reinforcement.js','js/access.js','js/traffic.js','js/review.js','tests/walk-fixtures.js','js/plumbing13.js','js/plumbing14.js','tests/sanitary-fixtures.js','js/sanitary-context.js','js/room-names.js','js/room-signs.js','js/walk-navigation.js','js/walk-floor.js','js/evn-worker.js','js/walk-minimap.js','js/walk-tour.js']});
 // Timers run immediately only in this deterministic harness; browser uses the actual async paint yield.
 app.ctx.setTimeout=f=>{f();return 1;};const run=app.run;
 test('Exactly 14 worker avatars; only the selected floor is visible',()=>{
@@ -25,7 +25,7 @@ test('All 14 levels have supported starts, valid floor routes and explicit inacc
  assert(audit.every(a=>a.points>0));assert(audit[13].zones.some(z=>z.name.includes('44,90')&&!z.reachable));assert(audit[12].zones.some(z=>z.name.includes('Hội nghị')&&!z.reachable));
 });
 test('Following uses a perspective camera and makes progress without crossing obstacles',()=>{
- run('AVC.walkTour.enter(3)');assert(run('AVC.walkTour.active'));assert(run('camera.isPerspectiveCamera'));run('AVC.walkTour.chooseZone(AVC.walkTour.state.floor.zones.find(z=>z.name.includes("Thí nghiệm")).id)');
+ run('view("top");AVC.walkTour.enter(3)');assert(run('AVC.walkTour.active'));assert(run('camera.isPerspectiveCamera'));assert(run('AVC.roomSigns.entries.filter(r=>r.level===3).every(r=>r.physical.visible&&!r.plan.visible)'));run('AVC.walkTour.chooseZone(AVC.walkTour.state.floor.zones.find(z=>z.name.toLocaleLowerCase("vi-VN").includes("thí nghiệm")).id)');
  for(let t=0;t<150;t++)run('AVC.walkTour.tick(.1)');assert(run('AVC.walkTour.state.floor.nav.safe(AVC.walkTour.workers[3].group.position.x,AVC.walkTour.workers[3].group.position.z)'));assert(run('Number.isFinite(camera.position.x+camera.position.y+camera.position.z)'));
 });
 test('Pause freezes travel; progress workspace and hidden page pause without a return jump',()=>{
@@ -65,5 +65,5 @@ test('Collapsed controls preserve walking and camera settings; minimap tracks wo
 test('Phone follow closes side panels and restores them on exit',()=>{
  app.ctx.innerWidth=390;run('document.body.classList.remove("leftClosed","rightClosed");AVC.walkTour.enter(3)');assert(run('document.body.classList.contains("leftClosed")&&document.body.classList.contains("rightClosed")'));run('AVC.walkTour.exit()');assert(!run('document.body.classList.contains("leftClosed")'));assert(!run('document.body.classList.contains("rightClosed")'));app.ctx.innerWidth=1740;
 });
-fs.mkdirSync(path.join(root,'checks'),{recursive:true});fs.writeFileSync(path.join(root,'checks/walk-tour-v22.json'),JSON.stringify({passed:true,checks,method:'Actual navigation kernel, live V22 architecture with V04/V05 corrections and sanitary exclusions, actual V22 tour runtime and V13/V14 sanitary geometry with minimal MEP/desktop adapters. Full MEP browser checks recorded separately.',floors:audit},null,2));
+fs.mkdirSync(path.join(root,'checks'),{recursive:true});fs.writeFileSync(path.join(root,'checks/walk-tour-v23.json'),JSON.stringify({passed:true,checks,method:'Actual navigation kernel, live V23 architecture with V04/V05 corrections and sanitary exclusions, actual V23 tour runtime and V13/V14 sanitary geometry with minimal MEP/desktop adapters. Full MEP browser checks recorded separately.',floors:audit},null,2));
 console.log('PASS',checks.length,'checks;',audit.reduce((a,f)=>a+f.points,0),'observation points across 14 levels');

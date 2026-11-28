@@ -1,0 +1,98 @@
+{
+  "passed": true,
+  "checks": [
+    "Every surviving room area has a documented name and a real wall/door host",
+    "Private WC names identify their own executive offices; all source floor rooms retain diacritics",
+    "Plaques leave wall/door transforms, furniture, equipment IDs and ports unchanged",
+    "Only the selected floor shows room plaques; labels toggle independently of device text",
+    "Readable top-plan plaques sit above furniture and beams; perspective returns to door plaques",
+    "Explode is applied once and structure mode hides architectural signage",
+    "Both supplied logos are included in the offline shell and the old AV header is replaced",
+    "Canvas fallback renders blue plaques with white text and preserves perspective projection",
+    "Door plaques remain visible outside their actual lintels in perspective",
+    "Opaque walls occlude plaques in Canvas instead of showing names through rooms"
+  ],
+  "rooms": 121,
+  "mounted": 121,
+  "missingHosts": [],
+  "byLevel": [
+    {
+      "level": 0,
+      "name": "Tầng hầm",
+      "count": 0
+    },
+    {
+      "level": 1,
+      "name": "Tầng 1",
+      "count": 8
+    },
+    {
+      "level": 2,
+      "name": "Tầng 2",
+      "count": 9
+    },
+    {
+      "level": 3,
+      "name": "Tầng 3",
+      "count": 7
+    },
+    {
+      "level": 4,
+      "name": "Tầng 4",
+      "count": 12
+    },
+    {
+      "level": 5,
+      "name": "Tầng 5",
+      "count": 12
+    },
+    {
+      "level": 6,
+      "name": "Tầng 6",
+      "count": 8
+    },
+    {
+      "level": 7,
+      "name": "Tầng 7",
+      "count": 11
+    },
+    {
+      "level": 8,
+      "name": "Tầng 8",
+      "count": 11
+    },
+    {
+      "level": 9,
+      "name": "Tầng 9",
+      "count": 9
+    },
+    {
+      "level": 10,
+      "name": "Tầng 10",
+      "count": 11
+    },
+    {
+      "level": 11,
+      "name": "Tầng 11",
+      "count": 13
+    },
+    {
+      "level": 12,
+      "name": "Tầng 12",
+      "count": 8
+    },
+    {
+      "level": 13,
+      "name": "Tum / mái",
+      "count": 2
+    }
+  ],
+  "notes": {
+    "0": "Các vùng phòng tầng hầm chưa được dựng thành phòng riêng trong lớp kiến trúc hiện tại; không gắn biển tên suy đoán lên các vách lõi lặp tầng.",
+    "6": "Tên trên mặt bằng KT1013 là Căn tin pha chế / Phòng nghỉ nhân viên căn tin; V05 từng đổi tên thành Bếp / Kho thực phẩm.",
+    "8": "Giữ chữ trên KT1014: P. MÁY CHỜ; phòng phía sau ghi P. TBTTĐ VÀ DVKT. Tên gọi vận hành cần xác nhận nếu hồ sơ đã đổi.",
+    "9": "Khối Ban kiểm soát đang gộp trong mô hình; hồ sơ KT1015 chia phòng thành viên và phòng trưởng phòng.",
+    "12": "Khối phục vụ / kỹ thuật đang gộp; KT1016 ghi phòng phục vụ và hậu cần."
+  },
+  "method": "Real architecture and V16 T2 correction; V13/V14 fixtures with minimal MEP adapters. Source plans KT1011–1017 reviewed visually; authored names have no invented design room number."
+}

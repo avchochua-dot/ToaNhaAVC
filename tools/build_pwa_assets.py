@@ -13,6 +13,7 @@ args = parser.parse_args()
 root = Path(__file__).resolve().parents[1]
 html = (root / 'index.html').read_text()
 assets = ['./index.html', './schedule/index.html', './manifest.webmanifest',
+          './assets/brand/avc-logo.png', './assets/brand/evn-logo.png',
           './icons/icon-192.png', './icons/icon-512.png',
           './icons/icon-maskable-512.png', './icons/apple-touch-icon.png']
 assets += re.findall(r'(?:src|href)="((?:\./)?(?:js|css)/[^"<>]+)"', html)

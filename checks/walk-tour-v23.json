@@ -1,0 +1,1040 @@
+{
+  "passed": true,
+  "checks": [
+    "A wall is impassable; an open doorway admits the pedestrian with clearance",
+    "Slab holes and narrow gaps are excluded; diagonal corner cutting is prevented",
+    "Exactly 14 worker avatars; only the selected floor is visible",
+    "All 14 levels have supported starts, valid floor routes and explicit inaccessible zones",
+    "Following uses a perspective camera and makes progress without crossing obstacles",
+    "Pause freezes travel; progress workspace and hidden page pause without a return jump",
+    "Exit restores camera, floor, layers, MEP filters, explode/cut, labels and auto rotate",
+    "Doors restore exact transforms after automatic opening",
+    "Selecting a device pauses and suppresses an inherited fly-to camera",
+    "Device navigation finds a reachable viewing point, pauses on arrival, resumes the floor tour",
+    "Changing floors exits follow cleanly and removes stale perspective state",
+    "EVN character uses articulated PPE geometry on each floor",
+    "Collapsed controls preserve walking and camera settings; minimap tracks world X/Z",
+    "Phone follow closes side panels and restores them on exit"
+  ],
+  "method": "Actual navigation kernel, live V23 architecture with V04/V05 corrections and sanitary exclusions, actual V23 tour runtime and V13/V14 sanitary geometry with minimal MEP/desktop adapters. Full MEP browser checks recorded separately.",
+  "floors": [
+    {
+      "level": 0,
+      "name": "Tầng hầm",
+      "routeLengthM": 292.6,
+      "points": 45,
+      "zones": [
+        {
+          "name": "Lối đi hầm mở rộng",
+          "reachable": true,
+          "points": 15,
+          "reason": ""
+        },
+        {
+          "name": "Hầm khối nhà",
+          "reachable": true,
+          "points": 25,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 1,
+      "name": "Tầng 1",
+      "routeLengthM": 129.1,
+      "points": 21,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Đại sảnh",
+          "reachable": true,
+          "points": 6,
+          "reason": ""
+        },
+        {
+          "name": "Phòng khánh tiết",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng vận hành tòa nhà · Trực điều khiển chống cháy",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Hành lang thoát hiểm",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 2,
+      "name": "Tầng 2",
+      "routeLengthM": 193,
+      "points": 23,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng truyền thống",
+          "reachable": true,
+          "points": 6,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đào tạo",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng y tế",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng Đảng đoàn",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "name": "Tầng 3",
+      "routeLengthM": 185.8,
+      "points": 23,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng thí nghiệm thiết bị điện",
+          "reachable": true,
+          "points": 6,
+          "reason": ""
+        },
+        {
+          "name": "Phòng dự phòng cho dự án tương lai",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng thư viện",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "name": "Tầng 4",
+      "routeLengthM": 129.9,
+      "points": 23,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng nghỉ nhân viên 1",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng nghỉ nhân viên 1 · khu 2",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng sinh hoạt chung 1",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng nghỉ nhân viên nữ",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng nghỉ nhân viên 2",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng nghỉ nhân viên 2 · khu 2",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng sinh hoạt chung 2",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng sinh hoạt chung 3",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "name": "Tầng 5",
+      "routeLengthM": 129.9,
+      "points": 23,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng nghỉ nhân viên 1",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng nghỉ nhân viên 1 · khu 2",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng sinh hoạt chung 1",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng nghỉ nhân viên nữ",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng nghỉ nhân viên 2",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng nghỉ nhân viên 2 · khu 2",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng sinh hoạt chung 2",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng sinh hoạt chung 3",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "name": "Tầng 6",
+      "routeLengthM": 184,
+      "points": 22,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Khu vực ăn uống tại chỗ của căn tin",
+          "reachable": true,
+          "points": 8,
+          "reason": ""
+        },
+        {
+          "name": "Căn tin pha chế",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng nghỉ nhân viên căn tin",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Không gian tập thể thao · Giải lao",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "name": "Tầng 7",
+      "routeLengthM": 117.6,
+      "points": 18,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng trưởng phòng 1",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng bộ phận LĐTL",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng Hành chính và Lao động",
+          "reachable": true,
+          "points": 3,
+          "reason": ""
+        },
+        {
+          "name": "Phòng trưởng phòng 2",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng Kế hoạch và Vật tư",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng Kế hoạch và Vật tư · khu 2",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng họp",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "name": "Tầng 8",
+      "routeLengthM": 139.1,
+      "points": 21,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phân xưởng Sửa chữa",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng tổ trưởng điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phân xưởng Vận hành",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng máy chờ",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng trưởng phòng 3",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng Kỹ thuật và An toàn",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng TBTTĐ và DVKT",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 9,
+      "name": "Tầng 9",
+      "routeLengthM": 196.7,
+      "points": 23,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng thủ quỹ",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng Kế toán trưởng",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng Tài chính Kế toán",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng Xây dựng và QLDA",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Ban kiểm soát",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 10,
+      "name": "Tầng 10",
+      "routeLengthM": 221,
+      "points": 27,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng Phó Tổng giám đốc 1",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng Phó Tổng giám đốc 2",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng Tổng giám đốc",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng họp",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "WC Phó Tổng giám đốc 1",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "WC Phó Tổng giám đốc 2",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC Tổng giám đốc",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 11,
+      "name": "Tầng 11",
+      "routeLengthM": 198.1,
+      "points": 25,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng Chủ tịch HĐQT",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Phòng HĐQT 1",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng HĐQT 2",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng HĐQT 3",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Phòng họp",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "WC Chủ tịch HĐQT",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "WC HĐQT 1",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC HĐQT 2",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "WC HĐQT 3",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 12,
+      "name": "Tầng 12",
+      "routeLengthM": 55.3,
+      "points": 12,
+      "zones": [
+        {
+          "name": "WC nam",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật điện",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "WC nữ",
+          "reachable": true,
+          "points": 1,
+          "reason": ""
+        },
+        {
+          "name": "Phòng đệm",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng khách",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng phục vụ · Hậu cần",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Sảnh giải lao",
+          "reachable": true,
+          "points": 6,
+          "reason": ""
+        },
+        {
+          "name": "Hội nghị · 168 người",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Sảnh thang",
+          "reachable": true,
+          "points": 2,
+          "reason": ""
+        },
+        {
+          "name": "Sảnh và hành lang",
+          "reachable": true,
+          "points": 3,
+          "reason": ""
+        }
+      ]
+    },
+    {
+      "level": 13,
+      "name": "Tum / mái",
+      "routeLengthM": 116.6,
+      "points": 19,
+      "zones": [
+        {
+          "name": "Phòng kỹ thuật",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Phòng kỹ thuật thang",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có lối đi liên tục đủ rộng trong mô hình."
+        },
+        {
+          "name": "Sân mái +43,20 m",
+          "reachable": true,
+          "points": 5,
+          "reason": ""
+        },
+        {
+          "name": "Sân mái phía trước",
+          "reachable": true,
+          "points": 10,
+          "reason": ""
+        },
+        {
+          "name": "Sân mái phía bên",
+          "reachable": true,
+          "points": 4,
+          "reason": ""
+        },
+        {
+          "name": "Mái tum +44,90 m",
+          "reachable": false,
+          "points": 0,
+          "reason": "Chưa có tuyến thang tiếp cận liên tục trong mô hình."
+        }
+      ]
+    }
+  ]
+}
