@@ -1,0 +1,32 @@
+﻿BẢN SỬA V22 · KHÔNG ĐẶT BÀN LÀM VIỆC TRONG TOILET
+TRỤ SỞ A VƯƠNG
+
+Áp dụng cho dự án đã cập nhật V21 (nhân viên EVN / bản đồ / PWA).
+Đây là gói cập nhật, cần chép vào dự án đầy đủ hiện có.
+
+CÁCH CẬP NHẬT
+1. Giải nén gói này vào một thư mục tạm.
+2. GitHub Desktop → ToaNhaAVC → Repository → Show in Explorer.
+3. Chép toàn bộ NỘI DUNG gói vào ngay thư mục ToaNhaAVC, chọn thay thế tệp trùng tên. Giữ nguyên các tệp khác. Không chép lồng một thư mục bao ngoài.
+4. GitHub Desktop: Summary “Sua V22 - bo ban ghe trong WC tang 10 11”.
+5. Commit to main → Push origin. Chờ GitHub Pages triển khai xong.
+6. Mở web, nhấn Ctrl+F5. Với PWA đã cài: Cài ứng dụng → Kiểm tra cập nhật → Dùng bản cập nhật. Nếu đang sửa tiến độ, lưu trước khi mở lại.
+7. Xác nhận đầu trang V22; chọn tầng 10 và 11 → Góc quan sát → Mặt bằng để nhìn rõ các WC riêng.
+
+ĐÃ SỬA
+• Phần tự bố trí bàn ghế chừa phạm vi WC theo cùng bộ tọa độ đang dùng trong hệ cấp thoát nước.
+• 5 cụm bàn / ghế / màn hình chồng vào WC riêng tầng 10–11 được loại ngay khi dựng.
+• Rà lại toàn bộ nội thất trên các tầng 1–12: không còn phần nội thất văn phòng chồng vào phạm vi WC hiện có.
+• Chế độ kiến trúc dùng lại hình học thiết bị vệ sinh đã dựng trong hệ nước, gồm bồn cầu, lavabo, tiểu nam, sen và bình nước nóng hiện có.
+• Khi bật MEP, bản thể hiện vệ sinh của chế độ kiến trúc được ẩn để tránh trùng hình. Không thêm bản ghi thiết bị hoặc tăng khối lượng thiết bị.
+• Tách 7 vùng sàn WC riêng để tuyến quan sát phân biệt với phòng làm việc bao ngoài. Điểm quan sát văn phòng không bị chọn vào WC.
+• Giữ tùy chọn thu gọn thanh điều khiển đã lưu từ V21.
+
+KIỂM TRA
+• 6 nhóm kiểm tra bố trí nội thất, thiết bị và vùng quan sát vệ sinh.
+• 14 nhóm kiểm tra nhân viên / tuyến đi / bản đồ trên 14 cao độ.
+• 10 nhóm kiểm tra PWA và bộ tệp ngoại tuyến.
+• Đã đối chiếu trực tiếp phối cảnh và mặt bằng tầng 10–11 trên ứng dụng đầy đủ.
+
+Vị trí và kích thước WC / thiết bị vẫn là dữ liệu V14 đang có; bản sửa này xử lý đặt nội thất và cách hiển thị, không tự dịch chuyển tường hoặc ống kỹ thuật.
+Chi tiết kiểm tra trong checks/*v22.json; mã cập nhật trong CAP_NHAT_V22_MANIFEST.json.

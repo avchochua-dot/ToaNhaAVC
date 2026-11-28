@@ -1,0 +1,84 @@
+{
+  "passed": true,
+  "checks": [
+    "Automatic workstations exclude private sanitary zones on both reported levels",
+    "No inherited desk, chair or screen overlaps any sanitary reservation on floors 1–12",
+    "Sanitary presentation reuses actual canonical fixture shapes without changing positions or ports",
+    "Architecture shows toilets and basins; MEP hides architecture copies to avoid duplicates",
+    "Seven private sanitary floor zones are named separately from their parent offices",
+    "Office inspection stops remain outside private WC footprints after regenerating routes"
+  ],
+  "excluded": [
+    {
+      "level": 10,
+      "room": "Phó tổng giám đốc 1",
+      "type": "office",
+      "footprint": [
+        0.65,
+        -0.5,
+        2.1,
+        0.9199999999999999
+      ],
+      "zones": [
+        "10-1"
+      ]
+    },
+    {
+      "level": 10,
+      "room": "Phó tổng giám đốc 2",
+      "type": "office",
+      "footprint": [
+        11.1,
+        -0.5,
+        12.549999999999999,
+        0.9199999999999999
+      ],
+      "zones": [
+        "10-2A"
+      ]
+    },
+    {
+      "level": 10,
+      "room": "Tổng giám đốc",
+      "type": "office",
+      "footprint": [
+        15.25,
+        -0.5,
+        16.7,
+        0.9199999999999999
+      ],
+      "zones": [
+        "10-2B"
+      ]
+    },
+    {
+      "level": 11,
+      "room": "Chủ tịch HĐQT",
+      "type": "office",
+      "footprint": [
+        0.65,
+        -0.5,
+        2.1,
+        0.9199999999999999
+      ],
+      "zones": [
+        "11-1"
+      ]
+    },
+    {
+      "level": 11,
+      "room": "Thành viên HĐQT 2",
+      "type": "office",
+      "footprint": [
+        13.35,
+        -0.5,
+        14.799999999999999,
+        0.9199999999999999
+      ],
+      "zones": [
+        "11-2B"
+      ]
+    }
+  ],
+  "method": "Actual architecture generator, shared V14 bay dimensions, actual V13 sanitary fixture geometry and V14 wall/placement functions. Minimal MEP test adapters; full model checked separately in browser."
+}

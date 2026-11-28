@@ -1,0 +1,114 @@
+{
+  "version": "V22",
+  "pwa_release": "V22.2",
+  "base": "V21",
+  "install": "Overlay contents at the root of the existing ToaNhaAVC checkout; preserve unrelated files.",
+  "change": "Exclude office furniture from existing sanitary boundaries and reuse canonical sanitary shapes in architecture.",
+  "files": [
+    {
+      "path": "HUONG_DAN_V22.txt",
+      "size": 2745,
+      "sha256": "9237fab65498f74fab821285e1adfaca2745fcbdea8a2cf3df855dbf300fc13b"
+    },
+    {
+      "path": "checks/browser-v22.json",
+      "size": 743,
+      "sha256": "d576ea91b299f5f144cd525ed968983b6e6dbd123cdd36a8d8212d8fa35861c6"
+    },
+    {
+      "path": "checks/pwa-v22.json",
+      "size": 1054,
+      "sha256": "cb2caa111a5c3e5d7ddbdb2af0f7db8ca997ceee3f5d8b02db8af4c1f58c00e6"
+    },
+    {
+      "path": "checks/sanitary-v22.json",
+      "size": 2037,
+      "sha256": "257608a2d6d1b359c2059ccc3ef081499b97df30c9b34ca9eb8cc5c655551ca6"
+    },
+    {
+      "path": "checks/walk-tour-v22.json",
+      "size": 26788,
+      "sha256": "e889238f0d97eeac48f211978d901632ec2f5c976b838bad01807f3b85698c78"
+    },
+    {
+      "path": "index.html",
+      "size": 23647,
+      "sha256": "33dde0ebbdf3abfd90a0ecea70d4c9d825f4881640c051738b41504d0e599bbf"
+    },
+    {
+      "path": "js/desktop.js",
+      "size": 13191,
+      "sha256": "b86c61a48a3f165e1415dce58e393d66579565aec67b1eaa74ea6d56918bbbc7"
+    },
+    {
+      "path": "js/model.js",
+      "size": 47631,
+      "sha256": "9360a8e048c7b3d2fa3e497bb9e5992eab61ffdc81a398468b706b3068aca33d"
+    },
+    {
+      "path": "js/plumbing14.js",
+      "size": 21217,
+      "sha256": "1ac57ead65145a73670a6808b0c2fed05accfedc0de2a8e76aa31b6a2b2fc3a7"
+    },
+    {
+      "path": "js/sanitary-context.js",
+      "size": 3036,
+      "sha256": "dfdc01404eb17e2f6cc2f5cc50ecbbfaaa5c4951cce04db763b49fb61885dcfd"
+    },
+    {
+      "path": "js/sanitary-layout.js",
+      "size": 1412,
+      "sha256": "ab7588a5ab869ca2d668c228e9d06e0ca2179ac62cad75c85c4e967a44542616"
+    },
+    {
+      "path": "js/walk-floor.js",
+      "size": 5805,
+      "sha256": "83e8fc24aabc795c1ae082238dd08687b0559cb531ff4779ec0fcc136c293b27"
+    },
+    {
+      "path": "js/walk-navigation.js",
+      "size": 5153,
+      "sha256": "85563fae157d18477d9beff7b61e9fbae49af431c3eaef063c9e3e9f6af7b50e"
+    },
+    {
+      "path": "js/walk-tour.js",
+      "size": 30170,
+      "sha256": "44820f6cb51119d3a3b9e8c732ae6713603f197c250483a1f02ea90d585d210d"
+    },
+    {
+      "path": "pwa-assets.js",
+      "size": 2100,
+      "sha256": "45c0df564b71d0acf1328fbd299ec98cd8963127f1ea79e53e8fad2f748d1ce3"
+    },
+    {
+      "path": "sw.js",
+      "size": 3873,
+      "sha256": "4a32df578690363b36ae723becf9bc1b79c7aa7cfee132b17f1944dbe03625b6"
+    },
+    {
+      "path": "tests/check-pwa.cjs",
+      "size": 7887,
+      "sha256": "d3e580b6f457dc561a238e078977b93861f8236eec400e1eb53ab3091f114b87"
+    },
+    {
+      "path": "tests/check-sanitary-context.cjs",
+      "size": 4717,
+      "sha256": "50f9d9f33ddabfa4cdc6fe7ddcfbe06b0db44811cc8776bb0dd7816479182d80"
+    },
+    {
+      "path": "tests/check-walk-tour.cjs",
+      "size": 9349,
+      "sha256": "567871cef6b7f9231d7caaef58607db015119fdb2c78510a89ee119f25598ca1"
+    },
+    {
+      "path": "tests/sanitary-fixtures.js",
+      "size": 1513,
+      "sha256": "1adacb01b7f60f87424fbe3ce8205ee685a8171d8b5469fdb52c9d09293f0b35"
+    },
+    {
+      "path": "tools/build_pwa_assets.py",
+      "size": 1338,
+      "sha256": "1bd10cdcd262fdfedd820d7a7568f9bb62db239798ee0a5dfd4ad57701ca2789"
+    }
+  ]
+}

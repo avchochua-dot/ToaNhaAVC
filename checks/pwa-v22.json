@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    "Manifest and all shell entries resolve inside the project; icons have real dimensions",
+    "First install caches the whole application and claims only its scope",
+    "Offline navigation restores both 3D and the correct progress iframe document",
+    "Updates wait for a user action; previous caches survive a failed install",
+    "Activation cleans this app old caches and preserves another project cache",
+    "Documents cache is bounded; uncached references fail honestly while offline",
+    "Cache quota failures do not break online drawing display",
+    "Failed same-version installation keeps the active offline shell",
+    "A partially evicted offline shell is repaired when connectivity returns",
+    "Foreign origins, sibling repositories and non-GET requests remain untouched"
+  ],
+  "method": "Actual sw.js executed with Cache Storage/fetch adapters at the exact GitHub Pages project path. Real local assets and PNG headers validated. Phone installation itself requires an actual Android/iOS browser."
+}

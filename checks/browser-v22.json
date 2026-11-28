@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "surface": "Actual complete V22 application in Chrome cloud browser; Canvas fallback because WebGL context is unavailable.",
+  "observed": [
+    "Floor 10 and 11 architecture perspective views load without desks in the private WC bays.",
+    "Floor 10 and 11 top-plan views visibly show toilet/basin fixtures and sanitary floor finishes in their bays.",
+    "Workstations remain in the executive offices and the meeting room."
+  ],
+  "limits": [
+    "Device dimensions and wet-room XY positions remain the existing V14 digitizations, not a new design certification.",
+    "Automated sanitation/nav tests use real architecture and sanitary renderer with minimal MEP adapters; no claim of a new full MEP clash scan."
+  ]
+}

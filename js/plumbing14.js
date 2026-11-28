@@ -172,15 +172,7 @@ function buildPlumbing14(){
   const sh=MEP.byId.get('W13-SHOWER-'+lv);if(sh)wp14Place(sh,[10.8-.075-.04,y,19.1],-Math.PI/2,b,'E');
  }
  // Private WC boundaries digitized as separate bays; the concrete column at X13.4 is avoided.
- const bays=[
-  {key:'10-1',bounds:[1.05,-1.5,2.65,1.4],wc:['W',.35],la:['W',.98],sh:['N',1.95],heat:['S',2.08]},
-  {key:'10-2A',bounds:[11.15,-1.5,12.35,1.45],wc:['W',-.65],la:['W',.98],sh:['N',12.2],heat:['E',-.85]},
-  {key:'10-2B',bounds:[13.85,-1.5,17.65,1.65],wc:['W',.55],la:['S',17.18],sh:['S',16.6],heat:['S',17.18]},
-  {key:'11-1',bounds:[1.05,-1.5,2.65,1.4],wc:['W',.35],la:['W',.98],sh:['N',1.95],heat:['S',2.08]},
-  {key:'11-2A',bounds:[11.15,-1.5,12.35,1.45],wc:['E',.55],la:['S',11.8],sh:['N',12.2],heat:['E',-.85]},
-  {key:'11-2B',bounds:[13.85,-1.5,15.2,3.1],wc:['N',14.5],la:['S',14.5],sh:['W',1.9],heat:['W',2.6]},
-  {key:'11-3',bounds:[21.3,-1.5,22.85,1.1],wc:['W',-.2],la:['N',22.35],sh:['W',.55],heat:['S',22.2]}
- ];
+ const bays=window.AVC_SANITARY_LAYOUT.privateBays;
  const sideYaw={N:0,S:Math.PI,W:Math.PI/2,E:-Math.PI/2};
  function mountPos(room,side,along,offset,y){const w=room.walls[side],p=side==='N'||side==='S'?[along,y,w.a[1]]:[w.a[0],y,along];return wp13V(p).addScaledVector(wp13V(w.normal),room.th/2+offset+.01).toArray();}
  for(const bay of bays){

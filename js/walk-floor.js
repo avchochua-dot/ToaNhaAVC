@@ -9,10 +9,10 @@ function extract(level,{equipment=true}={}){
  for(const m of objects){if(!m.isMesh||!active(m))continue;const d=m.userData;
   if(d.level!==level&&!(level===0&&d.level===-3))continue;
   const b=new THREE.Box3().setFromObject(m);if(d.level>=0)b.translate(new THREE.Vector3(0,-(floorGroups[d.level]?.position.y||0),0));const r=rect(b);if(b.isEmpty())continue;
-  if(d.cat==='slab'&&Math.abs(b.max.y-e)<.12){surfaces.push(r);if(d.room)rooms.push({...r,name:d.room,mesh:m});}
+  if(d.cat==='slab'&&Math.abs(b.max.y-e)<.12){surfaces.push(r);if(d.room)rooms.push({...r,name:d.room,roomType:d.roomType,sanitaryZone:d.sanitaryZone,mesh:m});}
   const body=b.min.y<e+1.76&&b.max.y>e+.12;
   if(d.cat==='door'&&body){doors.push(m);continue;}
-  if(body&&['wall','rcwall','column','glass','furniture','beam','ceiling','stair','site'].includes(d.cat)){
+  if(body&&['wall','rcwall','column','glass','furniture','beam','ceiling','stair','site','sanitaryContext'].includes(d.cat)){
    // Painted parking stripes and ground finishes are below the pedestrian body.
    obstacles.push({...r,name:d.name});if(['wall','rcwall','column','glass','beam'].includes(d.cat))occluders.push(m);
   }
@@ -30,13 +30,15 @@ function extract(level,{equipment=true}={}){
  const nav=N.build({surfaces,obstacles,seed:{x:6.7,z:10.5},step:.2,radius:.24});
  const zones=[],stops=[],names=new Map();
  function zone(name,r,kind='room'){
+  const reservations=window.AVC_SANITARY_LAYOUT?.reserved(level)||[],isSanitary=r.roomType==='wc'||!!r.sanitaryZone;
+  const accept=kind==='room'&&!isSanitary?p=>!reservations.some(z=>p.x>=z.bounds[0]-.075&&p.x<=z.bounds[2]+.075&&p.z>=z.bounds[1]-.075&&p.z<=z.bounds[3]+.075):null;
   const number=(names.get(name)||0)+1;names.set(name,number);const id='L'+level+'-Z'+zones.length,label=name+(number>1?' · khu '+number:'');
   const z={id,name:label,kind,rect:r,stops:[],reachable:false};zones.push(z);
   const tile=5.5,nx=Math.max(1,Math.ceil((r.maxX-r.minX)/tile)),nz=Math.max(1,Math.ceil((r.maxZ-r.minZ)/tile));
   const inset={minX:r.minX+.25,maxX:r.maxX-.25,minZ:r.minZ+.25,maxZ:r.maxZ-.25};
   for(let ix=0;ix<nx;ix++)for(let iz=0;iz<nz;iz++){
    const sub={minX:Math.max(inset.minX,r.minX+ix*(r.maxX-r.minX)/nx),maxX:Math.min(inset.maxX,r.minX+(ix+1)*(r.maxX-r.minX)/nx),minZ:Math.max(inset.minZ,r.minZ+iz*(r.maxZ-r.minZ)/nz),maxZ:Math.min(inset.maxZ,r.minZ+(iz+1)*(r.maxZ-r.minZ)/nz)};
-   const goal={x:(sub.minX+sub.maxX)/2,z:(sub.minZ+sub.maxZ)/2},cell=nav.nearest(goal,{main:true,within:sub});if(cell<0)continue;
+   const goal={x:(sub.minX+sub.maxX)/2,z:(sub.minZ+sub.maxZ)/2},cell=nav.nearest(goal,{main:true,within:sub,accept});if(cell<0)continue;
    const p=nav.point(cell);if(z.stops.some(s=>N.distance(s,p)<1.4))continue;
    const stop={...p,cell,id:id+'-P'+z.stops.length,zone:id,name:label+(nx*nz>1?' · điểm '+(z.stops.length+1):''),look:{x:goal.x,z:goal.z}};z.stops.push(stop);stops.push(stop);
   }z.reachable=z.stops.length>0;return z;

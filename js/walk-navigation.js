@@ -19,7 +19,7 @@ function build({surfaces,obstacles=[],step=.2,radius=.23,seed={x:6.7,z:10.5}}){
  for(let id=0;id<count;id++){const p=point(id);walkable[id]=safe(p.x,p.z)?1:0;}
  function neighbors(id){const x=id%width,z=Math.floor(id/width),out=[];for(let dz=-1;dz<=1;dz++)for(let dx=-1;dx<=1;dx++){if(!dx&&!dz||x+dx<0||x+dx>=width||z+dz<0||z+dz>=height)continue;const k=id+dz*width+dx;if(!walkable[k])continue;if(dx&&dz&&(!walkable[id+dx]||!walkable[id+dz*width]))continue;out.push(k);}return out;}
  const sizes=[];for(let id=0;id<count;id++)if(walkable[id]&&component[id]<0){const n=sizes.length,queue=[id];component[id]=n;for(let i=0;i<queue.length;i++)for(const k of neighbors(queue[i]))if(component[k]<0){component[k]=n;queue.push(k);}sizes.push(queue.length);}
- function nearest(p,{main=false,within=null,maxDistance=Infinity}={}){let best=-1,dist=maxDistance;for(let id=0;id<count;id++)if(walkable[id]&&(!main||component[id]===mainComponent)){const q=point(id);if(within&&!contains(within,q.x,q.z))continue;const d=distance(p,q);if(d<dist){best=id;dist=d;}}return best;}
+ function nearest(p,{main=false,within=null,maxDistance=Infinity,accept=null}={}){let best=-1,dist=maxDistance;for(let id=0;id<count;id++)if(walkable[id]&&(!main||component[id]===mainComponent)){const q=point(id);if(within&&!contains(within,q.x,q.z)||accept&&!accept(q))continue;const d=distance(p,q);if(d<dist){best=id;dist=d;}}return best;}
  // The requested landing must be within 2 m; otherwise choose the largest safe component.
  let mainComponent=-1;const anchor=nearest(seed,{maxDistance:2});mainComponent=anchor>=0?component[anchor]:sizes.indexOf(Math.max(...sizes));
  const start=nearest(seed,{main:true});
