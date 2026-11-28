@@ -23,6 +23,6 @@ function apply(){const arch=state.mode==='architecture'&&!V2.detail,night=typeof
  for(let lv=0;lv<14;lv++){const show=arch&&!MEP.active&&state.floor>=0&&(lv===state.floor||state.below&&lv<=state.floor);trimGroups[lv].visible=show&&state.categories.door!==false;shadowGroups[lv].visible=show&&state.categories.furniture!==false&&quality==='realistic';}
  const ratio=quality==='light'?1:Math.min(devicePixelRatio,2);if(renderer.getPixelRatio?.()!==ratio)renderer.setPixelRatio(ratio);boxUi.querySelectorAll('[data-render24]').forEach(b=>{b.classList.toggle('active',b.dataset.render24===quality);b.setAttribute('aria-pressed',String(b.dataset.render24===quality));});const lv=state.floor;$('interiorSummary24').textContent=lv<0?'Nội thất theo 5 tờ phối cảnh · chọn tầng để xem chi tiết.':B.data.reviews[lv].description;needsRender=true;}
 function setQuality(value){if(!['realistic','bim','light'].includes(value))return;quality=value;try{localStorage.setItem('AVC_render24',value);}catch(e){}apply();resize();}
-const stats=AVC.getStats;AVC.getStats=()=>({...stats(),version:'V25.1',interiors:{rooms:B.data.rooms.length,assemblies:B.assets.length,sources:5}});
+const stats=AVC.getStats;AVC.getStats=()=>({...stats(),version:'V26.0',interiors:{rooms:B.data.rooms.length,assemblies:B.assets.length,sources:5}});
 const previous=sync;sync=function(){previous();apply();};window.AVC.render24={apply,setQuality,get quality(){return quality;},doorDetails,floorFinishes};apply();
 })();

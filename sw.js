@@ -1,6 +1,6 @@
 /* V21 PWA; scope is this repository directory, never other sites on the same GitHub origin. */
 'use strict';
-importScripts('./pwa-assets.js?v=21');
+importScripts('./pwa-assets.js?v=26.0');
 const ROOT=new URL('./',self.location.href),PREFIX='AVC-BIM-'+encodeURIComponent(ROOT.pathname)+'-',SHELL=PREFIX+'shell-'+self.AVC_PWA_VERSION,DOCS=PREFIX+'documents-'+self.AVC_PWA_VERSION;
 const core=new Set(self.AVC_PWA_ASSETS.map(p=>new URL(p,ROOT).href));
 let repairing=null;

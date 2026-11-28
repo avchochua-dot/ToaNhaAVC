@@ -1,0 +1,13 @@
+BẢN VÁ NHẸ V25 → V26.0
+
+Chỉ dùng khi thư mục ToaNhaAVC hiện tại đã có V25 (có tab Tiến độ My Maps).
+Nếu đang dùng V23/V24, dùng bản cập nhật cộng dồn đầy đủ đã gửi.
+
+1. Giải nén V26_Ban_va_nhe.zip.
+2. Chép toàn bộ nội dung bên trong vào thư mục ToaNhaAVC trên máy. Chọn thay thế tệp trùng.
+3. GitHub Desktop → Commit to main → Push origin.
+4. Khi GitHub Pages triển khai xong, Ctrl+F5; tiêu đề phải hiển thị V26.
+5. PWA: Kiểm tra cập nhật → Dùng bản cập nhật và mở lại.
+
+Gói này chứa đủ tệp chạy đã thay đổi từ V25 sang V26. Nội dung sửa PCCC giống bản cập nhật đầy đủ, chỉ bỏ các ảnh và tệp kiểm thử đã có sẵn/không cần chạy phần mềm.
+Chi tiết cao độ phối hợp và vị trí cần đối chiếu: docs/DOI_CHIEU_CAO_DO_PCCC_V26.md.

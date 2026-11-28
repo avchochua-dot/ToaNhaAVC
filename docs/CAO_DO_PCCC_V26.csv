@@ -1,0 +1,15 @@
+﻿Tầng,FFL mô hình (m),Trần / FFL (m),Tim cụm / FFL (m),Tim tuyệt đối (m),Đáy ngang thấp nhất / FFL (m),Tuyến phân phối,Nguồn,Trạng thái
+Tầng hầm,-3.3,4.4,4.15,0.8500000000000005,2.726,111,F45;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 1,1.5,3,3.19,4.6899999999999995,3.133,81,F46;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 2,5.7,2.7,2.89,8.59,2.833,85,F47;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 3,9,2.7,2.89,11.89,2.833,85,F48;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 4,12.3,2.7,2.89,15.190000000000001,2.833,82,F49;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 5,15.6,2.7,2.89,18.49,2.833,80,F50;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 6,18.9,2.7,2.89,21.79,2.833,99,F51;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 7,22.5,2.7,2.89,25.39,2.833,86,F52;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 8,25.8,2.7,2.89,28.69,2.833,87,F53;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 9,29.1,2.7,2.89,31.990000000000002,2.833,93,F54;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 10,32.4,2.7,2.89,35.29,2.833,81,F55;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 11,35.7,2.7,2.89,38.59,2.833,93,F56;F60;F61,Không gian tầng · cốt phối hợp
+Tầng 12,39,3.3,3.49,42.49,3.433,86,F57;F60;F61,Không gian tầng · cốt phối hợp
+Tum / mái,43.2,1.5,1.4,44.6,1.343,19,F58;F60;F61,"Kỹ thuật mái, kiểm riêng theo lối tiếp cận · cốt phối hợp"

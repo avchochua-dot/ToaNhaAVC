@@ -1,0 +1,54 @@
+{
+  "base": "V25/V25.1",
+  "target": "V26.0",
+  "files": {
+    "index.html": {
+      "bytes": 27501,
+      "sha256": "a775dac506ca4616f04ff119bbb36ab9bce0faeaf6a188192869180cdac6bc28"
+    },
+    "sw.js": {
+      "bytes": 3875,
+      "sha256": "59fe2b9485245e460b9bf27c6d47c1a8693ed326f930b92a62d607ed33eb8b22"
+    },
+    "pwa-assets.js": {
+      "bytes": 2650,
+      "sha256": "4d286098e3b10579050c2980e2c0764c9d0f1982696fdacfddc037b2a376fbaa"
+    },
+    "js/desktop.js": {
+      "bytes": 13643,
+      "sha256": "4d0a398bcd2e5d88dae6bed3e5bd96135aa081b11f378c85ebc552d9ef1aa810"
+    },
+    "js/fire-geometry.js": {
+      "bytes": 44711,
+      "sha256": "cbbd3b0723dda0bd4673745e12dfbc3f5bc01782bfc4464c3bdadb69f8d03fc9"
+    },
+    "js/fire-review.js": {
+      "bytes": 26750,
+      "sha256": "70cdcdd2a9b047eb15550fc760fa7414d7716738a9ba06b72ba214242bd2de4b"
+    },
+    "js/model.js": {
+      "bytes": 50637,
+      "sha256": "5b662f893723a69576b9f58be2a15afe02c2a303805f289887d509d1eabef59d"
+    },
+    "js/render24.js": {
+      "bytes": 8827,
+      "sha256": "70479a4c0ef43a54581a707a24f1a22512cf6a308bb17e2b19cfcf12487881a6"
+    },
+    "js/walk-tour.js": {
+      "bytes": 31038,
+      "sha256": "c851ce383cda714f32373de7278c35f51be4df30a9a75648e80f1adb999faa72"
+    },
+    "docs/DOI_CHIEU_CAO_DO_PCCC_V26.md": {
+      "bytes": 4873,
+      "sha256": "075e3ec94f1bb519b952122bdb7ad249fedbe408c105a7894a52cca4fd5aff0b"
+    },
+    "docs/CAO_DO_PCCC_V26.csv": {
+      "bytes": 1546,
+      "sha256": "9b1c9091e3c16843b8417a1d7feb14ac1d904788d290f90cfcd52c4679618bd4"
+    },
+    "HUONG_DAN_BAN_VA_NHE.txt": {
+      "bytes": 915,
+      "sha256": "12ad72276f77d5c64794b627dae71f4a4f49b89add39e75d43be9d271b055627"
+    }
+  }
+}

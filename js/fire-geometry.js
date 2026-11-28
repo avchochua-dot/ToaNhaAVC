@@ -19,9 +19,13 @@ function fRoute(id,level,from,to,opt={}){
  const layer=opt.layer||'fireWater',family=opt.family||'water',kind=opt.kind||'wet',D=opt.diameter||.032,ps=hClean(opt.points||hOrth(fPoint(from),fPoint(to)));
  if(ps.length<2)throw Error('PCCC zero route '+id);
  const r=fRec({id,name:opt.name||'Ống '+(opt.dn?'DN'+opt.dn+' · ':'')+id,shape:'route',category:'pipe',layer,family,level,kind,pos:ps[0],points:ps,diameterOuter:D,DN:opt.dn||Math.round(D*1000),refs:opt.refs||[FIRE_DATA.floorRefs[Math.max(0,level)].water,'F61'],...opt,from,to,upstream:from.id,downstream:to.id});
- r.renderPartsFire=hParts(ps,D);r.lengthM=hPathLength(r.renderPartsFire);r.coordinationBoxes=[];
- for(const part of r.renderPartsFire){const color=MEP_LAYERS[layer][1];let m;if(part.kind==='line')m=hRod(r.group,part.a,part.b,D,color);else m=hMesh(r.group,new THREE.TubeGeometry(new WP13Arc(H_V(part.center),H_V(part.radial),H_V(part.normal),part.angle),8,D/2,8,false),[0,0,0],color);if(m)m.userData.fireRoute=true;r.coordinationBoxes.push(hBound(hPartPoints(part),D/2));}
+ fRenderPipe(r);
  fPort(r,'start',ps[0],kind);fPort(r,'end',ps[ps.length-1],kind);fLink(id,from,to,kind);return fTag(r);
+}
+function fRenderPipe(r){
+ const D=r.diameterOuter;r.group.clear();r.renderPartsFire=hParts(r.points,D);r.lengthM=hPathLength(r.renderPartsFire);r.coordinationBoxes=[];
+ for(const part of r.renderPartsFire){const color=MEP_LAYERS[r.layer][1];let m;if(part.kind==='line')m=hRod(r.group,part.a,part.b,D,color);else m=hMesh(r.group,new THREE.TubeGeometry(new WP13Arc(H_V(part.center),H_V(part.radial),H_V(part.normal),part.angle),8,D/2,8,false),[0,0,0],color);if(m)m.userData.fireRoute=true;r.coordinationBoxes.push(hBound(hPartPoints(part),D/2));}
+ fTag(r);
 }
 function fDuct(id,level,from,to,w,h,opt={}){
  const layer=opt.layer||'fireSmoke',family=opt.family||'smoke',ps=hClean(opt.points||hOrth(fPoint(from),fPoint(to)));
@@ -32,12 +36,20 @@ function fDuct(id,level,from,to,w,h,opt={}){
 }
 function fLogical(id,level,from,to,refs,role){const a=fPoint(from),b=fPoint(to),y=LEVELS[Math.max(level,0)].z+Math.min(LEVELS[Math.max(level,0)].h-.3,3.05),pts=hClean([a,[a[0],y,a[2]],[b[0],y,a[2]],[b[0],y,b[2]],b]);const r=fRec({id,name:role,shape:'route',category:'logical',family:'alarm',layer:'fireCables',level,pos:a,points:pts,physical:false,clashEligible:false,logicalOnly:true,refs,note:'Quan hệ kết nối biểu diễn; không phải tuyến cáp thi công hoặc địa chỉ được cấp.'});const geo=new THREE.BufferGeometry().setFromPoints(pts.map(H_V));const m=new THREE.Line(geo,new THREE.LineBasicMaterial({color:0xdda5e8,clippingPlanes:[cutPlane],transparent:true,opacity:.65}));r.group.add(m);r.from=from;r.to=to;fLink(id,from,to,'logical');return fTag(r);}
 function fCeil(lv,x=10,z=10){if(lv===0)return x<0||z<0||x>23.6?3:4.4;if(lv===13)return 1.5;return HVAC_DATA.ceilings[lv]||2.7;}
+// CC-16 places the floor valve / flow-switch assembly at the suspended distribution.
+// CC-17 gives sprinkler offsets, not an absolute pipe elevation for every floor.
+// Keep the provisional ceiling datum visible; never reuse a fixture's low mounting
+// level as the horizontal distribution level. Roof piping is a separate technical zone.
+function fWaterLevel(lv,x=6.4,z=18.15){
+ return LEVELS[lv].z+Math.min(LEVELS[lv].h-.3,fCeil(lv,x,z)+(lv===0?-.25:.19));
+}
+function fWaterBasis(lv){return 'CC-16/CC-17: phân phối treo cao; tim ống phối hợp theo trần mô hình, chưa có cốt tuyệt đối được xác nhận'+(lv===13?' · khu kỹ thuật mái':'');}
 function fWallPos(lv,x,z,h,yaw=0){const y=LEVELS[lv].z+h,host=hNearestWall(lv,x,z,y,yaw);if(!host||host.distance>.9)return {p:[x,y,z],host:null,yaw};const k=host.isX?0:2,p=[x,y,z],v=host.isX?x:z,side=v>=host.plane?1:-1;p[k]=(side>0?host.box.max:host.box.min)[host.isX?'x':'z']+side*.055;return {p,host:host.mesh.userData.wallHostId||host.mesh.uuid,yaw:host.isX?(side>0?Math.PI/2:-Math.PI/2):(side>0?0:Math.PI)};}
 function fLocalGroup(r){const g=new THREE.Group();g.position.set(...r.pos);g.rotation.y=r.yaw||0;r.group.add(g);return g;}
 function fLabel(g,text,w,h,color='#058657',bg='#f3fff6'){const cv=document.createElement('canvas');cv.width=512;cv.height=Math.round(512*h/w);const c=cv.getContext('2d');c.fillStyle=bg;c.fillRect(0,0,cv.width,cv.height);c.fillStyle=color;c.font='bold '+Math.round(cv.height*.55)+'px Arial';c.textAlign='center';c.textBaseline='middle';c.fillText(text,cv.width/2,cv.height/2,cv.width*.94);const mat=new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(cv),side:THREE.DoubleSide,clippingPlanes:[cutPlane]});const m=new THREE.Mesh(new THREE.PlaneGeometry(w,h),mat);g.add(m);return m;}
 function fBoxDevice(d){const r=fRec(d),g=fLocalGroup(r),s=d.size||[.32,.4,.12];mepBox(g,0,0,0,...s,MEP_LAYERS[d.layer][1]);mepBox(g,0,0,s[2]/2+.005,s[0]*.8,s[1]*.55,.01,0x263b43);fPort(r,'main',d.pos,d.family==='water'?'wet':'signal');return fTag(r);}
 function fValve(id,lv,p,type='butterfly',extra={}){const r=fRec({id,name:type==='flow'?'Công tắc dòng chảy':type==='dry'?'Họng khô DN65':'Van '+type,shape:'fireValve',level:lv,pos:p,layer:'fireWater',family:'water',category:type==='dry'?'dryOutlet':type==='flow'?'flowSwitch':'valve',refs:[FIRE_DATA.floorRefs[lv].water,'F59','F60'],...extra});hRod(r.group,[p[0]-.09,p[1],p[2]],[p[0]+.09,p[1],p[2]],.12,0xb7bfc1,true);hRing(r.group,[p[0]-.07,p[1],p[2]],[1,0,0],.09,.012);hRing(r.group,[p[0]+.07,p[1],p[2]],[1,0,0],.09,.012);hRod(r.group,p,hAdd(p,[0,.15,0]),.025,0xa4b4b9);hRing(r.group,hAdd(p,[0,.15,0]),[0,1,0],.11,.009,0xcf2e42);fPort(r,'main',p,extra.kind||'wet');return fTag(r);}
-function fSprinkler(lv,s,i){const under=s.type==='underDuct',up=s.type==='upright'||under,y=LEVELS[lv].z+(under?2.05:up?(lv===0?fCeil(lv,s.x,s.z)-.12:LEVELS[lv].h-.38):fCeil(lv,s.x,s.z)-.035),p=[s.x,y,s.z],r=fRec({id:`F-SP-${lv}-${i+1}`,name:(under?'Sprinkler hướng lên dưới ống gió':up?'Sprinkler hướng lên':'Sprinkler hướng xuống')+' · 68°C',shape:'sprinkler',category:under?'headUnderDuct':up?'headUpright':'headPendant',family:'water',layer:'fireHeads',level:lv,pos:p,sourceSymbol:s,temperatureC:68,refs:['F'+(45+lv),'F61'],spec:'68°C · loại đầu theo ký hiệu scan; DN nhánh biểu diễn',elevationStatus:up?'Trên trần · biểu diễn dưới kết cấu':'Mặt trần giả · biểu diễn'});
+function fSprinkler(lv,s,i){const under=s.type==='underDuct',up=s.type==='upright'||under,y=LEVELS[lv].z+(under?2.05:up?(lv===0?fCeil(lv,s.x,s.z)-.12:LEVELS[lv].h-.38):fCeil(lv,s.x,s.z)-.12),p=[s.x,y,s.z],r=fRec({id:`F-SP-${lv}-${i+1}`,name:(under?'Sprinkler hướng lên dưới ống gió':up?'Sprinkler hướng lên':'Sprinkler hướng xuống')+' · 68°C',shape:'sprinkler',category:under?'headUnderDuct':up?'headUpright':'headPendant',family:'water',layer:'fireHeads',level:lv,pos:p,sourceSymbol:s,temperatureC:68,refs:['F'+(45+lv),'F61'],spec:'68°C · loại đầu theo ký hiệu scan; DN nhánh biểu diễn',elevationStatus:under?'Dưới ống gió · cốt +2,05 m kế thừa, cần đối chiếu đáy ống gió':up?'Trên trần · dưới sàn kết cấu khoảng 0,18 m theo mô hình':'Tâm phần tử nhạy nhiệt dưới trần 0,12 m · CC-17 cho phép 0,08–0,30 m; cốt trần đang phối hợp'});
  const sign=up?1:-1,port=hAdd(p,[0,-sign*.1,0]);hRod(r.group,port,hAdd(p,[0,sign*.035,0]),.021,0xcba258);const disc=hMesh(r.group,F_G.head,hAdd(p,[0,sign*.065,0]),0xc9a150);const bulb=hMesh(r.group,F_G.sphere,p,0xe82d43);bulb.scale.set(.013,.035,.013);for(const x of [-.03,.03])hRod(r.group,hAdd(p,[x,-.035,0]),hAdd(p,[x,.055,0]),.009,0xc9a150);fPort(r,'main',port,'wet');return fTag(r);}
 function fBuildWater(){
  const tank=fRec({id:'F-TANK-PHASES',name:'Bể PCCC · 342 m³ + 54 m³ (2 giai đoạn)',shape:'fireTankSymbol',family:'water',category:'tankSymbol',layer:'firePlant',level:0,pos:[24,-5.1,-1],physical:false,clashEligible:false,spec:'342 m³ giai đoạn 1; 54 m³ giai đoạn 2; nối đáy DN100',refs:['F59','F64'],note:'Khối ký hiệu bể, vị trí / mặt cắt cần đối chiếu. Chưa gán 396 m³ hữu dụng hiện tại.'});
@@ -59,18 +71,23 @@ function fBuildWater(){
   }
  }
  for(let lv=0;lv<14;lv++){
-  const zoneFeeds={};for(const side of [0,1]){const v=fValve('F-ZONE-'+lv+'-'+side,lv,[6.4,LEVELS[lv].z+1.45,18.15+side*.3],'butterfly'),fs=fValve('F-FLOW-'+lv+'-'+side,lv,[6.7,LEVELS[lv].z+1.45,18.15+side*.3],'flow');fRoute('F-ZONE-IN-'+lv+'-'+side,lv,fAt(risers[(side?3:1)+'-'+lv]),fAt(v),{dn:100,diameter:.114});fRoute('F-ZONE-FLOW-'+lv+'-'+side,lv,fAt(v),fAt(fs),{dn:100,diameter:.114});zoneFeeds[side]=fs;}
+  const zoneFeeds={};for(const side of [0,1]){
+   const z=18.15+side*.3,y=fWaterLevel(lv,6.4,z),basis={elevationStatus:fWaterBasis(lv),elevationBasis:'CENTERLINE',distribution:true};
+   const v=fValve('F-ZONE-'+lv+'-'+side,lv,[6.4,y,z],'butterfly',basis),fs=fValve('F-FLOW-'+lv+'-'+side,lv,[6.7,y,z],'flow',basis);
+   fRoute('F-ZONE-IN-'+lv+'-'+side,lv,fAt(risers[(side?3:1)+'-'+lv]),fAt(v),{dn:100,diameter:.114,points:hOrth(fPoint(fAt(risers[(side?3:1)+'-'+lv])),fPoint(fAt(v)),[1,0,2]),...basis,refs:[FIRE_DATA.floorRefs[lv].water,'F59','F60']});
+   fRoute('F-ZONE-FLOW-'+lv+'-'+side,lv,fAt(v),fAt(fs),{dn:100,diameter:.114,...basis,refs:[FIRE_DATA.floorRefs[lv].water,'F60']});zoneFeeds[side]=fs;
+  }
   const src=FIRE_DIGITIZED.sprinklers[45+lv]||[],heads=src.map((s,i)=>fSprinkler(lv,s,i)),buckets=new Map();
   for(const head of heads){const s=head.sourceSymbol,area=s.z<11.7?'front':s.x>13.4?'right':'core',row=Math.round(s.z/.55),key=area+'-'+row;if(!buckets.has(key))buckets.set(key,[]);buckets.get(key).push(head);}
   let j=0;for(const row of buckets.values()){
-   row.sort((a,b)=>a.pos[0]-b.pos[0]);const first=row[0],idx=lv>6?(first.pos[0]>13.4?3:1):(first.pos[2]<11.7?first.pos[0]>13.4?2:1:first.pos[0]>13.4?4:3),source=zoneFeeds[idx===2||idx===4?1:0],y=LEVELS[lv].z+Math.min(LEVELS[lv].h-.3,fCeil(lv,first.pos[0],first.pos[2])+(lv===0?-.25:.19)),z=first.pos[2];
+   row.sort((a,b)=>a.pos[0]-b.pos[0]);const first=row[0],idx=lv>6?(first.pos[0]>13.4?3:1):(first.pos[2]<11.7?first.pos[0]>13.4?2:1:first.pos[0]>13.4?4:3),source=zoneFeeds[idx===2||idx===4?1:0],y=fWaterLevel(lv,first.pos[0],first.pos[2]),z=first.pos[2];
    let last=source;for(let k=0;k<row.length;k++){
-    const head=row[k],p=[head.pos[0],y,z],same=H_D(fPoint(fAt(last)),p)<1e-6,node=same?last:fNode(`F-TEE-${lv}-${j}-${k}`,lv,p);if(!same)fRoute(`F-BR-${lv}-${j}-${k}`,lv,fAt(last),fAt(node),{diameter:k?.034:.048,dn:k?25:40});
+    const head=row[k],p=[head.pos[0],y,z],same=H_D(fPoint(fAt(last)),p)<1e-6,node=same?last:fNode(`F-TEE-${lv}-${j}-${k}`,lv,p);if(!same)fRoute(`F-BR-${lv}-${j}-${k}`,lv,fAt(last),fAt(node),{diameter:k?.034:.048,dn:k?25:40,points:hOrth(fPoint(fAt(last)),p,[1,0,2]),distribution:true,elevationBasis:'CENTERLINE',elevationStatus:fWaterBasis(lv)});
     fRoute(`F-DROP-${lv}-${j}-${k}`,lv,fAt(node),fAt(head),{diameter:.027,dn:20,points:hOrth(p,fPoint(fAt(head)),[2,0,1])});last=node;
    }j++;
   }
   const fs=zoneFeeds[0];
-  const p=[5.62,LEVELS[lv].z+1.2,17.5],cab=fRec({id:'F-CH1-'+lv,name:'CH1 · Tủ họng 2 cuộn DN50',shape:'fireCabinet',category:'hoseCabinet',family:'water',layer:'fireCabinet',level:lv,pos:p,size:[.6,1.2,.2],refs:[FIRE_DATA.floorRefs[lv].water,'F60'],spec:'600×1200×180 chi tiết; KL sâu 200 mm · 2 vòi 20 m · lăng D50×D13'});const g=cab.group;mepBox(g,...p,.6,1.2,.2,0xa92537);mepBox(g,p[0],p[1],p[2]+.11,.54,1.13,.02,0xe0c6c5);for(const dy of [-.25,.25]){hRing(g,hAdd(p,[0,dy,.14]),[0,0,1],.2,.027,0xe8dfc9);hRod(g,hAdd(p,[-.15,dy,.16]),hAdd(p,[.15,dy,.16]),.025,0xd6c9ad);}const inlet=fPort(cab,'main',hAdd(p,[-.3,0,0]));fTag(cab);fRoute('F-CH1-FEED-'+lv,lv,fAt(fs),inlet,{diameter:.06,dn:50});
+  const p=[5.62,LEVELS[lv].z+1.2,17.5],cab=fRec({id:'F-CH1-'+lv,name:'CH1 · Tủ họng 2 cuộn DN50',shape:'fireCabinet',category:'hoseCabinet',family:'water',layer:'fireCabinet',level:lv,pos:p,size:[.6,1.2,.2],refs:[FIRE_DATA.floorRefs[lv].water,'F60'],spec:'600×1200×180 chi tiết; KL sâu 200 mm · 2 vòi 20 m · lăng D50×D13'});const g=cab.group;mepBox(g,...p,.6,1.2,.2,0xa92537);mepBox(g,p[0],p[1],p[2]+.11,.54,1.13,.02,0xe0c6c5);for(const dy of [-.25,.25]){hRing(g,hAdd(p,[0,dy,.14]),[0,0,1],.2,.027,0xe8dfc9);hRod(g,hAdd(p,[-.15,dy,.16]),hAdd(p,[.15,dy,.16]),.025,0xd6c9ad);}const inlet=fPort(cab,'main',hAdd(p,[-.3,0,0]));fTag(cab);fRoute('F-CH1-FEED-'+lv,lv,fAt(fs),inlet,{diameter:.06,dn:50,terminalBranch:true,elevationStatus:'Nhánh cục bộ: đi ngang trên cao rồi hạ đứng ngay tại đầu vào tủ · CC-16'});
   // HR is a drain collector, physically separate from the dry fire brigade riser.
   const hr=fNode('F-HR-'+lv,lv,[6.65,LEVELS[lv].z+.45,18.45],'fireWater','water','drain');if(lv>0)fRoute('F-HR-VERTICAL-'+lv,lv,fAt('F-HR-'+(lv-1)),fAt(hr),{diameter:.042,dn:32,kind:'drain',name:'HR · Thu xả thử DN32',riser:true});const drain=fValve('F-DRAIN-TEST-'+lv,lv,[6.6,LEVELS[lv].z+.8,18.15],'ball',{kind:'drain'});fRoute('F-TEST-HR-'+lv,lv,fAt(drain),fAt(hr),{diameter:.034,dn:25,kind:'drain',name:'DN25 xả thử → HR'});
   if(lv<13){const dry=fValve('F-DRY-OUT-'+lv,lv,[11.9,LEVELS[lv].z+1.25,15.2],'dry',{kind:'dry'});const dn=fNode('F-DRY-N'+lv,lv,[12.4,LEVELS[lv].z+1.25,15.2],'fireWater','water','dry');fRoute('F-DRY-BR-'+lv,lv,fAt(dn),fAt(dry),{dn:65,diameter:.076,kind:'dry'});if(lv)fRoute('F-DRY-RISER-'+lv,lv,fAt('F-DRY-N'+(lv-1)),fAt(dn),{dn:100,diameter:.114,kind:'dry',riser:true,refs:['F59','F60']});}
@@ -184,5 +201,28 @@ function fBuildSafety(){
  }
  const pad=fRec({id:'F-FIRE-ACCESS',name:'Bãi xe chữa cháy 15×6 m · vị trí cần đăng ký tổng thể',shape:'fireAccessSymbol',category:'accessSymbol',family:'safety',layer:'fireSafety',level:1,pos:[29,0,9],physical:false,clashEligible:false,refs:['F7','F8'],spec:'Đường 7,5 m; bãi15×6; quay xe tam giác cạnh7 m; chưa có tải thiết kế'});const m=mepBox(pad.group,29,.035,9,6,.04,15,0xd7b067);m.material.transparent=true;m.material.opacity=.2;fTag(pad);
 }
-fBuildWater();fBuildAlarm();fBuildGas();fBuildExit();fBuildAir();fBuildSafety();
+// Use a duct only when its actual horizontal footprint covers the digitized
+// head. A nearby shaft / low terminal must never be guessed as the hosting duct.
+function fMatchUnderDuctHeads(){
+ const ducts=MEP.records.filter(r=>r.category==='duct'&&!r.riser);
+ for(const head of FIRE.records.filter(r=>r.category==='headUnderDuct')){
+  const candidates=[];
+  for(const duct of ducts){if(duct.level!==head.level)continue;
+   for(const part of duct.renderPartsFire||duct.renderPartsHVAC||[]){
+    if(part.kind!=='line'||Math.abs(part.a[1]-part.b[1])>1e-7)continue;
+    const axis=Math.abs(part.a[0]-part.b[0])>1e-7?0:2,side=axis===0?2:0;
+    if(head.pos[axis]<Math.min(part.a[axis],part.b[axis])||head.pos[axis]>Math.max(part.a[axis],part.b[axis])||Math.abs(head.pos[side]-part.a[side])>(duct.width||0)/2)continue;
+    const bod=part.a[1]-(duct.height||0)/2;if(bod-LEVELS[head.level].z<2.2)continue;
+    candidates.push({duct,bod});
+   }
+  }
+  if(!candidates.length)continue;candidates.sort((a,b)=>a.bod-b.bod);const {duct,bod}=candidates[0],y=bod-.12,dy=y-head.pos[1];
+  head.pos[1]=y;head.group.children.forEach(m=>m.position.y+=dy);head.ports.main.point[1]+=dy;
+  head.ductHost=duct.id;head.ductBottomM=bod;head.ductGapM=.12;head.elevationStatus='CC-17: dưới đáy ống gió mô hình 0,12 m; BOD từ '+duct.id+' · datum phối hợp';
+  for(const link of FIRE.links.filter(l=>l.to.id===head.id)){
+   const r=MEP.byId.get(link.route);r.points=hClean(hOrth(fPoint(link.from),fPoint(link.to),[2,0,1]));r.pos=r.points[0];fRenderPipe(r);fPort(r,'start',r.points[0],r.kind);fPort(r,'end',r.points[r.points.length-1],r.kind);
+  }
+ }
+}
+fBuildWater();fBuildAlarm();fBuildGas();fBuildExit();fBuildAir();fMatchUnderDuctHeads();fBuildSafety();
 FIRE.records.forEach(fTag);
