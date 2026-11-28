@@ -1,0 +1,17 @@
+{
+  "release": "V24.2",
+  "date": "2026-11-28",
+  "roomsAuthored": 94,
+  "furnitureAssemblies": 388,
+  "roomSigns": 149,
+  "observationPoints": 428,
+  "passedChecks": {
+    "interior24.json": 10,
+    "room-signs-v24.json": 10,
+    "walk-tour-v24.json": 16,
+    "integration-v24.json": 6,
+    "pwa-v24.json": 10
+  },
+  "GPU": "Not verified; cloud browser had WebGL disabled. Canvas desktop preview and actual renderer pixel regression checked.",
+  "manual": "HUONG_DAN_V24.txt"
+}

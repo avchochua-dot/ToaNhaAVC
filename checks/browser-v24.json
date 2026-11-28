@@ -1,0 +1,16 @@
+{
+  "release": "V24.2",
+  "desktopPreview": {
+    "observed": true,
+    "state": "V24 early preview loaded in Chrome; floor 10 iso/plan, EVN branding, new quality controls and room signs visible."
+  },
+  "webGL": {
+    "verified": false,
+    "reason": "Cloud Chrome reported WebGL context creation unavailable; observed rendering used Canvas fallback."
+  },
+  "finalGpuAndPhoneInstallation": {
+    "verified": false,
+    "reason": "Final visual/GPU and actual phone installation need a WebGL-capable browser/device. Final geometry, module integration, camera runtime and PWA worker are covered by deterministic tests."
+  },
+  "laterBrowserConnection": "Emulation focus command timed out when reconnecting to preview; no claim of final GPU screenshot verification."
+}

@@ -1,0 +1,35 @@
+CẬP NHẬT A VƯƠNG BIM – V24.2
+Nội thất theo phối cảnh 7001–7005, vật liệu / cửa và camera quan sát êm.
+
+1. CẬP NHẬT MÃ NGUỒN
+- Sao lưu thư mục ToaNhaAVC hiện tại và xuất JSON tiến độ nếu có dữ liệu cần lưu.
+- Giải nén gói này. Chép NỘI DUNG vào thư mục ToaNhaAVC mà GitHub Desktop đang quản lý.
+- Chọn thay thế các tệp cùng tên. Không xóa thư mục hiện có; các bản vẽ và schedule giữ nguyên.
+- index.html phải nằm ngay trong ToaNhaAVC, cạnh thư mục js, css, images, schedule; không để lồng thêm một thư mục con.
+- Gói gồm toàn bộ mã chạy hiện tại và những ảnh nguồn mới; có thể áp dụng trên V21, V22 hoặc V23 có đủ bản vẽ gốc.
+
+2. ĐƯA LÊN WEBSITE
+- Mở GitHub Desktop, chọn ToaNhaAVC / main.
+- Kiểm tra danh sách Changes; nhập Summary: Cap nhat V24 - Noi that theo ban ve va camera BIM.
+- Bấm Commit to main, rồi Push origin.
+- Chờ tác vụ GitHub Pages hoàn tất. Mở website hiện tại và tải lại trang.
+- Nếu PWA đang dùng bản cũ: Cài ứng dụng → Kiểm tra cập nhật → Dùng bản cập nhật và mở lại.
+- Khi dữ liệu ngoại tuyến sẵn sàng, phiên bản hiển thị là V24.2. Bản web và PWA dùng chung địa chỉ hiện tại.
+
+3. KIỂM TRA NHANH
+- Kiến trúc → Tầng 3: tủ / kệ thí nghiệm, lưu trữ và thư viện.
+- Tầng 6: nhà ăn, bếp và ba bàn bóng bàn.
+- Tầng 10 / 11: phòng lãnh đạo, phòng nghỉ, WC; tầng 11 có thư ký riêng.
+- Tầng 12: sân khấu và hai khối ghế hội nghị (168 ghế).
+- Bảng phải → Vật liệu & lớp mô hình: Chân thực / BIM kỹ thuật / Nhẹ.
+- Bấm Đối chiếu phối cảnh nội thất để mở đúng tờ bản vẽ.
+- Bấm Quan sát tầng. Mặc định là BIM – Mắt nhân viên; có thể đổi Theo sau êm.
+- Thu gọn điều khiển và tắt Biển phòng khi cần xem thoáng.
+
+4. LƯU Ý THỰC TẾ
+- Các màu vật liệu / chi tiết sản phẩm chưa được hồ sơ xác định là phần mô phỏng; không dùng để đặt hàng nội thất.
+- Các vùng thiếu lối đi đủ rộng trong mô hình không được cho nhân viên xuyên qua.
+- WebGL cho chất lượng vật liệu và bóng đầy đủ. Canvas dự phòng ưu tiên khả năng mở mô hình.
+- Các giới hạn và bảng đối chiếu theo tầng nằm trong docs/NOI_THAT_V24.md.
+
+Không cần cài lại PWA, không tạo website hay repository mới.

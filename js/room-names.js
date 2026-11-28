@@ -19,6 +19,6 @@ const aliases={
 };
 const privateNames={'10-1':'WC Phó Tổng giám đốc 1','10-2A':'WC Phó Tổng giám đốc 2','10-2B':'WC Tổng giám đốc','11-1':'WC Chủ tịch HĐQT','11-2A':'WC HĐQT 1','11-2B':'WC HĐQT 2','11-3':'WC HĐQT 3'};
 function source(level){const sheet=level===0?'1010':String(1011+Math.floor((level-1)/2));return {sheet:'KT '+sheet,ref:level===0?1:Math.min(8,2+Math.floor((level-1)/2))};}
-function resolve(name,level,zone){if(zone){const key=zone.replace('WC-RIENG-','');return privateNames[key]||null;}return aliases[name]||null;}
-window.AVCRoomNames={aliases,privateNames,source,resolve,notes:{0:'Các vùng phòng tầng hầm chưa được dựng thành phòng riêng trong lớp kiến trúc hiện tại; không gắn biển tên suy đoán lên các vách lõi lặp tầng.',6:'Tên trên mặt bằng KT1013 là Căn tin pha chế / Phòng nghỉ nhân viên căn tin; V05 từng đổi tên thành Bếp / Kho thực phẩm.',8:'Giữ chữ trên KT1014: P. MÁY CHỜ; phòng phía sau ghi P. TBTTĐ VÀ DVKT. Tên gọi vận hành cần xác nhận nếu hồ sơ đã đổi.',9:'Khối Ban kiểm soát đang gộp trong mô hình; hồ sơ KT1015 chia phòng thành viên và phòng trưởng phòng.',12:'Khối phục vụ / kỹ thuật đang gộp; KT1016 ghi phòng phục vụ và hậu cần.'}};
+function resolve(name,level,zone){const authored=window.AVC_INTERIOR24_DATA?.rooms.find(r=>r.level===level&&r.name===name);if(authored)return ({'Y tế':'Phòng y tế','Máy chủ':'Phòng máy chủ','Đảng đoàn':'Phòng Đảng đoàn'})[name]||name;if(zone){const key=zone.replace('WC-RIENG-','');return privateNames[key]||null;}return aliases[name]||null;}
+window.AVCRoomNames={aliases,privateNames,source,resolve,notes:{0:'Phòng bơm dưới ramp dùng bao phòng biểu diễn thấp; cao độ trần cần đối chiếu mặt cắt.',13:'Giữ mái tum +44,90 m; không tự dựng tuyến thang vào khoang thấp.'}};
 })();

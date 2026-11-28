@@ -1,0 +1,611 @@
+{
+  "version": "V24.2",
+  "applyOver": "Existing complete V21/V22/V23 ToaNhaAVC project; includes runtime and new sources; does not replace old drawings or schedule.",
+  "files": [
+    {
+      "path": "HUONG_DAN_V24.txt",
+      "bytes": 2610,
+      "sha256": "9dfe7af9943303250269aa9e5d544fb32bd0393ee6241fe264c1f7d6fdfa0b3c"
+    },
+    {
+      "path": "assets/brand/avc-logo.png",
+      "bytes": 29132,
+      "sha256": "4e747bdc1b3db30c34176429c37d120bf9dbe78e33f9938bee7ea455e30b3f4d"
+    },
+    {
+      "path": "assets/brand/evn-logo.png",
+      "bytes": 7356,
+      "sha256": "fa56a292d4d51a63a4068d89d9349ec9902f18a0cb91ab298a5cae719f53cffa"
+    },
+    {
+      "path": "checks/browser-v24.json",
+      "bytes": 766,
+      "sha256": "ca1e6b1940f99ec9ddab172f63ec949f508526d9aa1ddba1defcd999206d5b1b"
+    },
+    {
+      "path": "checks/integration-v24.json",
+      "bytes": 1405763,
+      "sha256": "375ff1f8168af12b07a5fc927db6fa89bd5bbdf955d492b36ebd7fefb24ef9f2"
+    },
+    {
+      "path": "checks/interior24-audit.json",
+      "bytes": 18,
+      "sha256": "4b154655c5eb6531eb9afb99542a996097cb0601246de077ca329b9db09fd332"
+    },
+    {
+      "path": "checks/interior24-collisions.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "checks/interior24-door-clearance.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "checks/interior24-overlaps.json",
+      "bytes": 2,
+      "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "path": "checks/interior24.json",
+      "bytes": 2756,
+      "sha256": "4ba0ccaf291e8c1730e55101cc56a208a6985021cfc2c7d75da663c86437c875"
+    },
+    {
+      "path": "checks/pwa-v24.json",
+      "bytes": 1054,
+      "sha256": "cb2caa111a5c3e5d7ddbdb2af0f7db8ca997ceee3f5d8b02db8af4c1f58c00e6"
+    },
+    {
+      "path": "checks/release-v24.json",
+      "bytes": 478,
+      "sha256": "cc1c3cfe4aed4346b60ffe4f755b4842e74655779b04c4b1cb7e2cb53abd7a4e"
+    },
+    {
+      "path": "checks/room-signs-v24.json",
+      "bytes": 2504,
+      "sha256": "5057f9b2cc803f6e185c937bd0277b6c3163cb3f2c613cbbe07fa268fb0275ce"
+    },
+    {
+      "path": "checks/walk-tour-v24.json",
+      "bytes": 28895,
+      "sha256": "057c521af0abc6709e97d83f5d130393515327e84e242e17865e10a0df8d027f"
+    },
+    {
+      "path": "css/coordination.css",
+      "bytes": 2783,
+      "sha256": "e954b0aab71b89425dfaaea73b6477d41c46dc14a83214ae91bc0ad059627d01"
+    },
+    {
+      "path": "css/desktop.css",
+      "bytes": 11613,
+      "sha256": "cf01d7d6b66f9e315bcab7cd29c6016d7a0712f436707a7d071110779c846e2d"
+    },
+    {
+      "path": "css/device-search.css",
+      "bytes": 4870,
+      "sha256": "c24eb8eab876c0e61fd9bf9e0da44838c2f58fbc020e53c66f4f9ea7ad6ea6b4"
+    },
+    {
+      "path": "css/electrical-review.css",
+      "bytes": 1984,
+      "sha256": "458a0947ab58468bbefaad5cdc0465d13c5c52ea36049d45b923bd46aebb83bd"
+    },
+    {
+      "path": "css/fire.css",
+      "bytes": 1119,
+      "sha256": "ec50fe985a5752ac512e32a5d1966cb065482ca00647692f2bf39a9189b676a6"
+    },
+    {
+      "path": "css/hvac.css",
+      "bytes": 1922,
+      "sha256": "c34ccb5cbdd198938c6c6802e841df055e95b282cc4e6d9f911f19dc3d75b1f0"
+    },
+    {
+      "path": "css/mep.css",
+      "bytes": 2816,
+      "sha256": "67dad1c33af21a0b3a69d38e12781e7a077d28819f49b6db065d0845624d074a"
+    },
+    {
+      "path": "css/pwa.css",
+      "bytes": 2265,
+      "sha256": "e8f5ed1fd05662e7f1737efc7d6d51dde01d78cf41d0c65e930e7c4b43534c9c"
+    },
+    {
+      "path": "css/render24.css",
+      "bytes": 696,
+      "sha256": "f8f6cef099d5cc69f0f6a29c919c492b168fe988ef225ba5dc3ce96aa154283b"
+    },
+    {
+      "path": "css/room-signs.css",
+      "bytes": 1667,
+      "sha256": "c520b271a5536de35b510e26e01074c1a23ab54bd50d789b329dd4c0d9a4cc05"
+    },
+    {
+      "path": "css/style.css",
+      "bytes": 20492,
+      "sha256": "ab74226e292deea9c63dd4091723abea8f55b510e7b0fb9a312486d1fd5a7c65"
+    },
+    {
+      "path": "css/walk-tour.css",
+      "bytes": 7859,
+      "sha256": "2d0f1505261114592542f80da738452b635daa46104f8108ee146026ad146fbb"
+    },
+    {
+      "path": "css/water.css",
+      "bytes": 1788,
+      "sha256": "abcdeb9571ede3df577bff7a5b2fe31c4292d308fafbafb90aed069b8edb1f89"
+    },
+    {
+      "path": "docs/BIEN_PHONG_V24.csv",
+      "bytes": 13825,
+      "sha256": "f179104df5fa2b83d8bebb6b54544774bf00d9bf41bbbc08431c254226988a3c"
+    },
+    {
+      "path": "docs/DOI_CHIEU_NOI_THAT_V24.json",
+      "bytes": 123919,
+      "sha256": "bb2594832b6036506fb19b7cbedd3647446c6a30dc66ccc18ef33c6238424f31"
+    },
+    {
+      "path": "docs/DO_NOI_THAT_V24.csv",
+      "bytes": 53573,
+      "sha256": "a1fb75e335ffb17d1f1e2bbad43939ce33e7068db1399d294169f61c29e4e9a5"
+    },
+    {
+      "path": "docs/NOI_THAT_V24.md",
+      "bytes": 6280,
+      "sha256": "2349fe01d28c2938205459c1434459698f1f3fa3d237ecd5897fa98ae1468b6d"
+    },
+    {
+      "path": "docs/PHONG_NOI_THAT_V24.csv",
+      "bytes": 9424,
+      "sha256": "e424398a2d26f4f4f7959ef25b139cbb550a65de5e2be7874ce740044ad52b7f"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "bytes": 9891,
+      "sha256": "2bf5c06f7c8f016be2b2b9781e99b9c3aa1c336f74cacecef4ffd4ca61742b9a"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "bytes": 9250,
+      "sha256": "8de536179d2675ae0beea21db1a7ca57d5544f26bf220218debe5fa1f292b4e1"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "bytes": 7535,
+      "sha256": "403e7c752f7bb4ae5e18211049cc419b792c7b44d2eaec671b4ef4ec28828011"
+    },
+    {
+      "path": "icons/icon-maskable-512.png",
+      "bytes": 7535,
+      "sha256": "403e7c752f7bb4ae5e18211049cc419b792c7b44d2eaec671b4ef4ec28828011"
+    },
+    {
+      "path": "images/interior24/KT7001.png",
+      "bytes": 2332981,
+      "sha256": "cb92c06943fc14617079af1a48ab350e92be7411fedfe9b74c175a6eb36e2061"
+    },
+    {
+      "path": "images/interior24/KT7002.png",
+      "bytes": 1515273,
+      "sha256": "590c3fcd5df73126235519165ab3d60025850046d8e293d9ccbb0ffd349f8288"
+    },
+    {
+      "path": "images/interior24/KT7003.png",
+      "bytes": 1465703,
+      "sha256": "22d31fcc7000883163dcaf15248f539b9bb65ffee00425e55af88bdd92d8ca0b"
+    },
+    {
+      "path": "images/interior24/KT7004.png",
+      "bytes": 2397701,
+      "sha256": "e1ea65a423ae0e65457b90a7ce6d2e8181992626314b5922932e239f3ec08b39"
+    },
+    {
+      "path": "images/interior24/KT7005.png",
+      "bytes": 2266957,
+      "sha256": "f91c3100a89f45884f2e4ecc5c42c0a01de6d268f4b50099b4e490d669935b02"
+    },
+    {
+      "path": "index.html",
+      "bytes": 24455,
+      "sha256": "72323e7568dcb272bf6c4a70b35225df45f01b8d5110c1bf5097662b4b7f1237"
+    },
+    {
+      "path": "js/access.js",
+      "bytes": 19110,
+      "sha256": "375fd5829de8d15a1c28a22a0471e50b890d61d486a8023512ca899d437cbf0b"
+    },
+    {
+      "path": "js/ceiling-data.js",
+      "bytes": 67223,
+      "sha256": "0a6a72d73c514625217e8d217dd87621c93fde8f481d3aab37e45f0c8296294e"
+    },
+    {
+      "path": "js/ceiling-refs.js",
+      "bytes": 4226,
+      "sha256": "cacd1c1cc48cf13be8545da74f43014a5915b54e78fce13a11e3c1a8d1660175"
+    },
+    {
+      "path": "js/ceiling-review.js",
+      "bytes": 5978,
+      "sha256": "1a5c8e95070025d1c028b38647f746bdd267bb3320186996dd79761179d7bad6"
+    },
+    {
+      "path": "js/clash-kernel.js",
+      "bytes": 3383,
+      "sha256": "f6b7fe40d63d92b353363437dc1a86697fac4845ed4785ea5fddded4cb7777a9"
+    },
+    {
+      "path": "js/coordination.js",
+      "bytes": 28026,
+      "sha256": "d3b5653c8f92b1bfe38b81f616e3f8d0799e637ecd922544a01ab69810b3b03c"
+    },
+    {
+      "path": "js/desktop.js",
+      "bytes": 13192,
+      "sha256": "4008d4d33ee214112fac6f092b803274eb33999a5b94d3b9b7cf7f9af61d6b9c"
+    },
+    {
+      "path": "js/device-search.js",
+      "bytes": 10345,
+      "sha256": "564548123e59bf44d1f435f1e67328219b3a0cb14e31965bab21bd81eb33d629"
+    },
+    {
+      "path": "js/drawings.js",
+      "bytes": 33697,
+      "sha256": "9214a6ef3873595ff6312078dc55000a7923f51b0fb8aee3c3f534c3163eb92f"
+    },
+    {
+      "path": "js/electrical-review.js",
+      "bytes": 15267,
+      "sha256": "c581034fb137fbbb626d54e6f41008e3d393efa169d667110ff9d35aeb9de2de"
+    },
+    {
+      "path": "js/evn-worker.js",
+      "bytes": 5732,
+      "sha256": "24f860f7e4d08141bd88eb359eb023c3ae3543f0d8f2a8f20f15cb0417238e5c"
+    },
+    {
+      "path": "js/fire-batches.js",
+      "bytes": 5014,
+      "sha256": "90dc6dac28702281559a138ab95288871639683734de0fce4c80c1daa272b5b3"
+    },
+    {
+      "path": "js/fire-boq.js",
+      "bytes": 24599,
+      "sha256": "e02bdd2cb3f52bd246905d7d14b8e7b2834e06fe1f0e8308a6cc35dc03d307fa"
+    },
+    {
+      "path": "js/fire-data.js",
+      "bytes": 7336,
+      "sha256": "6756485c3ae946763cc395684ec23ea263d1ff6369544ac32853a31b83c1b061"
+    },
+    {
+      "path": "js/fire-details.js",
+      "bytes": 6166,
+      "sha256": "8c2b51ee170386eb776cbf7aa03bbe470e7a63a50765aaa287af33e26ff5ef25"
+    },
+    {
+      "path": "js/fire-digitized.js",
+      "bytes": 140704,
+      "sha256": "21f39a587ce9c667a9ec35a565e42a5e8610d72aede17f33aa31d55703dfdf1b"
+    },
+    {
+      "path": "js/fire-geometry.js",
+      "bytes": 41582,
+      "sha256": "e3a86a6691248995931c4279fa859df590ccdd8bf5b7828e89eccf70d30f8d55"
+    },
+    {
+      "path": "js/fire-refs.js",
+      "bytes": 31090,
+      "sha256": "2ad5fd8ef5b49ca68eeb4e5ba253d802fbac9571cbc58fa4dabbc120864e719f"
+    },
+    {
+      "path": "js/fire-review.js",
+      "bytes": 23174,
+      "sha256": "f0731f5a17ed0dad02fcbfca5d7d2e97d6495b3f49219597032b00f9094a0804"
+    },
+    {
+      "path": "js/fire-source-notes.js",
+      "bytes": 29654,
+      "sha256": "675b0e16db3b0004f679224d55788ded2e382d94970ef203b11de720852eb5c3"
+    },
+    {
+      "path": "js/hvac-data.js",
+      "bytes": 55381,
+      "sha256": "e94398f59e52cc93807dee45922d366ee7df0921f1ab73cf6e067deade574cdd"
+    },
+    {
+      "path": "js/hvac-geometry.js",
+      "bytes": 53280,
+      "sha256": "69498dc1a3fed235f33d8ed30f7b44ec565969d73ba114fa29564b126d558fde"
+    },
+    {
+      "path": "js/hvac-refs.js",
+      "bytes": 9874,
+      "sha256": "b2dab25ae4ed298b1d8b77d4a80b45a8f52521110fce16e10a274eb7aa4b531c"
+    },
+    {
+      "path": "js/hvac-review.js",
+      "bytes": 19725,
+      "sha256": "aca909534e841932ac85fab796c97439076ac90e2dc010e7a3b7466bb4a90116"
+    },
+    {
+      "path": "js/interior24-architecture.js",
+      "bytes": 7045,
+      "sha256": "e15e81cebf808d4ede56a6394c5951f4d533ed4a839bda6d68e0de36632e0c41"
+    },
+    {
+      "path": "js/interior24-data.js",
+      "bytes": 14362,
+      "sha256": "b4a4eafe4af4332ea1d095e03052dbb4234590c17107431c6386016a04870d08"
+    },
+    {
+      "path": "js/interior24-furniture.js",
+      "bytes": 11958,
+      "sha256": "8307e450c7653469bd91cb646e91304ab156372e600d701cbea6f2db8717a927"
+    },
+    {
+      "path": "js/mep-refs.js",
+      "bytes": 37121,
+      "sha256": "641b09dfc2757516e148b2ccc1b039c73cd46f6326897595df0773c504df5439"
+    },
+    {
+      "path": "js/mep.js",
+      "bytes": 53803,
+      "sha256": "34ac6bf820e0285f81ab1f2100aab62ec1da34da43ac370ecb5cc996d0722171"
+    },
+    {
+      "path": "js/model.js",
+      "bytes": 50512,
+      "sha256": "1d71be3f8f1b5803e238c9784b871019118949f0d4af74c8e18d8a64bdcaedf1"
+    },
+    {
+      "path": "js/plumbing-data.js",
+      "bytes": 5338,
+      "sha256": "9c4ca456a5ea04c124f03a62c1527e47057ec51b558a6220b3ae13371205b2b3"
+    },
+    {
+      "path": "js/plumbing-geometry.js",
+      "bytes": 35851,
+      "sha256": "dce15e5cf58eaba07af7b1e7766ac5bd74fb89afb8371de0943edfaf7ba47287"
+    },
+    {
+      "path": "js/plumbing13.js",
+      "bytes": 46415,
+      "sha256": "103eef681d6ad86057447a1078eb9b43ef96c050ab789f91262a771567cbfe3c"
+    },
+    {
+      "path": "js/plumbing14.js",
+      "bytes": 21217,
+      "sha256": "1ac57ead65145a73670a6808b0c2fed05accfedc0de2a8e76aa31b6a2b2fc3a7"
+    },
+    {
+      "path": "js/pwa.js",
+      "bytes": 6462,
+      "sha256": "5e80c44d84d38dbe17818d02f762583dd46c9a2712f558bf85ec947360b69bac"
+    },
+    {
+      "path": "js/reinforcement.js",
+      "bytes": 27933,
+      "sha256": "5c280adb5d417c5347ad6abc9470e5ac7ae845d84cdf6bb1565b56fab0681be2"
+    },
+    {
+      "path": "js/render24.js",
+      "bytes": 8827,
+      "sha256": "eea8ee187db91cdd068a2841e75a6ae94a053f33b6aaec2d3f23622c7d3b023a"
+    },
+    {
+      "path": "js/review.js",
+      "bytes": 6210,
+      "sha256": "ade67ddfcb0fee2880387cd611e00843c6d2791f4d3b09dd59d50039a6b66604"
+    },
+    {
+      "path": "js/roof16-coordination.js",
+      "bytes": 7475,
+      "sha256": "2832b5facf57bacac2ca8e521ba0de9d052c49750d405000bd46557a0d5a7b59"
+    },
+    {
+      "path": "js/room-names.js",
+      "bytes": 4090,
+      "sha256": "750547f4c67fb7dd867da5b6cc9619bc55a43eeb61eb44a640561424f732eb14"
+    },
+    {
+      "path": "js/room-signs.js",
+      "bytes": 8603,
+      "sha256": "41f5183354bb4e9fd4f1185e8753f9715f784fe3ee172c826483d4ba1c1a9b76"
+    },
+    {
+      "path": "js/sanitary-context.js",
+      "bytes": 3070,
+      "sha256": "4cd850f98d78f9c9f3388a02d9cf1b288c0ab713a036cf3bd4c7e951933dfb65"
+    },
+    {
+      "path": "js/sanitary-layout.js",
+      "bytes": 1412,
+      "sha256": "ab7588a5ab869ca2d668c228e9d06e0ca2179ac62cad75c85c4e967a44542616"
+    },
+    {
+      "path": "js/structure.js",
+      "bytes": 41119,
+      "sha256": "041ed2d4cb9a34c0019e28d71076bd52d376528f7e4292da0eb8f116ae8fa8f4"
+    },
+    {
+      "path": "js/three.min.js",
+      "bytes": 669884,
+      "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+    },
+    {
+      "path": "js/traffic.js",
+      "bytes": 25985,
+      "sha256": "6117e764afe05d15159083deff80624b0f01db4b3851f6ed59726a4d9ab26bcb"
+    },
+    {
+      "path": "js/walk-floor.js",
+      "bytes": 6078,
+      "sha256": "4196f157e232bff90f0edd613d084228176b93cabb106b165aa67b0c224c5d51"
+    },
+    {
+      "path": "js/walk-minimap.js",
+      "bytes": 4163,
+      "sha256": "b5516a08ba7fb7138e5ca8583aaffe6ae67382cd43dfb47dcd82ee8a01c22a13"
+    },
+    {
+      "path": "js/walk-motion.js",
+      "bytes": 1662,
+      "sha256": "19fe745705bf36a811a33ce2c6efccbb887320f93c38432da6751daab8ff1c27"
+    },
+    {
+      "path": "js/walk-navigation.js",
+      "bytes": 5153,
+      "sha256": "85563fae157d18477d9beff7b61e9fbae49af431c3eaef063c9e3e9f6af7b50e"
+    },
+    {
+      "path": "js/walk-tour.js",
+      "bytes": 31038,
+      "sha256": "3ecbb874581acd9ff124065ffb12eb9a092f20f6b8694d7d6b6196cefa51eeee"
+    },
+    {
+      "path": "js/water-data.js",
+      "bytes": 6709,
+      "sha256": "3c4e4196977807a13d06f0c8c0d64a28f325876aecc20492b55a9b85c1471df9"
+    },
+    {
+      "path": "js/water-geometry.js",
+      "bytes": 17134,
+      "sha256": "59f536f1da159e525daf0f4798f911215ad0b00d964ff34bf739c4ee9fb55a80"
+    },
+    {
+      "path": "js/water-refs.js",
+      "bytes": 13412,
+      "sha256": "db72ff82bf461c700041e5f4b62f9525e77fc50c54688090d97ab06619501dba"
+    },
+    {
+      "path": "js/water-review.js",
+      "bytes": 16803,
+      "sha256": "3843777cd073f8a849125363f7984b2dd766c829aacb40ec5998f5212adfbea9"
+    },
+    {
+      "path": "js/water14-review.js",
+      "bytes": 5702,
+      "sha256": "08fb104c54d47602f92e0fcce4e915d0a883b943179563bb37eacb5c421aaf9c"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "bytes": 764,
+      "sha256": "dc2f9bb99898c1a7bcdf0b956c82f431a789c0eaae57b269ea80ef078f3ecfd6"
+    },
+    {
+      "path": "pwa-assets.js",
+      "bytes": 2594,
+      "sha256": "9ea1e39c02d284ba50000840d12600fa0c792e257b6d388b3b2ab41c1144ef80"
+    },
+    {
+      "path": "sw.js",
+      "bytes": 3873,
+      "sha256": "4a32df578690363b36ae723becf9bc1b79c7aa7cfee132b17f1944dbe03625b6"
+    },
+    {
+      "path": "tests/README.md",
+      "bytes": 2620,
+      "sha256": "a6da60a9ba5eef82cfbc337e314c36dd44e6af91fa00a1b5faafbb45a17488f7"
+    },
+    {
+      "path": "tests/check-desktop.cjs",
+      "bytes": 6356,
+      "sha256": "f19149b5b76d34fa577ce03d0a9e78ae762bfcd1df8ad6a9b495faa4fc615b2c"
+    },
+    {
+      "path": "tests/check-device-search.cjs",
+      "bytes": 7196,
+      "sha256": "97c9a0e3fc67be243028816802cf8e607108c2f72821574b9037a7f967da3dbe"
+    },
+    {
+      "path": "tests/check-fire.cjs",
+      "bytes": 8192,
+      "sha256": "043332d05d02a9a1229da21a7bd904e1acee34871e3993442284ea04d46e4b5e"
+    },
+    {
+      "path": "tests/check-hvac.cjs",
+      "bytes": 7681,
+      "sha256": "b52e050f8ee9795be334c73dfe47eb5c0b87fedc46ec4a7b7b3bd41e5f71e290"
+    },
+    {
+      "path": "tests/check-integration24.cjs",
+      "bytes": 3611,
+      "sha256": "d3d53a685f2b565f685d30449c43cdc28766649bad12ec52a887f6abd5cc66de"
+    },
+    {
+      "path": "tests/check-interior24.cjs",
+      "bytes": 7657,
+      "sha256": "5e7b7856cd0ba16ef5317fa05a6ba8b65e57eaf5648c1b9c8413c41e0dc5cb05"
+    },
+    {
+      "path": "tests/check-pwa.cjs",
+      "bytes": 7887,
+      "sha256": "de453e898914cb20ebcdf6540a25ed9181fda9237782cb3932317196cf0ed5b0"
+    },
+    {
+      "path": "tests/check-roof.cjs",
+      "bytes": 4502,
+      "sha256": "916ea738921d06092f7efe13585c479599aadd9e0e58fd9d9678decc6bbe0691"
+    },
+    {
+      "path": "tests/check-room-signs.cjs",
+      "bytes": 7074,
+      "sha256": "1a3e55832584360d07084e1274f0f5f2c4031be5ea39996ce390ed140bb7c8e9"
+    },
+    {
+      "path": "tests/check-sanitary-context.cjs",
+      "bytes": 4717,
+      "sha256": "50f9d9f33ddabfa4cdc6fe7ddcfbe06b0db44811cc8776bb0dd7816479182d80"
+    },
+    {
+      "path": "tests/check-traffic-technical.cjs",
+      "bytes": 3854,
+      "sha256": "e8693e3677d6eca1d00b0280d462ff17a629b7835d2ddc0230d2f90cb1be1e2c"
+    },
+    {
+      "path": "tests/check-walk-tour.cjs",
+      "bytes": 10901,
+      "sha256": "cc8e4ed237889cfaafc6758e505904611224c45c0122b5c51b95e754ec317141"
+    },
+    {
+      "path": "tests/dom-harness.cjs",
+      "bytes": 10243,
+      "sha256": "0d668024471f92e767003f5f6dec466d31f435e2d95e2b089e49e027eceb68a1"
+    },
+    {
+      "path": "tests/fixtures/traffic-driver-v19.js",
+      "bytes": 512,
+      "sha256": "93ebd0d673af9011d2cc89d066323de7c3d99d690f155d1b85c4c4edbbe51470"
+    },
+    {
+      "path": "tests/interior24-harness.cjs",
+      "bytes": 907,
+      "sha256": "0aa251282a87207374c3d2ae79547876f0e7ff1a89a8830af70480b4ea45f316"
+    },
+    {
+      "path": "tests/sanitary-fixtures.js",
+      "bytes": 1513,
+      "sha256": "1adacb01b7f60f87424fbe3ce8205ee685a8171d8b5469fdb52c9d09293f0b35"
+    },
+    {
+      "path": "tests/snapshot-legacy.cjs",
+      "bytes": 884,
+      "sha256": "c53e418a8ceb85e72d5c4a4a2e39420913592039d4b1b9604c53d1e8b2bf979d"
+    },
+    {
+      "path": "tests/walk-fixtures.js",
+      "bytes": 1534,
+      "sha256": "78cc35688016e1798c4a3503bea207c569a6082687ff724a28ebf0c9aadd029e"
+    },
+    {
+      "path": "tools/build_pwa_assets.py",
+      "bytes": 1410,
+      "sha256": "fe921e3b5c1b66516c5ffa1126c2d4f8e347d5b36579e7f0c4c45c72a65baaef"
+    }
+  ]
+}

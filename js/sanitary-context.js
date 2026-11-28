@@ -1,8 +1,8 @@
 /* V22: reuse existing sanitary device geometry in architecture; MEP records stay canonical. */
 (function(){'use strict';
 const layout=window.AVC_SANITARY_LAYOUT,groups=[],proxies=[],finishes=[],conflicts=[];
-const rooms=typeof PLUMBING14!=='undefined'?PLUMBING14.rooms.filter(r=>r.private||['male','female'].includes(r.kind)):[];
-const allowed=new Set(['toiletSymbol','basinSymbol','urinal12','shower13','heater20L','shower12','heater12','waterHeater','heaterSymbol']);
+const rooms=typeof PLUMBING14!=='undefined'?PLUMBING14.rooms.filter(r=>r.private||['male','female'].includes(r.kind)||r.key.startsWith('PV-')):[];
+const allowed=new Set(['sink13','toiletSymbol','basinSymbol','urinal12','shower13','heater20L','shower12','heater12','waterHeater','heaterSymbol']);
 const records=typeof MEP!=='undefined'?MEP.records.filter(r=>r.level>=1&&r.level<=12&&r.mount14&&rooms.some(z=>z.key===r.mount14.room)&&(allowed.has(r.shape)||/^W13-(PRIVATE-)?SHOWER-|^W-HEATER-/.test(r.id))):[];
 for(let level=1;level<=12;level++){const g=new THREE.Group();g.name='Thiết bị vệ sinh · kiến trúc · '+LEVELS[level].name;g.userData={level,sanitaryContext:true};floorGroups[level].add(g);groups[level]=g;}
 for(const r of records){

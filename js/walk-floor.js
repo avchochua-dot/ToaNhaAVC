@@ -12,7 +12,7 @@ function extract(level,{equipment=true}={}){
   if(d.cat==='slab'&&Math.abs(b.max.y-e)<.12){surfaces.push(r);if(d.room)rooms.push({...r,name:d.room,roomType:d.roomType,sanitaryZone:d.sanitaryZone,mesh:m});}
   const body=b.min.y<e+1.76&&b.max.y>e+.12;
   if(d.cat==='door'&&body){doors.push(m);continue;}
-  if(body&&['wall','rcwall','column','glass','furniture','beam','ceiling','stair','site','sanitaryContext'].includes(d.cat)){
+  if(body&&['wall','rcwall','column','glass','furniture','beam','ceiling','stair','site','sanitaryContext','equipmentContext'].includes(d.cat)){
    // Painted parking stripes and ground finishes are below the pedestrian body.
    obstacles.push({...r,name:d.name});if(['wall','rcwall','column','glass','beam'].includes(d.cat))occluders.push(m);
   }
@@ -51,8 +51,8 @@ function extract(level,{equipment=true}={}){
  if(level===13){zone('Sân mái phía trước',{minX:.6,maxX:23,minZ:-1,maxZ:9.3},'circulation');zone('Sân mái phía bên',{minX:14,maxX:23,minZ:11.6,maxZ:21.5},'circulation');zones.push({id:'L13-upper',name:'Mái tum +44,90 m',kind:'pending',stops:[],reachable:false,reason:'Chưa có tuyến thang tiếp cận liên tục trong mô hình.'});}
  if(nav.start<0)throw Error('Không tìm được vị trí đứng an toàn trên '+f.name+'.');
  // Visit nearby observation points in sequence; actual collision-checked A* runs for each leg.
- const ordered=[],remaining=stops.slice();let current=nav.point(nav.start);
- while(remaining.length){let best=0;for(let i=1;i<remaining.length;i++)if(N.distance(current,remaining[i])<N.distance(current,remaining[best]))best=i;const next=remaining.splice(best,1)[0];ordered.push(next);current=next;}
+ const ordered=[],remaining=zones.filter(z=>z.stops.length).map(z=>z.stops.slice());let current=nav.point(nav.start);
+ while(remaining.length){let best=0,cost=Infinity;for(let i=0;i<remaining.length;i++){const d=Math.min(...remaining[i].map(p=>N.distance(current,p)));if(d<cost){cost=d;best=i;}}const roomStops=remaining.splice(best,1)[0];while(roomStops.length){let near=0;for(let i=1;i<roomStops.length;i++)if(N.distance(current,roomStops[i])<N.distance(current,roomStops[near]))near=i;const p=roomStops.splice(near,1)[0];ordered.push(p);current=p;}}
  ordered.push({...nav.point(nav.start),cell:nav.start,id:'L'+level+'-return',zone:null,name:'Trở về sảnh xuất phát',home:true});
  return {level,e,nav,zones,stops:ordered,doors,occluders,rooms,surfaces,obstacles,source:'Tuyến sinh từ hình học hiện có; không phải tuyến nghiệm thu hoặc thoát nạn.'};
 }

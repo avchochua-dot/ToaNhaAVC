@@ -1,0 +1,103 @@
+{
+  "passed": true,
+  "checks": [
+    "All 14 levels have authored sources and every furniture assembly has a room and family",
+    "Every furniture footprint stays in its own room and outside all common/private WC reservations",
+    "Layouts follow the distinct perspective uses on floors 3, 6, 10, 11, 12",
+    "No generic furniture survives; technical views hide the architectural furnishings",
+    "New source images are on-demand references; all three render profiles work without changing MEP records",
+    "All room plaques have hosts, including new secretary, private bedrooms and separate support rooms",
+    "Distinct furniture assemblies do not overlap in plan",
+    "Furniture clears existing walls, structural columns and closed door leaves",
+    "A 650 mm viewing approach on each side of door leaves is clear of furniture",
+    "Canvas fallback keeps distant furniture visible above large floor faces in perspective"
+  ],
+  "roomCatalogue": 94,
+  "assets": 388,
+  "issues": [],
+  "overlaps": [],
+  "collisions": [],
+  "blockedDoors": [],
+  "signs": {
+    "rooms": 149,
+    "mounted": 149,
+    "missingHosts": [],
+    "byLevel": [
+      {
+        "level": 0,
+        "name": "Tầng hầm",
+        "count": 7
+      },
+      {
+        "level": 1,
+        "name": "Tầng 1",
+        "count": 10
+      },
+      {
+        "level": 2,
+        "name": "Tầng 2",
+        "count": 9
+      },
+      {
+        "level": 3,
+        "name": "Tầng 3",
+        "count": 7
+      },
+      {
+        "level": 4,
+        "name": "Tầng 4",
+        "count": 12
+      },
+      {
+        "level": 5,
+        "name": "Tầng 5",
+        "count": 12
+      },
+      {
+        "level": 6,
+        "name": "Tầng 6",
+        "count": 8
+      },
+      {
+        "level": 7,
+        "name": "Tầng 7",
+        "count": 12
+      },
+      {
+        "level": 8,
+        "name": "Tầng 8",
+        "count": 13
+      },
+      {
+        "level": 9,
+        "name": "Tầng 9",
+        "count": 12
+      },
+      {
+        "level": 10,
+        "name": "Tầng 10",
+        "count": 16
+      },
+      {
+        "level": 11,
+        "name": "Tầng 11",
+        "count": 20
+      },
+      {
+        "level": 12,
+        "name": "Tầng 12",
+        "count": 9
+      },
+      {
+        "level": 13,
+        "name": "Tum / mái",
+        "count": 2
+      }
+    ],
+    "notes": {
+      "0": "Phòng bơm dưới ramp dùng bao phòng biểu diễn thấp; cao độ trần cần đối chiếu mặt cắt.",
+      "13": "Giữ mái tum +44,90 m; không tự dựng tuyến thang vào khoang thấp."
+    }
+  },
+  "method": "Actual architecture, V13/V14 wet areas and late V16 T2 correction with deterministic MEP adapters; actual furniture/appearance/room-sign modules."
+}

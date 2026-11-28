@@ -1,0 +1,6361 @@
+{
+  "rooms": [
+    {
+      "level": 0,
+      "id": "I24-0-STORE-A",
+      "name": "Kho chứa đồ không cháy",
+      "bounds": [
+        0.15,
+        17.6,
+        2.9,
+        21.5
+      ],
+      "type": "store",
+      "doors": [
+        [
+          "S",
+          1.4
+        ]
+      ],
+      "source": "KT 7001"
+    },
+    {
+      "level": 0,
+      "id": "I24-0-STORE-B",
+      "name": "Kho chứa đồ khó cháy",
+      "bounds": [
+        3,
+        17.6,
+        5.55,
+        21.5
+      ],
+      "type": "store",
+      "doors": [
+        [
+          "S",
+          4.25
+        ]
+      ],
+      "source": "KT 7001"
+    },
+    {
+      "level": 0,
+      "id": "I24-0-ELEC",
+      "name": "Phòng kỹ thuật điện hầm",
+      "bounds": [
+        5.8,
+        17.6,
+        8.1,
+        21.5
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "S",
+          6.9
+        ]
+      ],
+      "source": "KT 7001"
+    },
+    {
+      "level": 0,
+      "id": "I24-0-PRESSURE",
+      "name": "Phòng máy tạo áp",
+      "bounds": [
+        8.3,
+        17.1,
+        10.75,
+        21.5
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "S",
+          9.5
+        ]
+      ],
+      "source": "KT 7001"
+    },
+    {
+      "level": 0,
+      "id": "I24-0-VEST",
+      "name": "Phòng đệm hầm",
+      "bounds": [
+        10.95,
+        11.9,
+        13.2,
+        16.6
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "N",
+          12
+        ]
+      ],
+      "source": "KT 7001"
+    },
+    {
+      "level": 0,
+      "id": "I24-0-PUMP-SH",
+      "name": "Phòng bơm sinh hoạt",
+      "bounds": [
+        16.5,
+        -4.7,
+        21.8,
+        -0.05
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "S",
+          19.2
+        ]
+      ],
+      "source": "KT 7001",
+      "height": 2,
+      "plantEnvelope": true
+    },
+    {
+      "level": 0,
+      "id": "I24-0-PUMP-F",
+      "name": "Phòng bơm PCCC",
+      "bounds": [
+        21.9,
+        -4.7,
+        27.4,
+        -0.05
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "S",
+          22.5
+        ]
+      ],
+      "source": "KT 7001",
+      "height": 2,
+      "plantEnvelope": true
+    },
+    {
+      "level": 1,
+      "id": "I24-1-LOBBY",
+      "name": "Đại sảnh",
+      "bounds": [
+        0.1,
+        0.1,
+        13.4,
+        11.7
+      ],
+      "type": "lobby",
+      "doors": [
+        [
+          "S",
+          6.6
+        ],
+        [
+          "W",
+          4.8
+        ],
+        [
+          "E",
+          4.6
+        ],
+        [
+          "E",
+          10.2
+        ]
+      ],
+      "source": "KT 7002",
+      "openSides": [
+        "S"
+      ]
+    },
+    {
+      "level": 1,
+      "id": "I24-1-CEREMONIAL",
+      "name": "Phòng khánh tiết",
+      "bounds": [
+        13.4,
+        0.1,
+        23.5,
+        9.3
+      ],
+      "type": "lounge",
+      "doors": [
+        [
+          "W",
+          4.6
+        ]
+      ],
+      "source": "KT 7002"
+    },
+    {
+      "level": 1,
+      "id": "I24-1-CONTROL",
+      "name": "Phòng vận hành tòa nhà · Trực PCCC",
+      "bounds": [
+        15.35,
+        11.85,
+        23.5,
+        16.65
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "W",
+          14
+        ]
+      ],
+      "source": "KT 7002"
+    },
+    {
+      "level": 1,
+      "id": "I24-1-ESCAPE",
+      "name": "Hành lang thoát hiểm",
+      "bounds": [
+        13.5,
+        16.7,
+        23.5,
+        18.5
+      ],
+      "type": "circulation",
+      "doors": [
+        [
+          "N",
+          14.4,
+          1.7,
+          true
+        ],
+        [
+          "W",
+          17.6
+        ],
+        [
+          "E",
+          17.6
+        ],
+        [
+          "S",
+          14.4
+        ],
+        [
+          "S",
+          18.8
+        ]
+      ],
+      "source": "KT 7002"
+    },
+    {
+      "level": 1,
+      "id": "I24-1-OIL",
+      "name": "Phòng bồn dầu",
+      "bounds": [
+        13.5,
+        18.5,
+        15.25,
+        22.05
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "N",
+          14.4
+        ]
+      ],
+      "source": "KT 7002"
+    },
+    {
+      "level": 1,
+      "id": "I24-1-GEN",
+      "name": "Phòng máy phát điện",
+      "bounds": [
+        15.25,
+        18.5,
+        23.5,
+        22.05
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "N",
+          18.8
+        ]
+      ],
+      "source": "KT 7002"
+    },
+    {
+      "level": 2,
+      "id": "I24-2-TRADITION",
+      "name": "Phòng truyền thống",
+      "bounds": [
+        0.1,
+        -1.6,
+        13.25,
+        9.3
+      ],
+      "type": "exhibition",
+      "doors": [
+        [
+          "S",
+          6.675
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 2,
+      "id": "I24-2-TRAINING",
+      "name": "Phòng đào tạo",
+      "bounds": [
+        13.4,
+        -1.6,
+        23.5,
+        9.3
+      ],
+      "type": "training",
+      "doors": [
+        [
+          "S",
+          18.45
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 2,
+      "id": "I24-2-MED",
+      "name": "Y tế",
+      "bounds": [
+        15.35,
+        11.85,
+        18.5,
+        16.7
+      ],
+      "type": "medical",
+      "doors": [
+        [
+          "N",
+          16.1
+        ]
+      ],
+      "source": "KT 7003",
+      "deferred": true
+    },
+    {
+      "level": 2,
+      "id": "I24-2-SERVER",
+      "name": "Máy chủ",
+      "bounds": [
+        13.55,
+        17,
+        18.5,
+        22
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "N",
+          14.5
+        ]
+      ],
+      "source": "KT 7003",
+      "deferred": true
+    },
+    {
+      "level": 2,
+      "id": "I24-2-PARTY",
+      "name": "Đảng đoàn",
+      "bounds": [
+        18.75,
+        11.85,
+        23.4,
+        22.05
+      ],
+      "type": "meeting",
+      "doors": [
+        [
+          "N",
+          20
+        ]
+      ],
+      "source": "KT 7003",
+      "deferred": true
+    },
+    {
+      "level": 3,
+      "id": "I24-3-LAB",
+      "name": "Phòng chứa thiết bị thí nghiệm",
+      "bounds": [
+        0.1,
+        -1.6,
+        13.25,
+        9.3
+      ],
+      "type": "laboratory",
+      "doors": [
+        [
+          "S",
+          6.675
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 3,
+      "id": "I24-3-FUTURE",
+      "name": "Phòng lưu trữ các dự án tương lai",
+      "bounds": [
+        13.4,
+        -1.6,
+        23.5,
+        9.3
+      ],
+      "type": "store",
+      "doors": [
+        [
+          "S",
+          18.45
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 3,
+      "id": "I24-3-LIBRARY",
+      "name": "Phòng thư viện",
+      "bounds": [
+        13.5,
+        11.85,
+        23.5,
+        22.05
+      ],
+      "type": "library",
+      "doors": [
+        [
+          "N",
+          18
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 4,
+      "id": "I24-4-REST1A",
+      "name": "Phòng nghỉ nhân viên 1A",
+      "bounds": [
+        0.1,
+        -1.6,
+        4.5,
+        2.9
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          1.1
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 4,
+      "id": "I24-4-REST1B",
+      "name": "Phòng nghỉ nhân viên 1B",
+      "bounds": [
+        4.5,
+        -1.6,
+        8.9,
+        2.9
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          7.7
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 4,
+      "id": "I24-4-LIVING1",
+      "name": "Phòng sinh hoạt chung 1",
+      "bounds": [
+        0.1,
+        2.9,
+        8.9,
+        9.3
+      ],
+      "type": "lounge",
+      "doors": [
+        [
+          "S",
+          6.5
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 4,
+      "id": "I24-4-WOMEN",
+      "name": "Phòng nghỉ nhân viên nữ",
+      "bounds": [
+        8.9,
+        -1.6,
+        13.4,
+        9.3
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          11.2
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 4,
+      "id": "I24-4-REST2A",
+      "name": "Phòng nghỉ nhân viên 2A",
+      "bounds": [
+        13.4,
+        -1.6,
+        18.4,
+        2.9
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          14.6
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 4,
+      "id": "I24-4-REST2B",
+      "name": "Phòng nghỉ nhân viên 2B",
+      "bounds": [
+        18.4,
+        -1.6,
+        23.5,
+        2.9
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          22.2
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 4,
+      "id": "I24-4-LIVING2",
+      "name": "Phòng sinh hoạt chung 2",
+      "bounds": [
+        13.4,
+        2.9,
+        23.5,
+        9.3
+      ],
+      "type": "lounge",
+      "doors": [
+        [
+          "S",
+          18.4
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 4,
+      "id": "I24-4-LIVING3",
+      "name": "Phòng sinh hoạt chung 3",
+      "bounds": [
+        13.5,
+        11.85,
+        23.5,
+        22.05
+      ],
+      "type": "meeting",
+      "doors": [
+        [
+          "N",
+          18.4
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 5,
+      "id": "I24-5-REST1A",
+      "name": "Phòng nghỉ nhân viên 1A",
+      "bounds": [
+        0.1,
+        -1.6,
+        4.5,
+        2.9
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          1.1
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 5,
+      "id": "I24-5-REST1B",
+      "name": "Phòng nghỉ nhân viên 1B",
+      "bounds": [
+        4.5,
+        -1.6,
+        8.9,
+        2.9
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          7.7
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 5,
+      "id": "I24-5-LIVING1",
+      "name": "Phòng sinh hoạt chung 1",
+      "bounds": [
+        0.1,
+        2.9,
+        8.9,
+        9.3
+      ],
+      "type": "lounge",
+      "doors": [
+        [
+          "S",
+          6.5
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 5,
+      "id": "I24-5-WOMEN",
+      "name": "Phòng nghỉ nhân viên nữ",
+      "bounds": [
+        8.9,
+        -1.6,
+        13.4,
+        9.3
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          11.2
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 5,
+      "id": "I24-5-REST2A",
+      "name": "Phòng nghỉ nhân viên 2A",
+      "bounds": [
+        13.4,
+        -1.6,
+        18.4,
+        2.9
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          14.6
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 5,
+      "id": "I24-5-REST2B",
+      "name": "Phòng nghỉ nhân viên 2B",
+      "bounds": [
+        18.4,
+        -1.6,
+        23.5,
+        2.9
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          22.2
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 5,
+      "id": "I24-5-LIVING2",
+      "name": "Phòng sinh hoạt chung 2",
+      "bounds": [
+        13.4,
+        2.9,
+        23.5,
+        9.3
+      ],
+      "type": "lounge",
+      "doors": [
+        [
+          "S",
+          18.4
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 5,
+      "id": "I24-5-LIVING3",
+      "name": "Phòng sinh hoạt chung 3",
+      "bounds": [
+        13.5,
+        11.85,
+        23.5,
+        22.05
+      ],
+      "type": "meeting",
+      "doors": [
+        [
+          "N",
+          18.4
+        ]
+      ],
+      "source": "KT 7003"
+    },
+    {
+      "level": 6,
+      "id": "I24-6-DINING",
+      "name": "Nhà ăn",
+      "bounds": [
+        0.1,
+        -1.6,
+        18.65,
+        9.3
+      ],
+      "type": "dining",
+      "doors": [
+        [
+          "S",
+          5.4
+        ],
+        [
+          "S",
+          13.4
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 6,
+      "id": "I24-6-KITCHEN",
+      "name": "Bếp",
+      "bounds": [
+        18.65,
+        -1.6,
+        23.5,
+        6.1
+      ],
+      "type": "kitchen",
+      "doors": [
+        [
+          "W",
+          4.7
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 6,
+      "id": "I24-6-FOOD",
+      "name": "Kho thực phẩm",
+      "bounds": [
+        18.65,
+        6.1,
+        23.5,
+        9.3
+      ],
+      "type": "store",
+      "doors": [
+        [
+          "S",
+          21.1
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 6,
+      "id": "I24-6-SPORT",
+      "name": "Không gian thể thao giữa giờ",
+      "bounds": [
+        13.5,
+        11.85,
+        23.5,
+        22.05
+      ],
+      "type": "gym",
+      "doors": [
+        [
+          "N",
+          18.5
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 7,
+      "id": "I24-7-CHIEF1",
+      "name": "Phòng trưởng phòng 1",
+      "bounds": [
+        0.1,
+        -1.6,
+        6.8,
+        3.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          5.9
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 7,
+      "id": "I24-7-LDTL",
+      "name": "Bộ phận LĐTL",
+      "bounds": [
+        6.8,
+        -1.6,
+        13.4,
+        3.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          8
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 7,
+      "id": "I24-7-ADMIN",
+      "name": "Phòng Hành chính và Lao động",
+      "bounds": [
+        0.1,
+        3.3,
+        13.4,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          3
+        ],
+        [
+          "S",
+          10.5
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 7,
+      "id": "I24-7-CHIEF2",
+      "name": "Phòng trưởng phòng 2",
+      "bounds": [
+        13.4,
+        -1.6,
+        17.6,
+        3.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "E",
+          2.1
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 7,
+      "id": "I24-7-PLANNING",
+      "name": "Phòng Kế hoạch và Vật tư",
+      "bounds": [
+        13.4,
+        -1.6,
+        23.5,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          20.4
+        ]
+      ],
+      "source": "KT 7004",
+      "cells": [
+        [
+          17.6,
+          -1.6,
+          23.5,
+          3.3
+        ],
+        [
+          13.4,
+          3.3,
+          23.5,
+          9.3
+        ]
+      ]
+    },
+    {
+      "level": 8,
+      "id": "I24-8-REPAIR",
+      "name": "Phân xưởng Sửa chữa",
+      "bounds": [
+        0.1,
+        -1.6,
+        5.7,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          2.9
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 8,
+      "id": "I24-8-ELECTRIC",
+      "name": "Tổ trưởng điện",
+      "bounds": [
+        5.7,
+        -1.6,
+        13.4,
+        3.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "W",
+          2.1
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 8,
+      "id": "I24-8-OPERATION",
+      "name": "Phân xưởng Vận hành",
+      "bounds": [
+        5.7,
+        3.3,
+        13.4,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          9.5
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 8,
+      "id": "I24-8-SERVER",
+      "name": "Phòng máy chủ",
+      "bounds": [
+        13.4,
+        -1.6,
+        18.2,
+        1.7
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "S",
+          17.1
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 8,
+      "id": "I24-8-CHIEF3",
+      "name": "Phòng trưởng phòng 3",
+      "bounds": [
+        18.2,
+        -1.6,
+        23.5,
+        1.7
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          19.2
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 8,
+      "id": "I24-8-SAFETY",
+      "name": "Phòng Kỹ thuật và An toàn",
+      "bounds": [
+        13.4,
+        1.7,
+        23.5,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          18.4
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 9,
+      "id": "I24-9-CASH",
+      "name": "Phòng thủ quỹ",
+      "bounds": [
+        0.1,
+        -1.6,
+        4.3,
+        1.4
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "E",
+          0.4
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 9,
+      "id": "I24-9-ACCOUNTANT",
+      "name": "Phòng Kế toán trưởng",
+      "bounds": [
+        0.1,
+        1.4,
+        4.3,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          2.2
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 9,
+      "id": "I24-9-FINANCE",
+      "name": "Phòng Tài chính Kế toán",
+      "bounds": [
+        4.3,
+        -1.6,
+        13.4,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          8.8
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 9,
+      "id": "I24-9-PROJECT",
+      "name": "Phòng Xây dựng và QLDA",
+      "bounds": [
+        13.4,
+        -1.6,
+        23.5,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          18.4
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 9,
+      "id": "I24-9-BKS-MEMBER",
+      "name": "Phòng thành viên Ban kiểm soát",
+      "bounds": [
+        13.5,
+        15.1,
+        18.5,
+        22.05
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "N",
+          16
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 9,
+      "id": "I24-9-BKS-CHIEF",
+      "name": "Phòng trưởng Ban kiểm soát",
+      "bounds": [
+        18.5,
+        15.1,
+        23.5,
+        22.05
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "N",
+          21
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 10,
+      "id": "I24-10-DG1",
+      "name": "Phòng Phó Tổng giám đốc 1",
+      "bounds": [
+        0.1,
+        -1.6,
+        7.1,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          3.5999999999999996
+        ]
+      ],
+      "source": "KT 7005",
+      "cells": [
+        [
+          0.1,
+          1.4,
+          7.1,
+          9.3
+        ]
+      ]
+    },
+    {
+      "level": 10,
+      "id": "I24-10-DG1-REST",
+      "name": "Phòng nghỉ · Phó Tổng giám đốc 1",
+      "bounds": [
+        2.65,
+        -1.5,
+        7.1,
+        1.4
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          3.3
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 10,
+      "id": "I24-10-DG2",
+      "name": "Phòng Phó Tổng giám đốc 2",
+      "bounds": [
+        7.1,
+        -1.6,
+        13.4,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          10.25
+        ]
+      ],
+      "source": "KT 7005",
+      "cells": [
+        [
+          7.1,
+          1.45,
+          13.4,
+          9.3
+        ]
+      ]
+    },
+    {
+      "level": 10,
+      "id": "I24-10-DG2-REST",
+      "name": "Phòng nghỉ · Phó Tổng giám đốc 2",
+      "bounds": [
+        7.1,
+        -1.5,
+        11.15,
+        1.45
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          7.75
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 10,
+      "id": "I24-10-DG",
+      "name": "Phòng Tổng giám đốc",
+      "bounds": [
+        13.4,
+        -1.6,
+        23.5,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          18.45
+        ]
+      ],
+      "source": "KT 7005",
+      "cells": [
+        [
+          13.4,
+          1.65,
+          23.5,
+          9.3
+        ]
+      ]
+    },
+    {
+      "level": 10,
+      "id": "I24-10-DG-REST",
+      "name": "Phòng nghỉ · Tổng giám đốc",
+      "bounds": [
+        17.65,
+        -1.5,
+        23.5,
+        1.65
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          18.299999999999997
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 11,
+      "id": "I24-11-CHAIR",
+      "name": "Phòng Chủ tịch HĐQT",
+      "bounds": [
+        0.1,
+        -1.6,
+        7,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          3.55
+        ]
+      ],
+      "source": "KT 7005",
+      "cells": [
+        [
+          0.1,
+          1.4,
+          7,
+          9.3
+        ]
+      ]
+    },
+    {
+      "level": 11,
+      "id": "I24-11-CHAIR-REST",
+      "name": "Phòng nghỉ · Chủ tịch HĐQT",
+      "bounds": [
+        2.65,
+        -1.5,
+        7,
+        1.4
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          3.3
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 11,
+      "id": "I24-11-BOARD1",
+      "name": "Phòng HĐQT 1",
+      "bounds": [
+        7,
+        -1.6,
+        12.6,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          9.8
+        ]
+      ],
+      "source": "KT 7005",
+      "cells": [
+        [
+          7,
+          1.45,
+          12.6,
+          9.3
+        ]
+      ]
+    },
+    {
+      "level": 11,
+      "id": "I24-11-BOARD1-REST",
+      "name": "Phòng nghỉ · HĐQT 1",
+      "bounds": [
+        7,
+        -1.5,
+        11.15,
+        1.45
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          7.65
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 11,
+      "id": "I24-11-BOARD2",
+      "name": "Phòng HĐQT 2",
+      "bounds": [
+        12.6,
+        -1.6,
+        18,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          15.3
+        ]
+      ],
+      "source": "KT 7005",
+      "cells": [
+        [
+          12.6,
+          3.1,
+          18,
+          9.3
+        ]
+      ]
+    },
+    {
+      "level": 11,
+      "id": "I24-11-BOARD2-REST",
+      "name": "Phòng nghỉ · HĐQT 2",
+      "bounds": [
+        15.2,
+        -1.5,
+        18,
+        3.1
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          15.85
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 11,
+      "id": "I24-11-BOARD3",
+      "name": "Phòng HĐQT 3",
+      "bounds": [
+        18,
+        -1.6,
+        23.5,
+        9.3
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "S",
+          20.75
+        ]
+      ],
+      "source": "KT 7005",
+      "cells": [
+        [
+          18,
+          2.3,
+          23.5,
+          9.3
+        ]
+      ]
+    },
+    {
+      "level": 11,
+      "id": "I24-11-BOARD3-REST",
+      "name": "Phòng nghỉ · HĐQT 3",
+      "bounds": [
+        18,
+        -1.5,
+        21.3,
+        2.3
+      ],
+      "type": "bed",
+      "doors": [
+        [
+          "S",
+          18.65
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 11,
+      "id": "I24-11-SECRETARY",
+      "name": "Phòng thư ký",
+      "bounds": [
+        13.5,
+        15.1,
+        18.5,
+        22.05
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "N",
+          16
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 11,
+      "id": "I24-11-MEETING",
+      "name": "Phòng họp HĐQT",
+      "bounds": [
+        18.5,
+        15.1,
+        23.5,
+        22.05
+      ],
+      "type": "meeting",
+      "doors": [
+        [
+          "N",
+          21
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 7,
+      "id": "I24-7-SERVICE",
+      "name": "Phòng phục vụ",
+      "bounds": [
+        13.4,
+        11.9,
+        15.35,
+        14.75
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "E",
+          12.8
+        ]
+      ],
+      "source": "KT 7004",
+      "waterHost": true
+    },
+    {
+      "level": 7,
+      "id": "I24-7-BREAK",
+      "name": "Không gian giải lao",
+      "bounds": [
+        15.35,
+        11.85,
+        23.5,
+        15.1
+      ],
+      "type": "circulation",
+      "doors": [
+        [
+          "N",
+          18.7
+        ],
+        [
+          "S",
+          18.5
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 7,
+      "id": "I24-7-MEETING",
+      "name": "Phòng họp",
+      "bounds": [
+        13.5,
+        15.1,
+        23.5,
+        22.05
+      ],
+      "type": "meeting",
+      "doors": [
+        [
+          "N",
+          18.5
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 8,
+      "id": "I24-8-SERVICE",
+      "name": "Phòng phục vụ",
+      "bounds": [
+        13.4,
+        11.9,
+        15.35,
+        14.75
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "E",
+          12.8
+        ]
+      ],
+      "source": "KT 7004",
+      "waterHost": true
+    },
+    {
+      "level": 8,
+      "id": "I24-8-BREAK",
+      "name": "Không gian giải lao",
+      "bounds": [
+        15.35,
+        11.85,
+        23.5,
+        15.1
+      ],
+      "type": "circulation",
+      "doors": [
+        [
+          "N",
+          18.7
+        ],
+        [
+          "S",
+          18.5
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 8,
+      "id": "I24-8-DVKT",
+      "name": "Phòng TTBTTĐ và DVKT",
+      "bounds": [
+        13.5,
+        15.1,
+        23.5,
+        22.05
+      ],
+      "type": "office",
+      "doors": [
+        [
+          "N",
+          18.5
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 9,
+      "id": "I24-9-SERVICE",
+      "name": "Phòng phục vụ",
+      "bounds": [
+        13.4,
+        11.9,
+        15.35,
+        14.75
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "E",
+          12.8
+        ]
+      ],
+      "source": "KT 7004",
+      "waterHost": true
+    },
+    {
+      "level": 9,
+      "id": "I24-9-BREAK",
+      "name": "Không gian giải lao",
+      "bounds": [
+        15.35,
+        11.85,
+        23.5,
+        15.1
+      ],
+      "type": "circulation",
+      "doors": [
+        [
+          "N",
+          18.7
+        ],
+        [
+          "S",
+          16
+        ],
+        [
+          "S",
+          21
+        ]
+      ],
+      "source": "KT 7004"
+    },
+    {
+      "level": 10,
+      "id": "I24-10-SERVICE",
+      "name": "Phòng phục vụ",
+      "bounds": [
+        13.4,
+        11.9,
+        15.35,
+        14.75
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "E",
+          12.8
+        ]
+      ],
+      "source": "KT 7005",
+      "waterHost": true
+    },
+    {
+      "level": 10,
+      "id": "I24-10-BREAK",
+      "name": "Không gian giải lao",
+      "bounds": [
+        15.35,
+        11.85,
+        23.5,
+        15.1
+      ],
+      "type": "circulation",
+      "doors": [
+        [
+          "N",
+          18.7
+        ],
+        [
+          "S",
+          18.5
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 10,
+      "id": "I24-10-MEETING",
+      "name": "Phòng họp",
+      "bounds": [
+        13.5,
+        15.1,
+        23.5,
+        22.05
+      ],
+      "type": "meeting",
+      "doors": [
+        [
+          "N",
+          18.5
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 11,
+      "id": "I24-11-SERVICE",
+      "name": "Phòng phục vụ",
+      "bounds": [
+        13.4,
+        11.9,
+        15.35,
+        14.75
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "E",
+          12.8
+        ]
+      ],
+      "source": "KT 7005",
+      "waterHost": true
+    },
+    {
+      "level": 11,
+      "id": "I24-11-BREAK",
+      "name": "Không gian giải lao",
+      "bounds": [
+        15.35,
+        11.85,
+        23.5,
+        15.1
+      ],
+      "type": "circulation",
+      "doors": [
+        [
+          "N",
+          18.7
+        ],
+        [
+          "S",
+          16
+        ],
+        [
+          "S",
+          21
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 12,
+      "id": "I24-12-GUEST",
+      "name": "Phòng khách",
+      "bounds": [
+        0.1,
+        -1.6,
+        9.6,
+        3.4
+      ],
+      "type": "lounge",
+      "doors": [
+        [
+          "S",
+          5.3
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 12,
+      "id": "I24-12-SERVICE",
+      "name": "Phòng phục vụ",
+      "bounds": [
+        9.6,
+        -1.6,
+        11.4,
+        3.4
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "S",
+          10.5
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 12,
+      "id": "I24-12-BACKSTAGE",
+      "name": "Phòng kỹ thuật sân khấu · Hậu cần",
+      "bounds": [
+        11.4,
+        -1.6,
+        13.4,
+        3.4
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "S",
+          12.4
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 12,
+      "id": "I24-12-FOYER",
+      "name": "Sảnh giải lao",
+      "bounds": [
+        0.1,
+        3.4,
+        13.4,
+        11.7
+      ],
+      "type": "circulation",
+      "doors": [
+        [
+          "E",
+          6.5
+        ],
+        [
+          "S",
+          6.6
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 12,
+      "id": "I24-12-AUDITORIUM",
+      "name": "Phòng hội nghị · 168 chỗ",
+      "bounds": [
+        13.4,
+        -1.6,
+        23.5,
+        22.05
+      ],
+      "type": "hall",
+      "doors": [
+        [
+          "W",
+          5.8
+        ],
+        [
+          "W",
+          10.1
+        ],
+        [
+          "W",
+          15
+        ]
+      ],
+      "source": "KT 7005"
+    },
+    {
+      "level": 13,
+      "id": "I24-13-TECH",
+      "name": "Phòng kỹ thuật mái",
+      "bounds": [
+        0.2,
+        17.4,
+        5.55,
+        22
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "E",
+          20.5
+        ]
+      ],
+      "source": "KT 7005",
+      "height": 1.6
+    },
+    {
+      "level": 13,
+      "id": "I24-13-ELEC",
+      "name": "Phòng kỹ thuật điện tum",
+      "bounds": [
+        8.3,
+        17.4,
+        10.75,
+        22
+      ],
+      "type": "technical",
+      "doors": [
+        [
+          "W",
+          20
+        ]
+      ],
+      "source": "KT 7005",
+      "height": 1.6
+    }
+  ],
+  "layouts": [
+    {
+      "id": "I24-0-STORE-A-F0",
+      "level": 0,
+      "room": "I24-0-STORE-A",
+      "kind": "shelf",
+      "x": 1.525,
+      "z": 18.6,
+      "yaw": 0,
+      "source": "KT 7001",
+      "w": 1.9,
+      "d": 0.45,
+      "h": 1.65,
+      "books": false
+    },
+    {
+      "id": "I24-0-STORE-A-F1",
+      "level": 0,
+      "room": "I24-0-STORE-A",
+      "kind": "shelf",
+      "x": 1.525,
+      "z": 20.4,
+      "yaw": 0,
+      "source": "KT 7001",
+      "w": 1.9,
+      "d": 0.45,
+      "h": 1.65,
+      "books": false
+    },
+    {
+      "id": "I24-0-STORE-B-F0",
+      "level": 0,
+      "room": "I24-0-STORE-B",
+      "kind": "shelf",
+      "x": 4.275,
+      "z": 18.6,
+      "yaw": 0,
+      "source": "KT 7001",
+      "w": 1.9,
+      "d": 0.45,
+      "h": 1.65,
+      "books": false
+    },
+    {
+      "id": "I24-0-STORE-B-F1",
+      "level": 0,
+      "room": "I24-0-STORE-B",
+      "kind": "shelf",
+      "x": 4.275,
+      "z": 20.4,
+      "yaw": 0,
+      "source": "KT 7001",
+      "w": 1.9,
+      "d": 0.45,
+      "h": 1.65,
+      "books": false
+    },
+    {
+      "id": "I24-1-LOBBY-F0",
+      "level": 1,
+      "room": "I24-1-LOBBY",
+      "kind": "reception",
+      "x": 5.9,
+      "z": 2,
+      "yaw": 0,
+      "source": "KT 7002",
+      "w": 4.8,
+      "d": 1.05
+    },
+    {
+      "id": "I24-1-LOBBY-F1",
+      "level": 1,
+      "room": "I24-1-LOBBY",
+      "kind": "chair",
+      "x": 4.6,
+      "z": 1.05,
+      "yaw": 0,
+      "source": "KT 7002",
+      "office": true
+    },
+    {
+      "id": "I24-1-LOBBY-F2",
+      "level": 1,
+      "room": "I24-1-LOBBY",
+      "kind": "chair",
+      "x": 5.9,
+      "z": 1.05,
+      "yaw": 0,
+      "source": "KT 7002",
+      "office": true
+    },
+    {
+      "id": "I24-1-LOBBY-F3",
+      "level": 1,
+      "room": "I24-1-LOBBY",
+      "kind": "chair",
+      "x": 7.2,
+      "z": 1.05,
+      "yaw": 0,
+      "source": "KT 7002",
+      "office": true
+    },
+    {
+      "id": "I24-1-CEREMONIAL-F0",
+      "level": 1,
+      "room": "I24-1-CEREMONIAL",
+      "kind": "armchair",
+      "x": 15.3,
+      "z": 1.4,
+      "yaw": 0,
+      "source": "KT 7002"
+    },
+    {
+      "id": "I24-1-CEREMONIAL-F1",
+      "level": 1,
+      "room": "I24-1-CEREMONIAL",
+      "kind": "armchair",
+      "x": 17.2,
+      "z": 1.4,
+      "yaw": 0,
+      "source": "KT 7002"
+    },
+    {
+      "id": "I24-1-CEREMONIAL-F2",
+      "level": 1,
+      "room": "I24-1-CEREMONIAL",
+      "kind": "armchair",
+      "x": 19.1,
+      "z": 1.4,
+      "yaw": 0,
+      "source": "KT 7002"
+    },
+    {
+      "id": "I24-1-CEREMONIAL-F3",
+      "level": 1,
+      "room": "I24-1-CEREMONIAL",
+      "kind": "armchair",
+      "x": 21,
+      "z": 1.4,
+      "yaw": 0,
+      "source": "KT 7002"
+    },
+    {
+      "id": "I24-1-CEREMONIAL-F4",
+      "level": 1,
+      "room": "I24-1-CEREMONIAL",
+      "kind": "armchair",
+      "x": 22.1,
+      "z": 3.5,
+      "yaw": -1.5707963267948966,
+      "source": "KT 7002"
+    },
+    {
+      "id": "I24-1-CEREMONIAL-F5",
+      "level": 1,
+      "room": "I24-1-CEREMONIAL",
+      "kind": "armchair",
+      "x": 22.1,
+      "z": 5.2,
+      "yaw": -1.5707963267948966,
+      "source": "KT 7002"
+    },
+    {
+      "id": "I24-1-CEREMONIAL-F6",
+      "level": 1,
+      "room": "I24-1-CEREMONIAL",
+      "kind": "armchair",
+      "x": 22.1,
+      "z": 6.9,
+      "yaw": -1.5707963267948966,
+      "source": "KT 7002"
+    },
+    {
+      "id": "I24-1-CEREMONIAL-F7",
+      "level": 1,
+      "room": "I24-1-CEREMONIAL",
+      "kind": "coffee",
+      "x": 18.7,
+      "z": 4.3,
+      "yaw": 0,
+      "source": "KT 7002",
+      "w": 2.6,
+      "d": 1
+    },
+    {
+      "id": "I24-1-CONTROL-F0",
+      "level": 1,
+      "room": "I24-1-CONTROL",
+      "kind": "desk",
+      "x": 17.2,
+      "z": 14,
+      "yaw": 3.141592653589793,
+      "source": "KT 7002",
+      "visitors": 0
+    },
+    {
+      "id": "I24-1-CONTROL-F1",
+      "level": 1,
+      "room": "I24-1-CONTROL",
+      "kind": "desk",
+      "x": 19.4,
+      "z": 14,
+      "yaw": 3.141592653589793,
+      "source": "KT 7002",
+      "visitors": 0
+    },
+    {
+      "id": "I24-1-CONTROL-F2",
+      "level": 1,
+      "room": "I24-1-CONTROL",
+      "kind": "desk",
+      "x": 21.6,
+      "z": 14,
+      "yaw": 3.141592653589793,
+      "source": "KT 7002",
+      "visitors": 0
+    },
+    {
+      "id": "I24-1-CONTROL-F3",
+      "level": 1,
+      "room": "I24-1-CONTROL",
+      "kind": "controlWall",
+      "x": 19.4,
+      "z": 12.05,
+      "yaw": 0,
+      "source": "KT 7002",
+      "w": 6.4
+    },
+    {
+      "id": "I24-2-TRADITION-F0",
+      "level": 2,
+      "room": "I24-2-TRADITION",
+      "kind": "displayIsland",
+      "x": 6.5,
+      "z": 3.8,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 4.6,
+      "d": 3
+    },
+    {
+      "id": "I24-2-TRADITION-F1",
+      "level": 2,
+      "room": "I24-2-TRADITION",
+      "kind": "displayCabinet",
+      "x": 1.4,
+      "z": -0.6,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 2.4
+    },
+    {
+      "id": "I24-2-TRADITION-F2",
+      "level": 2,
+      "room": "I24-2-TRADITION",
+      "kind": "displayCabinet",
+      "x": 4.2,
+      "z": -0.6,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 2.4
+    },
+    {
+      "id": "I24-2-TRADITION-F3",
+      "level": 2,
+      "room": "I24-2-TRADITION",
+      "kind": "displayCabinet",
+      "x": 7.3,
+      "z": -0.6,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 2.4
+    },
+    {
+      "id": "I24-2-TRADITION-F4",
+      "level": 2,
+      "room": "I24-2-TRADITION",
+      "kind": "displayCabinet",
+      "x": 10.4,
+      "z": -0.6,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 2.4
+    },
+    {
+      "id": "I24-2-TRADITION-F5",
+      "level": 2,
+      "room": "I24-2-TRADITION",
+      "kind": "displayCabinet",
+      "x": 12.6,
+      "z": 2.2,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7003",
+      "w": 2.2
+    },
+    {
+      "id": "I24-2-TRADITION-F6",
+      "level": 2,
+      "room": "I24-2-TRADITION",
+      "kind": "displayCabinet",
+      "x": 12.6,
+      "z": 5.3,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7003",
+      "w": 2.2
+    },
+    {
+      "id": "I24-2-TRADITION-F7",
+      "level": 2,
+      "room": "I24-2-TRADITION",
+      "kind": "displayCabinet",
+      "x": 12.6,
+      "z": 7.6,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7003",
+      "w": 2.2
+    },
+    {
+      "id": "I24-2-TRAINING-F0",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 15,
+      "z": 0.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F1",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 18.2,
+      "z": 0.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F2",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 21.4,
+      "z": 0.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F3",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 15,
+      "z": 1.95,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F4",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 18.2,
+      "z": 1.95,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F5",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 21.4,
+      "z": 1.95,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F6",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 15,
+      "z": 3.7,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F7",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 18.2,
+      "z": 3.7,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F8",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 21.4,
+      "z": 3.7,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F9",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 15,
+      "z": 5.45,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F10",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 18.2,
+      "z": 5.45,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F11",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 21.4,
+      "z": 5.45,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F12",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 15,
+      "z": 7.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F13",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 18.2,
+      "z": 7.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F14",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "trainingBench",
+      "x": 21.4,
+      "z": 7.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "w": 2.3,
+      "seats": 2
+    },
+    {
+      "id": "I24-2-TRAINING-F15",
+      "level": 2,
+      "room": "I24-2-TRAINING",
+      "kind": "board",
+      "x": 18.5,
+      "z": -1.35,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 4.2
+    },
+    {
+      "id": "I24-2-MED-F0",
+      "level": 2,
+      "room": "I24-2-MED",
+      "kind": "examBed",
+      "x": 17.3,
+      "z": 15.5,
+      "yaw": 0,
+      "source": "KT 7003"
+    },
+    {
+      "id": "I24-2-MED-F1",
+      "level": 2,
+      "room": "I24-2-MED",
+      "kind": "desk",
+      "x": 16.35,
+      "z": 13.75,
+      "yaw": 0,
+      "source": "KT 7003",
+      "visitors": 0
+    },
+    {
+      "id": "I24-2-PARTY-F0",
+      "level": 2,
+      "room": "I24-2-PARTY",
+      "kind": "meeting",
+      "x": 21.1,
+      "z": 17,
+      "yaw": 0,
+      "source": "KT 7003",
+      "seats": 10,
+      "w": 1.25,
+      "d": 4.6
+    },
+    {
+      "id": "I24-3-LAB-F0",
+      "level": 3,
+      "room": "I24-3-LAB",
+      "kind": "labCabinet",
+      "x": 2.2,
+      "z": 0.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.5,
+      "d": 2.15,
+      "h": 1.85
+    },
+    {
+      "id": "I24-3-LAB-F1",
+      "level": 3,
+      "room": "I24-3-LAB",
+      "kind": "labCabinet",
+      "x": 2.2,
+      "z": 3.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.5,
+      "d": 2.15,
+      "h": 1.85
+    },
+    {
+      "id": "I24-3-LAB-F2",
+      "level": 3,
+      "room": "I24-3-LAB",
+      "kind": "labCabinet",
+      "x": 2.2,
+      "z": 6.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.5,
+      "d": 2.15,
+      "h": 1.85
+    },
+    {
+      "id": "I24-3-LAB-F3",
+      "level": 3,
+      "room": "I24-3-LAB",
+      "kind": "labCabinet",
+      "x": 6.6,
+      "z": 0.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.5,
+      "d": 2.15,
+      "h": 1.85
+    },
+    {
+      "id": "I24-3-LAB-F4",
+      "level": 3,
+      "room": "I24-3-LAB",
+      "kind": "labCabinet",
+      "x": 6.6,
+      "z": 3.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.5,
+      "d": 2.15,
+      "h": 1.85
+    },
+    {
+      "id": "I24-3-LAB-F5",
+      "level": 3,
+      "room": "I24-3-LAB",
+      "kind": "labCabinet",
+      "x": 6.6,
+      "z": 6.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.5,
+      "d": 2.15,
+      "h": 1.85
+    },
+    {
+      "id": "I24-3-LAB-F6",
+      "level": 3,
+      "room": "I24-3-LAB",
+      "kind": "labCabinet",
+      "x": 11,
+      "z": 0.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.5,
+      "d": 2.15,
+      "h": 1.85
+    },
+    {
+      "id": "I24-3-LAB-F7",
+      "level": 3,
+      "room": "I24-3-LAB",
+      "kind": "labCabinet",
+      "x": 11,
+      "z": 3.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.5,
+      "d": 2.15,
+      "h": 1.85
+    },
+    {
+      "id": "I24-3-LAB-F8",
+      "level": 3,
+      "room": "I24-3-LAB",
+      "kind": "labCabinet",
+      "x": 11,
+      "z": 6.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.5,
+      "d": 2.15,
+      "h": 1.85
+    },
+    {
+      "id": "I24-3-FUTURE-F0",
+      "level": 3,
+      "room": "I24-3-FUTURE",
+      "kind": "shelf",
+      "x": 15,
+      "z": 0.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.15,
+      "h": 1.85,
+      "books": false
+    },
+    {
+      "id": "I24-3-FUTURE-F1",
+      "level": 3,
+      "room": "I24-3-FUTURE",
+      "kind": "shelf",
+      "x": 15,
+      "z": 3.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.15,
+      "h": 1.85,
+      "books": false
+    },
+    {
+      "id": "I24-3-FUTURE-F2",
+      "level": 3,
+      "room": "I24-3-FUTURE",
+      "kind": "shelf",
+      "x": 15,
+      "z": 6.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.15,
+      "h": 1.85,
+      "books": false
+    },
+    {
+      "id": "I24-3-FUTURE-F3",
+      "level": 3,
+      "room": "I24-3-FUTURE",
+      "kind": "shelf",
+      "x": 18.5,
+      "z": 0.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.15,
+      "h": 1.85,
+      "books": false
+    },
+    {
+      "id": "I24-3-FUTURE-F4",
+      "level": 3,
+      "room": "I24-3-FUTURE",
+      "kind": "shelf",
+      "x": 18.5,
+      "z": 3.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.15,
+      "h": 1.85,
+      "books": false
+    },
+    {
+      "id": "I24-3-FUTURE-F5",
+      "level": 3,
+      "room": "I24-3-FUTURE",
+      "kind": "shelf",
+      "x": 18.5,
+      "z": 6.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.15,
+      "h": 1.85,
+      "books": false
+    },
+    {
+      "id": "I24-3-FUTURE-F6",
+      "level": 3,
+      "room": "I24-3-FUTURE",
+      "kind": "shelf",
+      "x": 22,
+      "z": 0.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.15,
+      "h": 1.85,
+      "books": false
+    },
+    {
+      "id": "I24-3-FUTURE-F7",
+      "level": 3,
+      "room": "I24-3-FUTURE",
+      "kind": "shelf",
+      "x": 22,
+      "z": 3.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.15,
+      "h": 1.85,
+      "books": false
+    },
+    {
+      "id": "I24-3-FUTURE-F8",
+      "level": 3,
+      "room": "I24-3-FUTURE",
+      "kind": "shelf",
+      "x": 22,
+      "z": 6.2,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.15,
+      "h": 1.85,
+      "books": false
+    },
+    {
+      "id": "I24-3-LIBRARY-F0",
+      "level": 3,
+      "room": "I24-3-LIBRARY",
+      "kind": "shelf",
+      "x": 15.1,
+      "z": 13.8,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.3,
+      "h": 1.85,
+      "books": true
+    },
+    {
+      "id": "I24-3-LIBRARY-F1",
+      "level": 3,
+      "room": "I24-3-LIBRARY",
+      "kind": "shelf",
+      "x": 15.1,
+      "z": 16.7,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.3,
+      "h": 1.85,
+      "books": true
+    },
+    {
+      "id": "I24-3-LIBRARY-F2",
+      "level": 3,
+      "room": "I24-3-LIBRARY",
+      "kind": "shelf",
+      "x": 15.1,
+      "z": 19.9,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.3,
+      "h": 1.85,
+      "books": true
+    },
+    {
+      "id": "I24-3-LIBRARY-F3",
+      "level": 3,
+      "room": "I24-3-LIBRARY",
+      "kind": "shelf",
+      "x": 18.5,
+      "z": 13.8,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.3,
+      "h": 1.85,
+      "books": true
+    },
+    {
+      "id": "I24-3-LIBRARY-F4",
+      "level": 3,
+      "room": "I24-3-LIBRARY",
+      "kind": "shelf",
+      "x": 18.5,
+      "z": 16.7,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.3,
+      "h": 1.85,
+      "books": true
+    },
+    {
+      "id": "I24-3-LIBRARY-F5",
+      "level": 3,
+      "room": "I24-3-LIBRARY",
+      "kind": "shelf",
+      "x": 18.5,
+      "z": 19.9,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.3,
+      "h": 1.85,
+      "books": true
+    },
+    {
+      "id": "I24-3-LIBRARY-F6",
+      "level": 3,
+      "room": "I24-3-LIBRARY",
+      "kind": "shelf",
+      "x": 21.9,
+      "z": 13.8,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.3,
+      "h": 1.85,
+      "books": true
+    },
+    {
+      "id": "I24-3-LIBRARY-F7",
+      "level": 3,
+      "room": "I24-3-LIBRARY",
+      "kind": "shelf",
+      "x": 21.9,
+      "z": 16.7,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.3,
+      "h": 1.85,
+      "books": true
+    },
+    {
+      "id": "I24-3-LIBRARY-F8",
+      "level": 3,
+      "room": "I24-3-LIBRARY",
+      "kind": "shelf",
+      "x": 21.9,
+      "z": 19.9,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.4,
+      "d": 2.3,
+      "h": 1.85,
+      "books": true
+    },
+    {
+      "id": "I24-4-REST1A-F0",
+      "level": 4,
+      "room": "I24-4-REST1A",
+      "kind": "bed",
+      "x": 1.6,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-REST1A-F1",
+      "level": 4,
+      "room": "I24-4-REST1A",
+      "kind": "bed",
+      "x": 3.4,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-REST1B-F0",
+      "level": 4,
+      "room": "I24-4-REST1B",
+      "kind": "bed",
+      "x": 5.6,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-REST1B-F1",
+      "level": 4,
+      "room": "I24-4-REST1B",
+      "kind": "bed",
+      "x": 7.8,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-LIVING1-F0",
+      "level": 4,
+      "room": "I24-4-LIVING1",
+      "kind": "sofa",
+      "x": 3.4,
+      "z": 4.7,
+      "yaw": 0,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-4-LIVING1-F1",
+      "level": 4,
+      "room": "I24-4-LIVING1",
+      "kind": "sofa",
+      "x": 3.4,
+      "z": 7.3,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-4-LIVING1-F2",
+      "level": 4,
+      "room": "I24-4-LIVING1",
+      "kind": "coffee",
+      "x": 3.4,
+      "z": 6,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.25,
+      "d": 0.65
+    },
+    {
+      "id": "I24-4-LIVING1-F3",
+      "level": 4,
+      "room": "I24-4-LIVING1",
+      "kind": "meeting",
+      "x": 7.1,
+      "z": 6.1,
+      "yaw": 0,
+      "source": "KT 7003",
+      "seats": 4,
+      "w": 1,
+      "d": 1.5
+    },
+    {
+      "id": "I24-4-WOMEN-F0",
+      "level": 4,
+      "room": "I24-4-WOMEN",
+      "kind": "bed",
+      "x": 9.9,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-WOMEN-F1",
+      "level": 4,
+      "room": "I24-4-WOMEN",
+      "kind": "bed",
+      "x": 11.7,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-WOMEN-F2",
+      "level": 4,
+      "room": "I24-4-WOMEN",
+      "kind": "bed",
+      "x": 9.9,
+      "z": 5,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-WOMEN-F3",
+      "level": 4,
+      "room": "I24-4-WOMEN",
+      "kind": "bed",
+      "x": 11.7,
+      "z": 5,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-REST2A-F0",
+      "level": 4,
+      "room": "I24-4-REST2A",
+      "kind": "bed",
+      "x": 14.7,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-REST2A-F1",
+      "level": 4,
+      "room": "I24-4-REST2A",
+      "kind": "bed",
+      "x": 17.1,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-REST2B-F0",
+      "level": 4,
+      "room": "I24-4-REST2B",
+      "kind": "bed",
+      "x": 19.7,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-REST2B-F1",
+      "level": 4,
+      "room": "I24-4-REST2B",
+      "kind": "bed",
+      "x": 22.2,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-4-LIVING2-F0",
+      "level": 4,
+      "room": "I24-4-LIVING2",
+      "kind": "sofa",
+      "x": 16.1,
+      "z": 4.7,
+      "yaw": 0,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-4-LIVING2-F1",
+      "level": 4,
+      "room": "I24-4-LIVING2",
+      "kind": "sofa",
+      "x": 16.1,
+      "z": 7.3,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-4-LIVING2-F2",
+      "level": 4,
+      "room": "I24-4-LIVING2",
+      "kind": "coffee",
+      "x": 16.1,
+      "z": 6,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.25,
+      "d": 0.65
+    },
+    {
+      "id": "I24-4-LIVING2-F3",
+      "level": 4,
+      "room": "I24-4-LIVING2",
+      "kind": "meeting",
+      "x": 21,
+      "z": 6.1,
+      "yaw": 0,
+      "source": "KT 7003",
+      "seats": 4,
+      "w": 1.05,
+      "d": 1.6
+    },
+    {
+      "id": "I24-4-LIVING3-F0",
+      "level": 4,
+      "room": "I24-4-LIVING3",
+      "kind": "meeting",
+      "x": 18.5,
+      "z": 14.1,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7003",
+      "seats": 14,
+      "w": 1.4,
+      "d": 7
+    },
+    {
+      "id": "I24-4-LIVING3-F1",
+      "level": 4,
+      "room": "I24-4-LIVING3",
+      "kind": "sofa",
+      "x": 16.1,
+      "z": 18,
+      "yaw": 0,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-4-LIVING3-F2",
+      "level": 4,
+      "room": "I24-4-LIVING3",
+      "kind": "sofa",
+      "x": 16.1,
+      "z": 20.6,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-4-LIVING3-F3",
+      "level": 4,
+      "room": "I24-4-LIVING3",
+      "kind": "coffee",
+      "x": 16.1,
+      "z": 19.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.25,
+      "d": 0.65
+    },
+    {
+      "id": "I24-4-LIVING3-F4",
+      "level": 4,
+      "room": "I24-4-LIVING3",
+      "kind": "sofa",
+      "x": 21,
+      "z": 18,
+      "yaw": 0,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-4-LIVING3-F5",
+      "level": 4,
+      "room": "I24-4-LIVING3",
+      "kind": "sofa",
+      "x": 21,
+      "z": 20.6,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-4-LIVING3-F6",
+      "level": 4,
+      "room": "I24-4-LIVING3",
+      "kind": "coffee",
+      "x": 21,
+      "z": 19.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.25,
+      "d": 0.65
+    },
+    {
+      "id": "I24-5-REST1A-F0",
+      "level": 5,
+      "room": "I24-5-REST1A",
+      "kind": "bed",
+      "x": 1.6,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-REST1A-F1",
+      "level": 5,
+      "room": "I24-5-REST1A",
+      "kind": "bed",
+      "x": 3.4,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-REST1B-F0",
+      "level": 5,
+      "room": "I24-5-REST1B",
+      "kind": "bed",
+      "x": 5.6,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-REST1B-F1",
+      "level": 5,
+      "room": "I24-5-REST1B",
+      "kind": "bed",
+      "x": 7.8,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-LIVING1-F0",
+      "level": 5,
+      "room": "I24-5-LIVING1",
+      "kind": "sofa",
+      "x": 3.4,
+      "z": 4.7,
+      "yaw": 0,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-5-LIVING1-F1",
+      "level": 5,
+      "room": "I24-5-LIVING1",
+      "kind": "sofa",
+      "x": 3.4,
+      "z": 7.3,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-5-LIVING1-F2",
+      "level": 5,
+      "room": "I24-5-LIVING1",
+      "kind": "coffee",
+      "x": 3.4,
+      "z": 6,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.25,
+      "d": 0.65
+    },
+    {
+      "id": "I24-5-LIVING1-F3",
+      "level": 5,
+      "room": "I24-5-LIVING1",
+      "kind": "meeting",
+      "x": 7.1,
+      "z": 6.1,
+      "yaw": 0,
+      "source": "KT 7003",
+      "seats": 4,
+      "w": 1,
+      "d": 1.5
+    },
+    {
+      "id": "I24-5-WOMEN-F0",
+      "level": 5,
+      "room": "I24-5-WOMEN",
+      "kind": "bed",
+      "x": 9.9,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-WOMEN-F1",
+      "level": 5,
+      "room": "I24-5-WOMEN",
+      "kind": "bed",
+      "x": 11.7,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-WOMEN-F2",
+      "level": 5,
+      "room": "I24-5-WOMEN",
+      "kind": "bed",
+      "x": 9.9,
+      "z": 5,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-WOMEN-F3",
+      "level": 5,
+      "room": "I24-5-WOMEN",
+      "kind": "bed",
+      "x": 11.7,
+      "z": 5,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-REST2A-F0",
+      "level": 5,
+      "room": "I24-5-REST2A",
+      "kind": "bed",
+      "x": 14.7,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-REST2A-F1",
+      "level": 5,
+      "room": "I24-5-REST2A",
+      "kind": "bed",
+      "x": 17.1,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-REST2B-F0",
+      "level": 5,
+      "room": "I24-5-REST2B",
+      "kind": "bed",
+      "x": 19.7,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-REST2B-F1",
+      "level": 5,
+      "room": "I24-5-REST2B",
+      "kind": "bed",
+      "x": 22.2,
+      "z": 0.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-5-LIVING2-F0",
+      "level": 5,
+      "room": "I24-5-LIVING2",
+      "kind": "sofa",
+      "x": 16.1,
+      "z": 4.7,
+      "yaw": 0,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-5-LIVING2-F1",
+      "level": 5,
+      "room": "I24-5-LIVING2",
+      "kind": "sofa",
+      "x": 16.1,
+      "z": 7.3,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-5-LIVING2-F2",
+      "level": 5,
+      "room": "I24-5-LIVING2",
+      "kind": "coffee",
+      "x": 16.1,
+      "z": 6,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.25,
+      "d": 0.65
+    },
+    {
+      "id": "I24-5-LIVING2-F3",
+      "level": 5,
+      "room": "I24-5-LIVING2",
+      "kind": "meeting",
+      "x": 21,
+      "z": 6.1,
+      "yaw": 0,
+      "source": "KT 7003",
+      "seats": 4,
+      "w": 1.05,
+      "d": 1.6
+    },
+    {
+      "id": "I24-5-LIVING3-F0",
+      "level": 5,
+      "room": "I24-5-LIVING3",
+      "kind": "meeting",
+      "x": 18.5,
+      "z": 14.1,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7003",
+      "seats": 14,
+      "w": 1.4,
+      "d": 7
+    },
+    {
+      "id": "I24-5-LIVING3-F1",
+      "level": 5,
+      "room": "I24-5-LIVING3",
+      "kind": "sofa",
+      "x": 16.1,
+      "z": 18,
+      "yaw": 0,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-5-LIVING3-F2",
+      "level": 5,
+      "room": "I24-5-LIVING3",
+      "kind": "sofa",
+      "x": 16.1,
+      "z": 20.6,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-5-LIVING3-F3",
+      "level": 5,
+      "room": "I24-5-LIVING3",
+      "kind": "coffee",
+      "x": 16.1,
+      "z": 19.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.25,
+      "d": 0.65
+    },
+    {
+      "id": "I24-5-LIVING3-F4",
+      "level": 5,
+      "room": "I24-5-LIVING3",
+      "kind": "sofa",
+      "x": 21,
+      "z": 18,
+      "yaw": 0,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-5-LIVING3-F5",
+      "level": 5,
+      "room": "I24-5-LIVING3",
+      "kind": "sofa",
+      "x": 21,
+      "z": 20.6,
+      "yaw": 3.141592653589793,
+      "source": "KT 7003",
+      "size": 2.1
+    },
+    {
+      "id": "I24-5-LIVING3-F6",
+      "level": 5,
+      "room": "I24-5-LIVING3",
+      "kind": "coffee",
+      "x": 21,
+      "z": 19.3,
+      "yaw": 0,
+      "source": "KT 7003",
+      "w": 1.25,
+      "d": 0.65
+    },
+    {
+      "id": "I24-6-DINING-F0",
+      "level": 6,
+      "room": "I24-6-DINING",
+      "kind": "meeting",
+      "x": 3,
+      "z": 1.1,
+      "yaw": 0,
+      "source": "KT 7004",
+      "seats": 6,
+      "w": 1.25,
+      "d": 2.5
+    },
+    {
+      "id": "I24-6-DINING-F1",
+      "level": 6,
+      "room": "I24-6-DINING",
+      "kind": "meeting",
+      "x": 3,
+      "z": 6,
+      "yaw": 0,
+      "source": "KT 7004",
+      "seats": 6,
+      "w": 1.25,
+      "d": 2.5
+    },
+    {
+      "id": "I24-6-DINING-F2",
+      "level": 6,
+      "room": "I24-6-DINING",
+      "kind": "meeting",
+      "x": 9,
+      "z": 1.1,
+      "yaw": 0,
+      "source": "KT 7004",
+      "seats": 6,
+      "w": 1.25,
+      "d": 2.5
+    },
+    {
+      "id": "I24-6-DINING-F3",
+      "level": 6,
+      "room": "I24-6-DINING",
+      "kind": "meeting",
+      "x": 9,
+      "z": 6,
+      "yaw": 0,
+      "source": "KT 7004",
+      "seats": 6,
+      "w": 1.25,
+      "d": 2.5
+    },
+    {
+      "id": "I24-6-DINING-F4",
+      "level": 6,
+      "room": "I24-6-DINING",
+      "kind": "meeting",
+      "x": 15.4,
+      "z": 1.1,
+      "yaw": 0,
+      "source": "KT 7004",
+      "seats": 6,
+      "w": 1.25,
+      "d": 2.5
+    },
+    {
+      "id": "I24-6-DINING-F5",
+      "level": 6,
+      "room": "I24-6-DINING",
+      "kind": "meeting",
+      "x": 15.4,
+      "z": 6,
+      "yaw": 0,
+      "source": "KT 7004",
+      "seats": 6,
+      "w": 1.25,
+      "d": 2.5
+    },
+    {
+      "id": "I24-6-KITCHEN-F0",
+      "level": 6,
+      "room": "I24-6-KITCHEN",
+      "kind": "kitchenCounter",
+      "x": 22.9,
+      "z": 3.6,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 0.7,
+      "d": 4.4
+    },
+    {
+      "id": "I24-6-KITCHEN-F1",
+      "level": 6,
+      "room": "I24-6-KITCHEN",
+      "kind": "kitchenIsland",
+      "x": 20.7,
+      "z": 2.3,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 0.8,
+      "d": 2.8
+    },
+    {
+      "id": "I24-6-FOOD-F0",
+      "level": 6,
+      "room": "I24-6-FOOD",
+      "kind": "shelf",
+      "x": 21.1,
+      "z": 7,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 3.8,
+      "d": 0.55,
+      "h": 1.7,
+      "books": false
+    },
+    {
+      "id": "I24-6-SPORT-F0",
+      "level": 6,
+      "room": "I24-6-SPORT",
+      "kind": "pingpong",
+      "x": 15.2,
+      "z": 19,
+      "yaw": 0,
+      "source": "KT 7004"
+    },
+    {
+      "id": "I24-6-SPORT-F1",
+      "level": 6,
+      "room": "I24-6-SPORT",
+      "kind": "benchSeat",
+      "x": 15.2,
+      "z": 13.4,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 2.1
+    },
+    {
+      "id": "I24-6-SPORT-F2",
+      "level": 6,
+      "room": "I24-6-SPORT",
+      "kind": "pingpong",
+      "x": 18.5,
+      "z": 19,
+      "yaw": 0,
+      "source": "KT 7004"
+    },
+    {
+      "id": "I24-6-SPORT-F3",
+      "level": 6,
+      "room": "I24-6-SPORT",
+      "kind": "benchSeat",
+      "x": 18.5,
+      "z": 13.4,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 2.1
+    },
+    {
+      "id": "I24-6-SPORT-F4",
+      "level": 6,
+      "room": "I24-6-SPORT",
+      "kind": "pingpong",
+      "x": 21.8,
+      "z": 19,
+      "yaw": 0,
+      "source": "KT 7004"
+    },
+    {
+      "id": "I24-6-SPORT-F5",
+      "level": 6,
+      "room": "I24-6-SPORT",
+      "kind": "benchSeat",
+      "x": 21.8,
+      "z": 13.4,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 2.1
+    },
+    {
+      "id": "I24-7-CHIEF1-F0",
+      "level": 7,
+      "room": "I24-7-CHIEF1",
+      "kind": "desk",
+      "x": 3.1,
+      "z": 0.4,
+      "yaw": 0,
+      "source": "KT 7004",
+      "visitors": 2
+    },
+    {
+      "id": "I24-7-LDTL-F0",
+      "level": 7,
+      "room": "I24-7-LDTL",
+      "kind": "workBench",
+      "x": 10.1,
+      "z": 0.5,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 3.9,
+      "d": 1.45,
+      "seats": 6
+    },
+    {
+      "id": "I24-7-ADMIN-F0",
+      "level": 7,
+      "room": "I24-7-ADMIN",
+      "kind": "workBench",
+      "x": 2.3,
+      "z": 6.2,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.65,
+      "seats": 6
+    },
+    {
+      "id": "I24-7-ADMIN-F1",
+      "level": 7,
+      "room": "I24-7-ADMIN",
+      "kind": "workBench",
+      "x": 6.7,
+      "z": 6.2,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.65,
+      "seats": 6
+    },
+    {
+      "id": "I24-7-ADMIN-F2",
+      "level": 7,
+      "room": "I24-7-ADMIN",
+      "kind": "workBench",
+      "x": 11.1,
+      "z": 6.2,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.65,
+      "seats": 6
+    },
+    {
+      "id": "I24-7-CHIEF2-F0",
+      "level": 7,
+      "room": "I24-7-CHIEF2",
+      "kind": "desk",
+      "x": 15.5,
+      "z": 0.4,
+      "yaw": 0,
+      "source": "KT 7004",
+      "visitors": 2
+    },
+    {
+      "id": "I24-7-PLANNING-F0",
+      "level": 7,
+      "room": "I24-7-PLANNING",
+      "kind": "workBench",
+      "x": 20.6,
+      "z": 0.5,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.55,
+      "seats": 4
+    },
+    {
+      "id": "I24-7-PLANNING-F1",
+      "level": 7,
+      "room": "I24-7-PLANNING",
+      "kind": "workBench",
+      "x": 15.9,
+      "z": 6.4,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.55,
+      "seats": 4
+    },
+    {
+      "id": "I24-7-PLANNING-F2",
+      "level": 7,
+      "room": "I24-7-PLANNING",
+      "kind": "workBench",
+      "x": 21,
+      "z": 6.4,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.55,
+      "seats": 4
+    },
+    {
+      "id": "I24-8-REPAIR-F0",
+      "level": 8,
+      "room": "I24-8-REPAIR",
+      "kind": "workBench",
+      "x": 2.85,
+      "z": 1.1,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.8,
+      "seats": 6
+    },
+    {
+      "id": "I24-8-REPAIR-F1",
+      "level": 8,
+      "room": "I24-8-REPAIR",
+      "kind": "workBench",
+      "x": 2.85,
+      "z": 6.1,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.8,
+      "seats": 6
+    },
+    {
+      "id": "I24-8-ELECTRIC-F0",
+      "level": 8,
+      "room": "I24-8-ELECTRIC",
+      "kind": "workBench",
+      "x": 9.5,
+      "z": 0.5,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 5,
+      "seats": 6
+    },
+    {
+      "id": "I24-8-OPERATION-F0",
+      "level": 8,
+      "room": "I24-8-OPERATION",
+      "kind": "workBench",
+      "x": 7.8,
+      "z": 6.3,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.65,
+      "seats": 6
+    },
+    {
+      "id": "I24-8-OPERATION-F1",
+      "level": 8,
+      "room": "I24-8-OPERATION",
+      "kind": "workBench",
+      "x": 11.2,
+      "z": 6.3,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.65,
+      "seats": 6
+    },
+    {
+      "id": "I24-8-SERVER-F0",
+      "level": 8,
+      "room": "I24-8-SERVER",
+      "kind": "serverRack",
+      "x": 14.2,
+      "z": -0.3,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 0.7,
+      "d": 0.8,
+      "h": 1.9
+    },
+    {
+      "id": "I24-8-SERVER-F1",
+      "level": 8,
+      "room": "I24-8-SERVER",
+      "kind": "serverRack",
+      "x": 15.6,
+      "z": -0.3,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 0.7,
+      "d": 0.8,
+      "h": 1.9
+    },
+    {
+      "id": "I24-8-SERVER-F2",
+      "level": 8,
+      "room": "I24-8-SERVER",
+      "kind": "serverRack",
+      "x": 17,
+      "z": -0.3,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 0.7,
+      "d": 0.8,
+      "h": 1.9
+    },
+    {
+      "id": "I24-8-CHIEF3-F0",
+      "level": 8,
+      "room": "I24-8-CHIEF3",
+      "kind": "desk",
+      "x": 21,
+      "z": -0.3,
+      "yaw": 0,
+      "source": "KT 7004",
+      "visitors": 1
+    },
+    {
+      "id": "I24-8-SAFETY-F0",
+      "level": 8,
+      "room": "I24-8-SAFETY",
+      "kind": "workBench",
+      "x": 15.8,
+      "z": 5.8,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 3.2,
+      "seats": 6
+    },
+    {
+      "id": "I24-8-SAFETY-F1",
+      "level": 8,
+      "room": "I24-8-SAFETY",
+      "kind": "workBench",
+      "x": 20.7,
+      "z": 5.8,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 3.2,
+      "seats": 6
+    },
+    {
+      "id": "I24-9-CASH-F0",
+      "level": 9,
+      "room": "I24-9-CASH",
+      "kind": "desk",
+      "x": 2.1,
+      "z": -0.25,
+      "yaw": 0,
+      "source": "KT 7004",
+      "visitors": 0
+    },
+    {
+      "id": "I24-9-ACCOUNTANT-F0",
+      "level": 9,
+      "room": "I24-9-ACCOUNTANT",
+      "kind": "desk",
+      "x": 2.15,
+      "z": 4.2,
+      "yaw": 0,
+      "source": "KT 7004",
+      "visitors": 2
+    },
+    {
+      "id": "I24-9-ACCOUNTANT-F1",
+      "level": 9,
+      "room": "I24-9-ACCOUNTANT",
+      "kind": "sofa",
+      "x": 2.1,
+      "z": 7.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7004",
+      "size": 1.5
+    },
+    {
+      "id": "I24-9-FINANCE-F0",
+      "level": 9,
+      "room": "I24-9-FINANCE",
+      "kind": "workBench",
+      "x": 6.75,
+      "z": 1.2,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.6,
+      "seats": 6
+    },
+    {
+      "id": "I24-9-FINANCE-F1",
+      "level": 9,
+      "room": "I24-9-FINANCE",
+      "kind": "workBench",
+      "x": 6.75,
+      "z": 6.1,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.6,
+      "seats": 6
+    },
+    {
+      "id": "I24-9-FINANCE-F2",
+      "level": 9,
+      "room": "I24-9-FINANCE",
+      "kind": "workBench",
+      "x": 10.8,
+      "z": 1.2,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.6,
+      "seats": 6
+    },
+    {
+      "id": "I24-9-FINANCE-F3",
+      "level": 9,
+      "room": "I24-9-FINANCE",
+      "kind": "workBench",
+      "x": 10.8,
+      "z": 6.1,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.6,
+      "seats": 6
+    },
+    {
+      "id": "I24-9-PROJECT-F0",
+      "level": 9,
+      "room": "I24-9-PROJECT",
+      "kind": "workBench",
+      "x": 15.8,
+      "z": 1.2,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.6,
+      "seats": 6
+    },
+    {
+      "id": "I24-9-PROJECT-F1",
+      "level": 9,
+      "room": "I24-9-PROJECT",
+      "kind": "workBench",
+      "x": 15.8,
+      "z": 6.1,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.6,
+      "seats": 6
+    },
+    {
+      "id": "I24-9-PROJECT-F2",
+      "level": 9,
+      "room": "I24-9-PROJECT",
+      "kind": "workBench",
+      "x": 21,
+      "z": 1.2,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.6,
+      "seats": 6
+    },
+    {
+      "id": "I24-9-PROJECT-F3",
+      "level": 9,
+      "room": "I24-9-PROJECT",
+      "kind": "workBench",
+      "x": 21,
+      "z": 6.1,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 2.6,
+      "seats": 6
+    },
+    {
+      "id": "I24-9-BKS-MEMBER-F0",
+      "level": 9,
+      "room": "I24-9-BKS-MEMBER",
+      "kind": "desk",
+      "x": 15.8,
+      "z": 18.6,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7004",
+      "visitors": 2
+    },
+    {
+      "id": "I24-9-BKS-CHIEF-F0",
+      "level": 9,
+      "room": "I24-9-BKS-CHIEF",
+      "kind": "desk",
+      "x": 21,
+      "z": 19.4,
+      "yaw": 0,
+      "source": "KT 7004",
+      "visitors": 2
+    },
+    {
+      "id": "I24-9-BKS-CHIEF-F1",
+      "level": 9,
+      "room": "I24-9-BKS-CHIEF",
+      "kind": "sofa",
+      "x": 22.7,
+      "z": 16.8,
+      "yaw": -1.5707963267948966,
+      "source": "KT 7004",
+      "size": 2.1
+    },
+    {
+      "id": "I24-9-BKS-CHIEF-F2",
+      "level": 9,
+      "room": "I24-9-BKS-CHIEF",
+      "kind": "coffee",
+      "x": 21.35,
+      "z": 16.8,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.15,
+      "d": 0.6
+    },
+    {
+      "id": "I24-10-DG1-F0",
+      "level": 10,
+      "room": "I24-10-DG1",
+      "kind": "desk",
+      "x": 3.6,
+      "z": 4.3,
+      "yaw": 0,
+      "source": "KT 7005",
+      "visitors": 2
+    },
+    {
+      "id": "I24-10-DG1-F1",
+      "level": 10,
+      "room": "I24-10-DG1",
+      "kind": "armchair",
+      "x": 1.5500000000000003,
+      "z": 7.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-10-DG1-F2",
+      "level": 10,
+      "room": "I24-10-DG1",
+      "kind": "armchair",
+      "x": 2.85,
+      "z": 7.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-10-DG1-F3",
+      "level": 10,
+      "room": "I24-10-DG1",
+      "kind": "coffee",
+      "x": 2.2,
+      "z": 6.4,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1.1,
+      "d": 0.55
+    },
+    {
+      "id": "I24-10-DG1-REST-F0",
+      "level": 10,
+      "room": "I24-10-DG1-REST",
+      "kind": "bed",
+      "x": 4.875,
+      "z": -0.25,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-10-DG2-F0",
+      "level": 10,
+      "room": "I24-10-DG2",
+      "kind": "desk",
+      "x": 10.2,
+      "z": 4.3,
+      "yaw": 0,
+      "source": "KT 7005",
+      "visitors": 2
+    },
+    {
+      "id": "I24-10-DG2-F1",
+      "level": 10,
+      "room": "I24-10-DG2",
+      "kind": "armchair",
+      "x": 8.65,
+      "z": 7.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-10-DG2-F2",
+      "level": 10,
+      "room": "I24-10-DG2",
+      "kind": "armchair",
+      "x": 9.950000000000001,
+      "z": 7.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-10-DG2-F3",
+      "level": 10,
+      "room": "I24-10-DG2",
+      "kind": "coffee",
+      "x": 9.3,
+      "z": 6.4,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1.1,
+      "d": 0.55
+    },
+    {
+      "id": "I24-10-DG2-REST-F0",
+      "level": 10,
+      "room": "I24-10-DG2-REST",
+      "kind": "bed",
+      "x": 9.125,
+      "z": -0.25,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-10-DG-F0",
+      "level": 10,
+      "room": "I24-10-DG",
+      "kind": "desk",
+      "x": 21.1,
+      "z": 5.2,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7005",
+      "visitors": 2
+    },
+    {
+      "id": "I24-10-DG-REST-F0",
+      "level": 10,
+      "room": "I24-10-DG-REST",
+      "kind": "bed",
+      "x": 20.575,
+      "z": -0.25,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-10-DG-F1",
+      "level": 10,
+      "room": "I24-10-DG",
+      "kind": "sofa",
+      "x": 14.5,
+      "z": 4,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7005",
+      "size": 2.8
+    },
+    {
+      "id": "I24-10-DG-F2",
+      "level": 10,
+      "room": "I24-10-DG",
+      "kind": "sofa",
+      "x": 16,
+      "z": 2.8,
+      "yaw": 0,
+      "source": "KT 7005",
+      "size": 1.7
+    },
+    {
+      "id": "I24-10-DG-F3",
+      "level": 10,
+      "room": "I24-10-DG",
+      "kind": "meeting",
+      "x": 16.4,
+      "z": 7.7,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7005",
+      "seats": 6,
+      "w": 1.05,
+      "d": 2.9
+    },
+    {
+      "id": "I24-11-CHAIR-F0",
+      "level": 11,
+      "room": "I24-11-CHAIR",
+      "kind": "desk",
+      "x": 4.1,
+      "z": 4.7,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7005",
+      "visitors": 2
+    },
+    {
+      "id": "I24-11-CHAIR-F1",
+      "level": 11,
+      "room": "I24-11-CHAIR",
+      "kind": "armchair",
+      "x": 1.75,
+      "z": 7.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-11-CHAIR-F2",
+      "level": 11,
+      "room": "I24-11-CHAIR",
+      "kind": "armchair",
+      "x": 3.05,
+      "z": 7.2,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-11-CHAIR-F3",
+      "level": 11,
+      "room": "I24-11-CHAIR",
+      "kind": "coffee",
+      "x": 2.4,
+      "z": 6.4,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1.1,
+      "d": 0.55
+    },
+    {
+      "id": "I24-11-CHAIR-REST-F0",
+      "level": 11,
+      "room": "I24-11-CHAIR-REST",
+      "kind": "bed",
+      "x": 4.825,
+      "z": -0.25,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-11-BOARD1-F0",
+      "level": 11,
+      "room": "I24-11-BOARD1",
+      "kind": "desk",
+      "x": 9.5,
+      "z": 5.1,
+      "yaw": 0,
+      "source": "KT 7005",
+      "visitors": 2
+    },
+    {
+      "id": "I24-11-BOARD1-F1",
+      "level": 11,
+      "room": "I24-11-BOARD1",
+      "kind": "armchair",
+      "x": 8.85,
+      "z": 8.1,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-11-BOARD1-F2",
+      "level": 11,
+      "room": "I24-11-BOARD1",
+      "kind": "armchair",
+      "x": 10.15,
+      "z": 8.1,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-11-BOARD1-F3",
+      "level": 11,
+      "room": "I24-11-BOARD1",
+      "kind": "coffee",
+      "x": 9.5,
+      "z": 7.3,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1.1,
+      "d": 0.55
+    },
+    {
+      "id": "I24-11-BOARD1-REST-F0",
+      "level": 11,
+      "room": "I24-11-BOARD1-REST",
+      "kind": "bed",
+      "x": 9.075,
+      "z": -0.25,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-11-BOARD2-F0",
+      "level": 11,
+      "room": "I24-11-BOARD2",
+      "kind": "desk",
+      "x": 15.3,
+      "z": 5.8,
+      "yaw": 0,
+      "source": "KT 7005",
+      "visitors": 2
+    },
+    {
+      "id": "I24-11-BOARD2-REST-F0",
+      "level": 11,
+      "room": "I24-11-BOARD2-REST",
+      "kind": "bed",
+      "x": 16.6,
+      "z": -0.25,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-11-BOARD3-F0",
+      "level": 11,
+      "room": "I24-11-BOARD3",
+      "kind": "desk",
+      "x": 20.8,
+      "z": 5.5,
+      "yaw": 0,
+      "source": "KT 7005",
+      "visitors": 2
+    },
+    {
+      "id": "I24-11-BOARD3-REST-F0",
+      "level": 11,
+      "room": "I24-11-BOARD3-REST",
+      "kind": "bed",
+      "x": 19.65,
+      "z": -0.25,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 1,
+      "d": 2
+    },
+    {
+      "id": "I24-11-SECRETARY-F0",
+      "level": 11,
+      "room": "I24-11-SECRETARY",
+      "kind": "desk",
+      "x": 16.1,
+      "z": 18.7,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7005",
+      "visitors": 1
+    },
+    {
+      "id": "I24-11-MEETING-F0",
+      "level": 11,
+      "room": "I24-11-MEETING",
+      "kind": "meeting",
+      "x": 21,
+      "z": 18.5,
+      "yaw": 0,
+      "source": "KT 7005",
+      "seats": 10,
+      "w": 1.6,
+      "d": 4.7
+    },
+    {
+      "id": "I24-7-MEETING-F0",
+      "level": 7,
+      "room": "I24-7-MEETING",
+      "kind": "meeting",
+      "x": 18.5,
+      "z": 18.6,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7004",
+      "seats": 20,
+      "w": 1.65,
+      "d": 7
+    },
+    {
+      "id": "I24-8-DVKT-F0",
+      "level": 8,
+      "room": "I24-8-DVKT",
+      "kind": "workBench",
+      "x": 15.8,
+      "z": 18.7,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 3,
+      "seats": 6
+    },
+    {
+      "id": "I24-8-DVKT-F1",
+      "level": 8,
+      "room": "I24-8-DVKT",
+      "kind": "workBench",
+      "x": 20.9,
+      "z": 18.7,
+      "yaw": 0,
+      "source": "KT 7004",
+      "w": 1.5,
+      "d": 3,
+      "seats": 6
+    },
+    {
+      "id": "I24-10-MEETING-F0",
+      "level": 10,
+      "room": "I24-10-MEETING",
+      "kind": "meeting",
+      "x": 18.5,
+      "z": 18.6,
+      "yaw": 1.5707963267948966,
+      "source": "KT 7005",
+      "seats": 20,
+      "w": 1.65,
+      "d": 7
+    },
+    {
+      "id": "I24-12-GUEST-F0",
+      "level": 12,
+      "room": "I24-12-GUEST",
+      "kind": "armchair",
+      "x": 1.7,
+      "z": 0.8,
+      "yaw": 0,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-GUEST-F1",
+      "level": 12,
+      "room": "I24-12-GUEST",
+      "kind": "armchair",
+      "x": 3.3,
+      "z": 0.8,
+      "yaw": 0,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-GUEST-F2",
+      "level": 12,
+      "room": "I24-12-GUEST",
+      "kind": "armchair",
+      "x": 4.9,
+      "z": 0.8,
+      "yaw": 0,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-GUEST-F3",
+      "level": 12,
+      "room": "I24-12-GUEST",
+      "kind": "armchair",
+      "x": 6.5,
+      "z": 0.8,
+      "yaw": 0,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-GUEST-F4",
+      "level": 12,
+      "room": "I24-12-GUEST",
+      "kind": "armchair",
+      "x": 8.1,
+      "z": 0.8,
+      "yaw": 0,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-GUEST-F5",
+      "level": 12,
+      "room": "I24-12-GUEST",
+      "kind": "coffee",
+      "x": 4.9,
+      "z": 2.15,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 3.6,
+      "d": 0.65
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F0",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "stage",
+      "x": 18.45,
+      "z": 0.6,
+      "yaw": 0,
+      "source": "KT 7005",
+      "w": 9,
+      "d": 4.2
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F1",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F2",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F3",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F4",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F5",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F6",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F7",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F8",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F9",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F10",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F11",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F12",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 5,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F13",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F14",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F15",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F16",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F17",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F18",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F19",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F20",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F21",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F22",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F23",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F24",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 6.08,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F25",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F26",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F27",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F28",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F29",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F30",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F31",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F32",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F33",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F34",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F35",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F36",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 7.16,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F37",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F38",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F39",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F40",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F41",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F42",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F43",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F44",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F45",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F46",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F47",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F48",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 8.24,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F49",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F50",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F51",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F52",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F53",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F54",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F55",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F56",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F57",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F58",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F59",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F60",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 9.32,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F61",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F62",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F63",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F64",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F65",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F66",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F67",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F68",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F69",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F70",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F71",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F72",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 10.4,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F73",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F74",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F75",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F76",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F77",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F78",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F79",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F80",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F81",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F82",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F83",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F84",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 11.48,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F85",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F86",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F87",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F88",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F89",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F90",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F91",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F92",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F93",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F94",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F95",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F96",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 12.56,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F97",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F98",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F99",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F100",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F101",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F102",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F103",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F104",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F105",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F106",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F107",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F108",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 13.64,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F109",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F110",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F111",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F112",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F113",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F114",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F115",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F116",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F117",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F118",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F119",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F120",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 14.72,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F121",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F122",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F123",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F124",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F125",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F126",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F127",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F128",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F129",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F130",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F131",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F132",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 15.8,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F133",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F134",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F135",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F136",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F137",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F138",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F139",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F140",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F141",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F142",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F143",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F144",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 16.880000000000003,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F145",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F146",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F147",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F148",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F149",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F150",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F151",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F152",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F153",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F154",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F155",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F156",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 17.96,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F157",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 14.6,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F158",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.15,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F159",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 15.7,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F160",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.25,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F161",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 16.8,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F162",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 17.35,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F163",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.1,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F164",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 19.650000000000002,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F165",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.200000000000003,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F166",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 20.75,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F167",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.3,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    },
+    {
+      "id": "I24-12-AUDITORIUM-F168",
+      "level": 12,
+      "room": "I24-12-AUDITORIUM",
+      "kind": "auditoriumChair",
+      "x": 21.85,
+      "z": 19.04,
+      "yaw": 3.141592653589793,
+      "source": "KT 7005"
+    }
+  ],
+  "reviews": [
+    {
+      "level": 0,
+      "source": "KT 7001",
+      "rooms": 7,
+      "description": "Hầm: giữ vùng xe và thiết bị kỹ thuật; kho / phòng đệm tách riêng."
+    },
+    {
+      "level": 1,
+      "source": "KT 7002",
+      "rooms": 6,
+      "description": "Lễ tân, khánh tiết, vận hành và máy phát."
+    },
+    {
+      "level": 2,
+      "source": "KT 7003",
+      "rooms": 5,
+      "description": "Trưng bày, dãy bàn đào tạo, y tế / máy chủ / Đảng đoàn."
+    },
+    {
+      "level": 3,
+      "source": "KT 7003",
+      "rooms": 3,
+      "description": "Tủ thí nghiệm và kệ lưu trữ / thư viện."
+    },
+    {
+      "level": 4,
+      "source": "KT 7003",
+      "rooms": 8,
+      "description": "Giường nghỉ, sofa và bàn họp theo từng khu."
+    },
+    {
+      "level": 5,
+      "source": "KT 7003",
+      "rooms": 8,
+      "description": "Giường nghỉ, sofa và bàn họp theo từng khu."
+    },
+    {
+      "level": 6,
+      "source": "KT 7004",
+      "rooms": 4,
+      "description": "Sáu nhóm bàn ăn, bếp, kho thực phẩm và ba bàn thể thao."
+    },
+    {
+      "level": 7,
+      "source": "KT 7004",
+      "rooms": 8,
+      "description": "Bàn làm việc theo cụm và phòng trưởng phòng."
+    },
+    {
+      "level": 8,
+      "source": "KT 7004",
+      "rooms": 9,
+      "description": "Bàn tổ / phân xưởng, phòng máy chủ và kỹ thuật."
+    },
+    {
+      "level": 9,
+      "source": "KT 7004",
+      "rooms": 8,
+      "description": "Tài chính / QLDA; Ban kiểm soát chia hai phòng."
+    },
+    {
+      "level": 10,
+      "source": "KT 7005",
+      "rooms": 9,
+      "description": "Phòng lãnh đạo có bàn, tiếp khách, nghỉ và WC riêng."
+    },
+    {
+      "level": 11,
+      "source": "KT 7005",
+      "rooms": 12,
+      "description": "HĐQT / thư ký / họp và các phòng nghỉ riêng."
+    },
+    {
+      "level": 12,
+      "source": "KT 7005",
+      "rooms": 5,
+      "description": "Sảnh, khách, hậu cần; sân khấu và hai khối ghế 168 chỗ."
+    },
+    {
+      "level": 13,
+      "source": "KT 7005",
+      "rooms": 2,
+      "description": "Phòng kỹ thuật và thiết bị mái; không thêm nội thất văn phòng."
+    }
+  ],
+  "method": "Bố cục, loại đồ và vị trí theo phối cảnh 7001–7005; XY quy đổi theo trục mặt bằng 1010–1017. Chi tiết sản phẩm, vật liệu và kích thước đồ là biểu diễn khi hồ sơ không ghi."
+}

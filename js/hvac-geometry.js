@@ -131,7 +131,7 @@ function hNearestWall(lv,x,z,y,wantedYaw){
  const vertical=Math.abs(Math.sin(wantedYaw))>.7,candidates=[];
  for(const m of objects){if(m.userData.level!==lv||m.userData.cat!=='wall')continue;m.updateWorldMatrix(true,true);const b=new THREE.Box3().setFromObject(m),size=b.getSize(new THREE.Vector3());if(y<b.min.y+.05||y>b.max.y-.05)continue;
   const isX=size.x<size.z;if(isX!==vertical)continue;
-  const along=isX?z:x,lo=isX?b.min.z:b.min.x,hi=isX?b.max.z:b.max.x;if(along<lo+.12||along>hi-.12)continue;
+  const along=isX?z:x,lo=isX?b.min.z:b.min.x,hi=isX?b.max.z:b.max.x,endClearance=m.userData.interior24&&b.min.y>LEVELS[lv].z+2?.015:.12;if(along<lo+endClearance||along>hi-endClearance)continue;
   const plane=isX?(b.min.x+b.max.x)/2:(b.min.z+b.max.z)/2,delta=Math.abs((isX?x:z)-plane);if(delta<1.6)candidates.push({mesh:m,box:b,plane,distance:delta,isX});
  }
  candidates.sort((a,b)=>a.distance-b.distance);return candidates[0]||null;

@@ -22,3 +22,11 @@ Bản so sánh cho phép sửa đường đi của hai nhánh CW-B trên mái v�
 
 
 V17 PCCC: `node tests/check-fire.cjs .` kiểm đầu nối, thông mạng, đủ135trang, số lượng đầu báo, tách19vùngCO₂, giữ metadata5658 phần tửV16, chọn tầng/lớp/cô lập, bắt chọn từng thiết bị trong meshgộp và rà bao mái. Chạy thêm `check-hvac.cjs` và `check-roof.cjs` để kiểm hệ kế thừa. `FIRE_CPU_RENDER=/path` tạo ba hình kiểm tra. Các tệp log không dùng thay chứng cứ JSON đãPASS.
+
+## V24
+
+Chạy `node tests/check-interior24.cjs`, `node tests/check-walk-tour.cjs`, `node tests/check-room-signs.cjs`, `node tests/check-pwa.cjs`, `node tests/check-integration24.cjs`.
+
+Kiểm nội thất đo bao hình học thật của 388 cụm: trong phòng, ngoài WC, không chồng nhau, không chạm vách/cột/cánh cửa, giữ khoảng tiếp cận 650 mm quanh cửa. Đây là kiểm tra bố trí hình học, không thay thế tiêu chuẩn tiếp cận / thoát nạn. Kiểm tuyến dùng bán kính người 240 mm, lưới 200 mm và kiểm từng đoạn ở bước tối đa 80 mm; kiểm chuyển động thật của camera và avatar. Kiểm tích hợp nạp toàn bộ 13.271 phần tử kỹ thuật, chạy lại audit điều hòa / mái / PCCC.
+
+Nếu có `V23_BASELINE=/path/mep-v23-snapshot.json`, kiểm tích hợp còn xuất các trường dữ liệu thay đổi để đối chiếu. Các ảnh và PDF nguồn giữ nguyên; không coi ảnh Canvas là kiểm GPU.
