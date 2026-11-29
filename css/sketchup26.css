@@ -1,0 +1,36 @@
+/* V26.1 · Phong cách SketchUp */
+.su26Controls{border-bottom:1px solid #3a5665;padding-bottom:15px;margin-bottom:16px}
+.su26Controls .sectionLabel{font-size:12px;margin-top:0}
+.su26Switch{display:flex;align-items:center;gap:9px;font-size:13px;margin:4px 0 10px;cursor:pointer}
+.su26Switch input{width:18px;height:18px;accent-color:#e3a33b}
+.su26Styles{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.su26Styles button{font-size:12px;padding:8px 6px;min-height:40px;display:flex;align-items:center;gap:7px;justify-content:flex-start;text-align:left}
+.su26Styles button.active{border-color:#e3a33b;box-shadow:inset 0 0 0 1px #e3a33b}
+.su26Sw{flex:0 0 18px;height:18px;border:1.5px solid #111;border-radius:2px;display:inline-block}
+.su26Sw-arch{background:linear-gradient(#a9c8e2 0 45%,#f3f0e9 45% 100%)}
+.su26Sw-sketch{background:#fbfaf6;box-shadow:2px 2px 0 -1px #555}
+.su26Sw-mono{background:#fff}
+.su26Sw-color{background:linear-gradient(135deg,#d5c9b6 0 50%,#7db3c5 50% 100%)}
+.su26Controls p{font-size:12px;line-height:1.6;color:#a8c3ce;margin:9px 0}
+.su26Opts{display:grid;grid-template-columns:1fr 1fr;gap:6px 10px;font-size:12.5px}
+.su26Opts label{display:flex;align-items:center;gap:7px;cursor:pointer}
+.su26Opts input{accent-color:#e3a33b}
+.su26Opts input:disabled+*,.su26Opts label:has(input:disabled){opacity:.5;cursor:default}
+#toggleSketchup26.active{background:#e3a33b;color:#1b2a33;border-color:#e3a33b}
+
+/* Thanh cảnh (Scenes) như SketchUp */
+.su26Tabs{position:absolute;left:50%;top:84px;transform:translateX(-50%);z-index:6;display:flex;gap:2px;padding:0;max-width:calc(100% - 40px);overflow-x:auto;scrollbar-width:none}
+.su26Tabs[hidden]{display:none}
+.su26Tabs::-webkit-scrollbar{display:none}
+.su26Tabs button{font:500 11.5px/1 Arial,Helvetica,sans-serif;color:#2b2b2b;background:#e9e9e6;border:1px solid #9a9a96;border-bottom-width:2px;border-radius:5px 5px 0 0;padding:6px 9px;min-height:0;white-space:nowrap;box-shadow:none;cursor:pointer}
+.su26Tabs button:hover{background:#fff}
+.su26Tabs button.active{background:#fff;border-color:#5b5b58;border-bottom-color:#e3a33b;font-weight:700}
+
+/* Chữ trên khung xem khi nền sáng */
+.su26 .viewportTop h2{color:#1e2a30}
+.su26 .viewportTop p,.su26 .help,.su26 .scale{color:#3d4b52}
+.su26 .viewportTop .eyebrow{color:#7a5317}
+.su26 .scaleTrack{border-color:#3d4b52}
+.su26 .compass{color:#2b2b2b;background:#ffffffc8;border-color:#8b8b86}
+
+@media (max-width:800px){.su26Tabs{top:auto;bottom:150px;left:10px;right:10px;transform:none}.su26Tabs button{padding:7px 9px;font-size:11px}}

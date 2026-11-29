@@ -1,5 +1,5 @@
 /* Offline app shell; reference drawings are cached only when opened. */
-self.AVC_PWA_VERSION="V26.0";
+self.AVC_PWA_VERSION="V26.1";
 self.AVC_PWA_ASSETS=[
   "./index.html",
   "./schedule/index.html",
@@ -23,6 +23,7 @@ self.AVC_PWA_ASSETS=[
   "./css/pwa.css?v=26.0",
   "./css/room-signs.css?v=26.0",
   "./css/render24.css?v=26.0",
+  "./css/sketchup26.css?v=26.1",
   "./css/mymaps.css?v=26.0",
   "./js/three.min.js?v=26.0",
   "./js/drawings.js?v=26.0",
@@ -72,6 +73,7 @@ self.AVC_PWA_ASSETS=[
   "./js/sanitary-context.js?v=26.0",
   "./js/interior24-furniture.js?v=26.0",
   "./js/render24.js?v=26.0",
+  "./js/sketchup26.js?v=26.1",
   "./js/room-names.js?v=26.0",
   "./js/room-signs.js?v=26.0",
   "./js/walk-navigation.js?v=26.0",

@@ -1,0 +1,17 @@
+CẬP NHẬT V26.1 – PHONG CÁCH SKETCHUP
+
+Tệp mới: js/sketchup26.js, css/sketchup26.css. Đã sửa: index.html (nạp 2 tệp mới), pwa-assets.js (V26.1, thêm 2 tệp vào bộ nhớ ngoại tuyến).
+
+CÁCH BẬT
+- Nút "✎ SketchUp" trên thanh nhanh của khung 3D, hoặc phím S, hoặc bảng phải → Hiển thị → Phong cách SketchUp.
+- 4 kiểu: Kiến trúc (mặt trắng ngà, nét đen, trời & đất) · Phác thảo tay (nét kéo dài, nét đúp, nền giấy)
+  · Đơn sắc (trắng – đen như bản in) · Màu gốc + nét.
+- Tùy chọn: Nét viền, Bóng đổ, Trục RGB (đỏ X / xanh lá Z / xanh dương cao độ), Trời & đất.
+- Thanh cảnh: Phối cảnh · Mặt đứng 1–5 · 5–1 · A–C · C–A · Mặt bằng · Toàn khu (chuyển cảnh mượt).
+  Khi đang chọn một tầng, các cảnh tự lấy cao độ và khung nhìn của tầng đó.
+- Bấm Chân thực / BIM kỹ thuật / Nhẹ sẽ tắt SketchUp và trở về chất lượng hình ảnh cũ.
+
+GHI CHÚ
+- Chỉ thay đổi cách hiển thị. Hình học, mã thiết bị, số liệu, va chạm, khối lượng và đi quan sát giữ nguyên.
+- Lựa chọn được nhớ trên trình duyệt. Máy yếu: tắt Bóng đổ.
+- PWA: Cài ứng dụng → Kiểm tra cập nhật → Dùng bản cập nhật (trạng thái ghi V26.1).
