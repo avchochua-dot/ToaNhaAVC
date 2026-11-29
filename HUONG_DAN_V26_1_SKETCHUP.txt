@@ -1,4 +1,4 @@
-CẬP NHẬT V26.1 – PHONG CÁCH SKETCHUP
+CẬP NHẬT V26.2 – PHONG CÁCH SKETCHUP + MẶT DỰNG THEO BẢN VẼ
 
 Tệp mới: js/sketchup26.js, css/sketchup26.css. Đã sửa: index.html (nạp 2 tệp mới), pwa-assets.js (V26.1, thêm 2 tệp vào bộ nhớ ngoại tuyến).
 
@@ -11,7 +11,21 @@ CÁCH BẬT
   Khi đang chọn một tầng, các cảnh tự lấy cao độ và khung nhìn của tầng đó.
 - Bấm Chân thực / BIM kỹ thuật / Nhẹ sẽ tắt SketchUp và trở về chất lượng hình ảnh cũ.
 
+LỰA CHỌN MỚI V26.2 – MẶT DỰNG THEO BẢN VẼ (trong bảng Phong cách SketchUp)
+- Tích "Mặt dựng theo bản vẽ": thay mặt ngoài tầng 2 → mái bằng mặt dựng dựng lại theo KT 082–085 (A-2001…2004):
+  tường sơn trắng EP/C1, cửa kính đứng VK chạy suốt nhóm 2 tầng, đai ngang 450 tại +5,7 · +9,0 · +15,6 · +22,5 · +29,1 · +35,7,
+  dải panel 400 vùng dầm, cặp ô kính rộng + hẹp (khe tường 250) đảo chiều theo từng nhóm tầng, đố ngang +2075, tường chắn mái tới +44,9.
+- Nhịp ngang mặt 1–5 / 5–1 lấy đúng chuỗi kích thước ghi trên A-2001 (1020 · 800/250/450 · 700 … 2850 … 820).
+  Mặt A–C / C–A theo nhịp A-2004 (đọc từ scan, co giãn vừa 23,8 m) – mặt C–A có dải cửa sổ thang bộ ở giữa.
+- Tầng hầm và tầng 1 (sảnh) giữ nguyên mặt dựng cũ. Bỏ tích là trở lại mặt dựng V26.
+- Đây là lớp trình bày; số lượng, mã VK chi tiết và vị trí từng ô vẫn đối chiếu bảng thống kê vách kính trên A-2002 khi cần.
+
+V26.3 – PHỐI HỢP
+- 45 camera nằm trong cột/dầm đã được gắn nổi mặt cột hoặc hạ dưới đáy dầm.
+- Bảng Phối hợp → sau khi quét có thêm "Đáng xem / Tất cả" và nút "Quét Đáng xem toàn nhà & xuất CSV".
+- Danh mục bản vẽ cần xin: DANH_MUC_XIN_BAN_VE_V26_3.md; bảng điểm xung đột: docs/AVuong_xung_dot_dang_xem_V26.3.xlsx.
+
 GHI CHÚ
 - Chỉ thay đổi cách hiển thị. Hình học, mã thiết bị, số liệu, va chạm, khối lượng và đi quan sát giữ nguyên.
 - Lựa chọn được nhớ trên trình duyệt. Máy yếu: tắt Bóng đổ.
-- PWA: Cài ứng dụng → Kiểm tra cập nhật → Dùng bản cập nhật (trạng thái ghi V26.1).
+- PWA: Cài ứng dụng → Kiểm tra cập nhật → Dùng bản cập nhật (trạng thái ghi V26.3).

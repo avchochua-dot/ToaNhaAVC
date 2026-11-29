@@ -10,7 +10,7 @@ const STYLES={
  mono:{name:'Đơn sắc',note:'Toàn bộ mặt trắng, nét đen – giống bản in đen trắng của SketchUp.'},
  color:{name:'Màu gốc + nét',note:'Giữ màu vật liệu của mô hình hiện tại, thêm nét viền và ánh sáng phẳng.'}
 };
-let cfg={on:false,style:'arch',edges:true,shadows:false,axes:true,sky:true};
+let cfg={on:false,style:'arch',edges:true,shadows:false,axes:true,sky:true,facade:true};
 try{Object.assign(cfg,JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(e){}
 if(!STYLES[cfg.style])cfg.style='arch';
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(cfg));}catch(e){}};
@@ -60,6 +60,65 @@ function ensureEdges(){if(!cfg.edges)return;let made=0;
  if(made>6000)setTimeout(()=>{if(cfg.on){ensureEdges();refreshEdges();needsRender=true;}},60);}
 function refreshEdges(){const sketch=cfg.style==='sketch',show=cfg.on&&cfg.edges;
  for(const m of edgeOwners){const g=m.userData._su26Edges;if(!g)continue;g.visible=show;g.children[0].visible=!sketch;g.children[1].visible=sketch;g.children[2].visible=sketch;}}
+
+
+/* ---------- V26.2 · Mặt dựng theo bản vẽ KT 082–085 (A-2001…2004) ----------
+   Tường sơn trắng EP/C1, cửa kính đứng VK chạy suốt nhóm tầng; theo chi tiết VK2 (A-5004) dải đặc 450 nằm tại cao độ sàn
+   (che mép sàn/dầm): đai trắng ở đỉnh mỗi nhóm, panel trong khung kính tại sàn giữa nhóm; khung nhôm RAL7021, cặp ô kính rộng + hẹp (khe tường 250) đảo chiều theo từng dải.
+   Nhịp ngang mặt 1–5 lấy theo kích thước ghi trên A-2001; mặt bên lấy theo nhịp A-2004 (sơ bộ, co giãn vừa 23,8 m). */
+const FAC={built:false,groups:[],orig:[]};
+const BANDS=[[5.7,9.0],[9.0,15.6],[15.6,22.5],[22.5,29.1],[29.1,35.7],[35.7,44.45]],PARAPET=44.9,SLABS=[9.0,12.3,15.6,18.9,22.5,25.8,29.1,32.4,35.7,39.0,43.2];
+const pair=(w,n)=>[['W',w],['P',.25],['N',n]];
+const SPEC_FRONT=[['P',1.02],...pair(.8,.45),['P',.7],...pair(.8,.45),['P',1.0],...pair(1.6,.45),['P',1.2],...pair(1.15,.45),['P',2.85],...pair(1.05,.45),['P',.7],...pair(1.05,.45),['P',.7],...pair(1.05,.45),['P',.7],...pair(1.05,.45),['P',.82]];
+const sideSpec=stair=>[['P',2.0],...pair(1.56,.45),['P',.71],...pair(1.56,.45),['P',.71],...pair(1.56,.45),['P',.71],...pair(1.4,.45),[stair?'S':'P',1.2],...pair(1.4,.45),['P',.7],...pair(1.4,.45),['P',.7],...pair(1.4,.45),['P',1.87]];
+function flipPairs(spec){const out=[];for(let i=0;i<spec.length;i++){const a=spec[i];if(a[0]==='W'&&spec[i+2]&&spec[i+2][0]==='N'){out.push(spec[i+2],spec[i+1],a);i+=2;}else out.push(a);}return out;}
+function levelOf(y){let lv=1;for(let i=1;i<LEVELS.length;i++)if(y>=LEVELS[i].z-.001)lv=i;return lv;}
+function buildFacade(){if(FAC.built)return;FAC.built=true;
+ const buckets={};const B=(lv,k)=>{const key=lv+'_'+k;return buckets[key]||(buckets[key]={lv,k,pos:[],nrm:[],edge:[]});};
+ // face: o = gốc theo trục u, du = hướng u (x/z), n = pháp tuyến ra ngoài, w = vị trí mặt ngoài
+ const FACES=[{axis:'x',u0:-.2,len:24.0,plane:22.45,out:1,spec:SPEC_FRONT},{axis:'x',u0:-.2,len:24.0,plane:-1.75,out:-1,spec:SPEC_FRONT},{axis:'z',u0:-1.75,len:24.2,plane:-.15,out:-1,spec:sideSpec(false)},{axis:'z',u0:-1.75,len:24.2,plane:23.75,out:1,spec:sideSpec(true)}];
+ function put(f,k,u0,u1,y0,y1,d0,d1){if(u1-u0<1e-3||y1-y0<1e-3)return;const lv=levelOf((y0+y1)/2),b=B(lv,k);
+  const w0=f.plane+f.out*d0,w1=f.plane+f.out*d1,a=Math.min(w0,w1),c=Math.max(w0,w1);
+  const [x0,x1,z0,z1]=f.axis==='x'?[u0,u1,a,c]:[a,c,u0,u1];
+  const v=[[x0,y0,z0],[x1,y0,z0],[x1,y1,z0],[x0,y1,z0],[x0,y0,z1],[x1,y0,z1],[x1,y1,z1],[x0,y1,z1]];
+  const F=[[0,3,2,1,[0,0,-1]],[4,5,6,7,[0,0,1]],[0,4,7,3,[-1,0,0]],[1,2,6,5,[1,0,0]],[3,7,6,2,[0,1,0]],[0,1,5,4,[0,-1,0]]];
+  for(const q of F){for(const t of [0,1,2,0,2,3]){b.pos.push(...v[q[t]]);b.nrm.push(...q[4]);}}
+  for(const [i,j] of [[0,1],[1,2],[2,3],[3,0],[4,5],[5,6],[6,7],[7,4],[0,4],[1,5],[2,6],[3,7]])b.edge.push(...v[i],...v[j]);}
+ for(const f of FACES){const tot=f.spec.reduce((s,a)=>s+a[1],0),sc=f.len/tot;
+  BANDS.forEach(([b0,b1],bi)=>{const spec=bi%2?flipPairs(f.spec):f.spec;const cuts=[b0,...SLABS.filter(s=>s>b0+.01&&s<b1-.01),b1];
+   const panels=SLABS.filter(s=>s>b0+.01&&s<b1-.01).map(s=>[s-.425,s-.025]);
+   for(let k=0;k<cuts.length-1;k++){const y0=cuts[k],y1=cuts[k+1];let u=f.u0;
+    for(const [t,w] of spec){const u0=u,u1=u+w*sc;u=u1;
+     if(t==='P'){put(f,'wall',u0,u1,y0,y1,-.12,.2);continue;}
+     if(t==='S'){put(f,'wall',u0,u1,y0,y1,-.12,.2);const m=(u0+u1)/2;const g0=y0+1.05,g1=Math.min(y1-.35,y0+2.25);put(f,'wall',m-.5,m+.5,g0,g1,-.12,.26);put(f,'glass',m-.42,m+.42,g0+.08,g1-.08,.2,.23);put(f,'frame',m-.5,m+.5,g0,g0+.06,.2,.29);continue;}
+     const last=k===cuts.length-2;let g0=y0,yt=y1;if(last){put(f,'wall',u0,u1,y1-.45,y1,-.12,.2);yt=y1-.45;}
+     const solids=panels.map(p=>[Math.max(p[0],g0),Math.min(p[1],yt)]).filter(p=>p[1]-p[0]>.01);
+     let cur=g0;const seg=[];for(const p of solids){seg.push([cur,p[0]]);put(f,'panel',u0,u1,p[0],p[1],-.02,.06);cur=p[1];}seg.push([cur,yt]);
+     for(const [s0,s1] of seg){if(s1-s0<.02)continue;put(f,'glass',u0+.03,u1-.03,s0,s1,.0,.03);
+      put(f,'frame',u0,u0+.05,s0,s1,.0,.12);put(f,'frame',u1-.05,u1,s0,s1,.0,.12);if(s0!==y0||k===0)put(f,'frame',u0,u1,s0,s0+.05,.0,.12);if(s1!==y1||last)put(f,'frame',u0,u1,s1-.05,s1,.0,.12);}
+     }}
+  });
+  put(f,'wall',f.u0,f.u0+f.len,44.45,PARAPET,-.12,.2);}
+ const mats={wall:new THREE.MeshStandardMaterial({color:0xf2f0ea,roughness:.9,metalness:0,clippingPlanes:[cutPlane]}),
+  glass:new THREE.MeshStandardMaterial({color:0x8fb6cf,roughness:.15,metalness:.2,transparent:true,opacity:.42,depthWrite:false,clippingPlanes:[cutPlane]}),
+  panel:new THREE.MeshStandardMaterial({color:0x5d7183,roughness:.5,metalness:.15,clippingPlanes:[cutPlane]}),
+  frame:new THREE.MeshStandardMaterial({color:0x34383b,roughness:.6,metalness:.2,clippingPlanes:[cutPlane]})};
+ FAC.mats=mats;
+ for(let lv=0;lv<LEVELS.length;lv++){const g=new THREE.Group();g.userData={level:lv,su26:'facade'};g.visible=false;floorGroups[lv].add(g);FAC.groups[lv]=g;}
+ for(const b of Object.values(buckets)){const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(b.pos,3));geo.setAttribute('normal',new THREE.Float32BufferAttribute(b.nrm,3));
+  const m=new THREE.Mesh(geo,mats[b.k]);m.userData={cat:b.k==='glass'?'glass':'facade26',level:b.lv,su26Facade:b.k,name:'Mặt dựng theo bản vẽ KT 082–085',_su26Edges:null};m.raycast=noRay;m.castShadow=b.k!=='glass';m.receiveShadow=true;
+  if(b.k==='glass')m.renderOrder=2;
+  const eg=new THREE.BufferGeometry();eg.setAttribute('position',new THREE.Float32BufferAttribute(b.edge,3));const l=new THREE.LineSegments(eg,b.k==='glass'?lineMat.glass:lineMat.plain);l.raycast=noRay;l.userData={su26:'facadeEdge'};m.add(l);
+  FAC.groups[b.lv].add(m);}
+ for(const m of objects)if(m.userData.v4facade&&m.userData.level>=2)FAC.orig.push(m);}
+function applyFacade(){const on=cfg.on&&cfg.facade&&state.mode==='architecture'&&!(typeof MEP!=='undefined'&&MEP.active);
+ if(on)buildFacade();if(!FAC.built)return;
+ const isAll=state.floor<0,glassOn=state.categories.glass!==false,wallOn=state.categories.wall!==false&&!state.plan;
+ for(let lv=0;lv<FAC.groups.length;lv++){const g=FAC.groups[lv];if(!g)continue;g.visible=on&&(isAll||lv===state.floor||(state.below&&lv<=state.floor));
+  for(const m of g.children){m.visible=m.userData.su26Facade==='glass'?glassOn:wallOn;const l=m.children[0];if(l)l.visible=cfg.edges;}}
+ for(const m of FAC.orig)if(on)m.visible=false;
+ const sk=cfg.style==='sketch',mono=cfg.style==='mono';FAC.mats.wall.color.setHex(mono?0xfbfbf9:0xf2f0ea);FAC.mats.panel.color.setHex(mono?0xd8d8d6:0x5d7183);FAC.mats.frame.color.setHex(mono?0x9a9a9a:0x34383b);FAC.mats.glass.color.setHex(mono?0xc9dbe6:0x8fb6cf);
+ for(const g of FAC.groups)for(const m of g.children){const l=m.children[0];if(l)l.material=m.userData.su26Facade==='glass'?lineMat.glass:(sk?lineMat.sketch:lineMat.plain);}}
 
 /* ---------- Bầu trời + mặt đất (nền màn hình có đường chân trời theo góc nghiêng) ---------- */
 let dome=null;const _p=new THREE.Vector3();
@@ -111,12 +170,12 @@ function restoreLights(){if(!hemiOrig)return;hemiOrig.forEach(o=>{o.h.color.setH
 
 /* ---------- Áp dụng ---------- */
 let wasOn=false;
-function paintAll(){const style=cfg.style,seen=new Set();model.traverse(m=>{if(!m.isMesh||m.userData.su26||m.userData.render24Decal||m.userData.roomSignFace)return;const mats=Array.isArray(m.material)?m.material:[m.material];for(const mt of mats){if(!mt||seen.has(mt))continue;seen.add(mt);paintMaterial(mt,m.userData.cat,style);}});}
+function paintAll(){const style=cfg.style,seen=new Set();model.traverse(m=>{if(!m.isMesh||m.userData.su26||m.userData.su26Facade||m.userData.render24Decal||m.userData.roomSignFace)return;const mats=Array.isArray(m.material)?m.material:[m.material];for(const mt of mats){if(!mt||seen.has(mt))continue;seen.add(mt);paintMaterial(mt,m.userData.cat,style);}});}
 function apply(){
  const night=typeof MEP!=='undefined'&&MEP.active&&MEP.night;
- if(!cfg.on){if(wasOn){restoreMaterials();restoreLights();refreshEdges();if(dome)dome.visible=false;if(axesGroup)axesGroup.visible=false;container.classList.remove('su26');tabs.hidden=true;wasOn=false;if(window.AVC.render24)window.AVC.render24.apply();}syncUi();needsRender=true;return;}
+ if(!cfg.on){if(FAC.built)applyFacade();if(wasOn){restoreMaterials();restoreLights();refreshEdges();if(dome)dome.visible=false;if(axesGroup)axesGroup.visible=false;container.classList.remove('su26');tabs.hidden=true;wasOn=false;if(window.AVC.render24)window.AVC.render24.apply();}syncUi();needsRender=true;return;}
  if(!dome&&!renderer.isFallback)buildDome();if(!axesGroup)buildAxes();
- rememberLights();restoreMaterials();paintAll();ensureEdges();refreshEdges();
+ rememberLights();restoreMaterials();paintAll();applyFacade();ensureEdges();refreshEdges();
  renderer.toneMapping=THREE.NoToneMapping;renderer.toneMappingExposure=1;
  if(renderer.shadowMap){renderer.shadowMap.enabled=!!cfg.shadows;renderer.shadowMap.type=THREE.PCFSoftShadowMap;}sun.castShadow=!!cfg.shadows;
  if(!night){lightFor();const paper=cfg.style==='sketch'||cfg.style==='mono';scene.background.setHex(paper?0xfbfaf6:0xdde9f2);if(dome)dome.visible=cfg.sky&&!paper;}
@@ -124,7 +183,7 @@ function apply(){
  if(axesGroup)axesGroup.visible=!!cfg.axes;
  container.classList.add('su26');container.classList.toggle('su26Paper',cfg.style==='sketch'||cfg.style==='mono');container.classList.remove('renderRealistic');
  tabs.hidden=false;wasOn=true;syncUi();needsRender=true;}
-function set(p){Object.assign(cfg,p);save();apply();if(p.shadows!==undefined&&renderer.shadowMap){scene.traverse(o=>{if(o.material&&o.isMesh)o.material.needsUpdate=true;});}resize();}
+function set(p){Object.assign(cfg,p);save();sync();if(p.shadows!==undefined&&renderer.shadowMap){scene.traverse(o=>{if(o.material&&o.isMesh)o.material.needsUpdate=true;});}resize();}
 
 /* ---------- Giao diện ---------- */
 const ui=document.createElement('div');ui.className='su26Controls';
@@ -132,7 +191,8 @@ ui.innerHTML='<div class="sectionLabel">PHONG CÁCH SKETCHUP</div>'+
  '<label class="su26Switch"><input type="checkbox" id="su26On"><span>Bật hiển thị kiểu SketchUp</span></label>'+
  '<div class="su26Styles">'+Object.entries(STYLES).map(([k,s])=>'<button data-su26style="'+k+'"><i class="su26Sw su26Sw-'+k+'"></i>'+s.name+'</button>').join('')+'</div>'+
  '<p id="su26Note"></p>'+
- '<div class="su26Opts"><label><input type="checkbox" data-su26opt="edges">Nét viền</label><label><input type="checkbox" data-su26opt="shadows">Bóng đổ</label><label><input type="checkbox" data-su26opt="axes">Trục RGB</label><label><input type="checkbox" data-su26opt="sky">Trời &amp; đất</label></div>';
+ '<div class="su26Opts"><label><input type="checkbox" data-su26opt="edges">Nét viền</label><label><input type="checkbox" data-su26opt="shadows">Bóng đổ</label><label><input type="checkbox" data-su26opt="axes">Trục RGB</label><label><input type="checkbox" data-su26opt="sky">Trời &amp; đất</label></div>'+
+ '<label class="su26Facade"><input type="checkbox" data-su26opt="facade"><span><b>Mặt dựng theo bản vẽ</b><small>Tường trắng, cửa kính đứng, đai ngang, lam theo mặt đứng KT 082–085</small></span></label>';
 const host=$('modelLayersPanel')&&$('modelLayersPanel').querySelector('.content');if(host)host.prepend(ui);
 const tabs=document.createElement('div');tabs.className='su26Tabs';tabs.hidden=true;tabs.setAttribute('role','toolbar');tabs.setAttribute('aria-label','Cảnh SketchUp');
 tabs.innerHTML=SCENES.map(s=>'<button data-scene="'+s.id+'">'+s.name+'</button>').join('');container.appendChild(tabs);
@@ -151,7 +211,7 @@ function syncUi(){$('su26On').checked=cfg.on;ui.classList.toggle('on',cfg.on);
  if(quickBtn){quickBtn.setAttribute('aria-pressed',String(cfg.on));quickBtn.classList.toggle('active',cfg.on);}
  document.querySelectorAll('[data-render24]').forEach(b=>{if(cfg.on){b.classList.remove('active');b.setAttribute('aria-pressed','false');}});}
 
-const previous=sync;sync=function(){previous();if(cfg.on)apply();};
-window.AVC=window.AVC||{};window.AVC.sketchup26={get config(){return {...cfg};},set,apply,goScene:id=>{const s=SCENES.find(x=>x.id===id);if(s){if(!cfg.on)set({on:true});goScene(s);}},scenes:SCENES.map(s=>({id:s.id,name:s.name})),get edgeCount(){return edgeOwners.length;}};
+const previous=sync;sync=function(){previous();apply();};
+window.AVC=window.AVC||{};window.AVC.sketchup26={get config(){return {...cfg};},set,apply,goScene:id=>{const s=SCENES.find(x=>x.id===id);if(s){if(!cfg.on)set({on:true});goScene(s);}},scenes:SCENES.map(s=>({id:s.id,name:s.name})),get edgeCount(){return edgeOwners.length;},get facadeMeshes(){return FAC.groups.reduce((n,g)=>n+(g?g.children.length:0),0);}};
 apply();
 })();

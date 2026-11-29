@@ -1,0 +1,11 @@
+/* V26.3 · phân loại kết quả giao nhau */
+.r26Bar{margin:8px 0 10px;padding:9px;border:1px solid #3a5665;border-radius:8px}
+.r26Seg{display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.r26Seg button{font-size:12.5px;padding:7px 6px;min-height:36px}
+.r26Seg button.active{border-color:#e3a33b;box-shadow:inset 0 0 0 1px #e3a33b}
+.r26Seg b{margin-left:4px;color:#ffd38a}
+.r26Bar p{font-size:11.5px;line-height:1.5;color:#a8c3ce;margin:7px 0}
+.r26Bar small{display:block;font-size:11.5px;color:#9fd8c4;margin-top:6px}
+.r26Tag{display:inline-block;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:4px;margin-bottom:4px;background:#2d4a57;color:#cfe6ee}
+.r26Tag.r26-review{background:#5a4520;color:#ffd38a}
+.r26Tag.r26-high{background:#6b2a24;color:#ffc2b8}
