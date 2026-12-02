@@ -123,7 +123,7 @@ function tick(now){requestAnimationFrame(tick);const dt=Math.min(.1,(now-last)/1
  if(walkers.some(o=>o.w.visible&&visibleChain(o.w.parent))||bosses.some(b=>b.state==='walk'&&visibleChain(b.w.parent)))needsRender=true;}
 requestAnimationFrame(tick);
 
-function applyVis(){const mep=typeof MEP!=='undefined'&&MEP.active,show=enabled&&!mep&&state.mode==='architecture';groupsByLevel.forEach(g=>{if(g)g.visible=show;});seatedList.forEach(m=>m.visible=show);bosses.forEach(b=>{b.seatMesh.visible=show&&b.state==='sit';});needsRender=true;}
+function applyVis(){const mep=typeof MEP!=='undefined'&&MEP.active,show=enabled&&!mep&&state.mode==='architecture';const lvVis=lv=>state.floor<0||lv===state.floor||(state.below&&lv<=state.floor);groupsByLevel.forEach((g,lv)=>{if(g)g.visible=show&&lvVis(lv);});seatedList.forEach(m=>m.visible=show);bosses.forEach(b=>{b.seatMesh.visible=show&&b.state==='sit';});needsRender=true;}
 const previous=sync;sync=function(){previous();applyVis();};
 window.AVC_PEOPLE26={get enabled(){return enabled;},toggle(){enabled=!enabled;try{localStorage.setItem(KEY,enabled?'1':'0');}catch(e){}applyVis();toast(enabled?'Đã bật người trong tòa nhà.':'Đã tắt người trong tòa nhà.');},
  counts:()=>({seated:seatedList.length,bosses:bosses.length,lobbyWalkers:walkers.length,idle:idle.length})};
