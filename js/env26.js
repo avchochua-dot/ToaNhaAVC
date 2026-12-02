@@ -40,8 +40,9 @@ let lamps=null;
 function buildLamps(){if(lamps||typeof access==='undefined')return;lamps=new THREE.Group();lamps.userData={level:-3,name:'Đèn sân (minh họa)'};
  const pole=new THREE.MeshStandardMaterial({color:0x3a4248,roughness:.6,metalness:.4}),head=new THREE.MeshStandardMaterial({color:0xfff2d0,emissive:0xffd890,emissiveIntensity:0});
  const pg=new THREE.CylinderGeometry(.05,.07,4,8),hg=new THREE.SphereGeometry(.22,12,8);
- for(const [x,z] of [[-22,1],[-15,1],[-8,1],[-22,21],[-15,21],[-8,21],[-26,11]]){const p=new THREE.Mesh(pg,pole);p.position.set(x,2.05,z);const q=new THREE.Mesh(hg,head);q.position.set(x,4.1,z);p.raycast=q.raycast=()=>{};lamps.add(p,q);}
+ for(const [x,z] of [[-22.85,3.2],[-22.85,15.2],[-14.2,15.25],[-5.6,15.2],[-5.6,.5],[-14.2,.3]]){const p=new THREE.Mesh(pg,pole);p.position.set(x,2.05,z);const q=new THREE.Mesh(hg,head);q.position.set(x,4.1,z);p.raycast=q.raycast=()=>{};lamps.add(p,q);}
  lamps.userData.head=head;access.add(lamps);
+ const pv=sync;sync=function(){pv();if(lamps)lamps.visible=state.floor<0;};lamps.visible=state.floor<0;
  const pl=new THREE.PointLight(0xffd8a0,0,26,1.6);pl.position.set(-14,4,11);lamps.add(pl);lamps.userData.pl=pl;
  const lobby=new THREE.PointLight(0xffe2b8,0,30,1.4);lobby.position.set(6.5,4.5,5.5);scene.add(lobby);lamps.userData.lobby=lobby;}
 

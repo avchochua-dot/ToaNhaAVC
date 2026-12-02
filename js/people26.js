@@ -1,7 +1,7 @@
 /* V26.5 · Người trong tòa nhà (minh họa sinh động):
    - Nhân viên ngồi làm việc tại cụm bàn / bàn làm việc theo bố trí nội thất KT 7001–7005.
    - Lãnh đạo ngồi tại phòng riêng, thỉnh thoảng đứng dậy đi lại trong phòng rồi quay về chỗ.
-   - Khách, nhân viên ra vào sảnh T1 qua bậc sảnh đón trục 1, dừng ở quầy lễ tân, đi thang máy.
+   - Khách, nhân viên ra vào sảnh T1: chỉ đi trong sân AVC, theo lối giữa hai hàng xe, lên bậc sảnh, qua lễ tân tới cửa thang máy.
    Không thuộc mô hình kỹ thuật: không vào danh sách cấu kiện, không quét va chạm, không chọn được. */
 (function(){'use strict';
 const B=window.AVC_INTERIOR24;if(!B||!B.assets||typeof THREE==='undefined')return;
@@ -78,10 +78,19 @@ function bossPlan(b){const n=2+Math.floor(rnd()*3),path=[{...b.stand,pause:.6}];
 
 /* ---------- Người ra vào sảnh T1 ---------- */
 const Y0=.05,YL=1.45,YF=1.5;
-const ARRIVE=[[-25,Y0,13.5],[-16,Y0,10.5],[-8,Y0,7.2],[-4.6,Y0,6.4],[-1.75,YL,5.6],[-.4,YL,4.9],[.7,YF,4.8],[4.2,YF,4.1],[6.0,YF,3.25,3],[6.9,YF,8.5],[6.95,YF,12.9],[6.95,YF,14.8]];
-const ARRIVE2=[[-20,Y0,20],[-12,Y0,14],[-6,Y0,9.4],[-4.6,Y0,8.6],[-1.75,YL,8.2],[-.4,YL,5.2],[.7,YF,5.0],[3.6,YF,6.2],[6.4,YF,9.6],[6.95,YF,12.9],[6.95,YF,14.8]];
-const VISIT=[[-24,Y0,4],[-14,Y0,4.6],[-4.6,Y0,4.2],[-1.75,YL,4.2],[-.4,YL,4.6],[.7,YF,4.7],[5.0,YF,3.3,5],[10.5,YF,4.6],[13.2,YF,4.6,1],[15.5,YF,4.4]];
-const ROUTES=[ARRIVE,ARRIVE2,[...ARRIVE].reverse().map(p=>[p[0],p[1],p[2]]),[...ARRIVE2].reverse().map(p=>[p[0],p[1],p[2]]),VISIT];
+/* V26.7: chỉ đi trong sân kẻ ô của AVC (x −23,05…−1,51; z 0…15,5), không đi sang đất lân cận,
+   đi giữa lối xe giữa hai hàng ô đỗ (z 5,4…9,6) nên không xuyên qua ô tô; vào sảnh rồi tới cửa thang máy. */
+const GX=-22.3,LANE1=7.0,LANE2=8.1;
+const IN_LOBBY=[[-.5,YL,5.4],[.7,YF,4.8],[4.2,YF,4.1],[6.0,YF,3.25,3],[6.9,YF,8.5],[6.85,YF,11.6]];
+const toLift=z=>[[6.85,YF,z],[z<14.5?5.95:7.7,YF,z,2]];
+const viaStair=l=>[[-6,Y0,l],[-4.5,Y0,l],[-1.5,YL,l]];
+const ARRIVE=[[GX,Y0,.35],[GX,Y0,LANE1],...viaStair(LANE1),...IN_LOBBY,...toLift(13.2)];
+const ARRIVE2=[[-15.75,Y0,10.0],[-15.75,Y0,LANE2],...viaStair(LANE2),[-.5,YL,5.6],[.7,YF,5.0],[3.6,YF,6.2],[6.4,YF,9.6],[6.85,YF,11.6],...toLift(15.9)];
+const DRIVER=[[-16.72,Y0,4.7],[-16.72,Y0,LANE1],...viaStair(LANE1),...IN_LOBBY,...toLift(15.9)];
+const LEAVE=[[5.95,YF,13.2],[6.85,YF,13.2],[6.85,YF,11.6],[6.9,YF,8.5],[4.2,YF,4.4],[.7,YF,5.0],[-.5,YL,5.8],[-1.5,YL,LANE2],[-4.5,Y0,LANE2],[-6,Y0,LANE2],[GX,Y0,LANE2],[GX,Y0,.35]];
+const LEAVE2=[[7.7,YF,15.9],[6.85,YF,15.9],[6.85,YF,11.6],[6.4,YF,9.6],[3.6,YF,6.2],[.7,YF,5.0],[-.5,YL,5.6],[-1.5,YL,LANE1],[-4.5,Y0,LANE1],[-6,Y0,LANE1],[-14.07,Y0,LANE1],[-14.07,Y0,4.7]];
+const VISIT=[[GX,Y0,.35],[GX,Y0,LANE1],...viaStair(LANE1),[-.5,YL,5.0],[.7,YF,4.7],[5.0,YF,3.3,5],[10.5,YF,4.6],[13.2,YF,4.6,1],[15.5,YF,4.4]];
+const ROUTES=[ARRIVE,LEAVE,ARRIVE2,LEAVE2,DRIVER,VISIT,LEAVE];
 const lobby=container(1);
 for(let i=0;i<16;i++){const w=walker(look(rnd()<.15?'boss':'staff'));lobby.add(w);const route=ROUTES[i%ROUTES.length],seg=Math.floor(rnd()*(route.length-1));walkers.push({w,route,seg,u:rnd(),wait:i%4===3?rnd()*4:0,speed:1.05+rnd()*.35,hold:0});w.visible=false;}
 // Đặt sẵn vị trí ban đầu để sảnh có người ngay khi mở

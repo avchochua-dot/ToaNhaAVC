@@ -1,5 +1,5 @@
 /* Offline app shell; reference drawings are cached only when opened. */
-self.AVC_PWA_VERSION="V26.5";
+self.AVC_PWA_VERSION="V26.7";
 self.AVC_PWA_ASSETS=[
   "./index.html",
   "./schedule/index.html",
@@ -81,8 +81,10 @@ self.AVC_PWA_ASSETS=[
   "./js/kc-refs26.js?v=26.3",
   "./js/ramp-cover26.js?v=26.4",
   "./js/rfi26.js?v=26.5",
-  "./js/people26.js?v=26.5",
-  "./js/env26.js?v=26.5",
+  "./js/people26.js?v=26.7",
+  "./js/lifts26.js?v=26.7",
+  "./js/signage26.js?v=26.7",
+  "./js/env26.js?v=26.7",
   "./js/room-names.js?v=26.0",
   "./js/room-signs.js?v=26.0",
   "./js/walk-navigation.js?v=26.0",
