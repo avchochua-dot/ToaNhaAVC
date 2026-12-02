@@ -1,0 +1,22 @@
+CẬP NHẬT V26.5 – HỎI TƯ VẤN TK · NGƯỜI TRONG NHÀ · NGÀY ĐÊM · RENDER
+
+1) Tab "Hỏi tư vấn TK" (sau tab Hồ sơ & bản vẽ)
+- 9 mục đề nghị cung cấp / làm rõ hồ sơ (7 mục đã gửi PDF + TK-08 cốt bệ trạm biến áp, TK-09 kích thước kiosk).
+- Mỗi mục: căn cứ, nội dung đề nghị, nút mở bản vẽ gốc, nút "Xem trên 3D".
+- Theo dõi: trạng thái (Chưa gửi / Đã gửi / Đã trả lời / Đã đóng), ngày gửi, số văn bản, phản hồi TVTK – lưu trên máy đang dùng.
+- Xuất: PDF (mở bản in → chọn "Lưu thành PDF"), Word (.doc), Excel (.csv). File xuất có kèm trạng thái và phản hồi.
+
+2) Người trong tòa nhà (nút 👥 Người trên thanh ánh sáng)
+- ~174 nhân viên ngồi tại cụm bàn, bàn làm việc, phòng họp, nhà ăn, phòng đào tạo, lễ tân theo bố trí nội thất KT 7001–7005.
+- 9 lãnh đạo (TGĐ, 2 PTGĐ, Chủ tịch, 3 HĐQT, Trưởng BKS, Kế toán trưởng) ngồi tại bàn, thỉnh thoảng đứng dậy đi lại trong phòng rồi quay về.
+- 16 người ra vào sảnh: từ sân đỗ xe → bậc sảnh đón trục 1 → cửa → lễ tân → thang máy và ngược lại; bảo vệ, khách trò chuyện, người chơi bóng bàn T6.
+- Người chỉ để minh họa: không vào danh sách cấu kiện, không tính va chạm, không chọn được. Tắt khi máy yếu.
+
+3) Ánh sáng ngày – đêm
+- Thanh trượt 05:00–22:00 và nút Sáng / Trưa / Chiều / Hoàng hôn / Đêm: hướng nắng, màu trời, bóng đổ.
+- Ban đêm: cửa kính sáng đèn, đèn sân, đèn sảnh.
+
+4) Kiểu render
+- Revit · Realistic (bóng đổ mềm, phản chiếu môi trường), Revit · Shaded, Revit · Hidden line,
+  SketchUp · Kiến trúc, SketchUp · Phác thảo tay, BIM kỹ thuật.
+- "📷 Render ảnh": xuất PNG độ phân giải gấp đôi màn hình, bóng đổ chất lượng cao.

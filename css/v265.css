@@ -1,0 +1,50 @@
+/* V26.5 · Hỏi tư vấn TK, ánh sáng ngày đêm, render, người trong nhà */
+#rfi26{width:min(1180px,96vw);height:92dvh;max-width:none;max-height:none}
+#rfi26[open]{display:flex;flex-direction:column}
+.rfiTab .tabHint:empty{display:none}
+.rfiTab .tabHint{background:#b9472f;color:#fff;border-radius:9px;padding:1px 6px;font-size:10px;margin-left:5px}
+.rfiBody{flex:1;overflow:auto;padding:16px 20px 26px}
+.rfiHead{display:flex;gap:18px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.rfiHead p{margin:0 0 6px;font-size:13px;line-height:1.55}
+.rfiNote{color:#a8c3ce;font-size:12px!important;max-width:760px}
+.rfiStats{display:flex;gap:6px}
+.rfiStat{display:flex;flex-direction:column;align-items:center;min-width:72px;padding:6px 8px;border:1px solid #3a5665;border-radius:8px;font-size:11px;color:#a8c3ce}
+.rfiStat b{font-size:20px;color:#fff}
+.rfiStat.rfi-0 b{color:#ffb39f}.rfiStat.rfi-1 b{color:#ffd38a}.rfiStat.rfi-2 b{color:#9fe0c4}
+.rfiFilter{display:flex;gap:8px;align-items:center;margin:12px 0;flex-wrap:wrap}
+.rfiFilter input{flex:1;min-width:200px}
+.rfiFilter a{font-size:12px;color:#9fd8ee;margin-left:6px}
+.rfiList{display:grid;gap:12px}
+.rfiItem{border:1px solid #3a5665;border-left:4px solid #b9472f;border-radius:10px;padding:12px 14px;background:#0d1f2a}
+.rfiItem.rfi-1{border-left-color:#e3a33b}.rfiItem.rfi-2{border-left-color:#3fae83}.rfiItem.rfi-3{border-left-color:#6b7d86;opacity:.78}
+.rfiItem .rfiHd{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap}
+.rfiItem h3{margin:0;font-size:14.5px;line-height:1.4;flex:1;min-width:260px}
+.rfiId{font:700 12px/1 ui-monospace,Consolas,monospace;color:#ffd38a}
+.rfiPrio{font-size:10.5px;font-weight:700;padding:2px 7px;border-radius:5px}
+.rfiPrio.p-hi{background:#6b2a24;color:#ffc2b8}.rfiPrio.p-md{background:#2d4a57;color:#cfe6ee}
+.rfiItem dl{display:grid;grid-template-columns:150px 1fr;gap:4px 12px;margin:10px 0 8px;font-size:12.5px;line-height:1.55}
+.rfiItem dt{color:#8fb0bd}.rfiItem dd{margin:0}
+.rfiTools{display:flex;gap:6px;flex-wrap:wrap;align-items:center;font-size:12px}
+.rfiLbl{color:#8fb0bd}
+.rfiRef,.rfiGo{font-size:11.5px;padding:4px 9px;min-height:0}
+.rfiRef.off{opacity:.55;border:1px dashed #547381;border-radius:6px;padding:3px 8px}
+.rfiGo{margin-left:auto;border-color:#e3a33b}
+.rfiTrack{display:grid;grid-template-columns:150px 150px 170px 1fr;gap:8px;margin-top:10px;padding-top:10px;border-top:1px dashed #33505d}
+.rfiTrack label{display:flex;flex-direction:column;gap:3px;font-size:11px;color:#8fb0bd}
+.rfiTrack .wide{grid-column:auto}
+.rfiTrack textarea{resize:vertical;min-height:34px;font:inherit;font-size:12px}
+.rfiEmpty{color:#a8c3ce}
+@media (max-width:820px){.rfiItem dl{grid-template-columns:1fr}.rfiTrack{grid-template-columns:1fr 1fr}.rfiTrack .wide{grid-column:1/-1}}
+
+/* Thanh ánh sáng & render */
+.env26Bar{position:absolute;left:50%;bottom:64px;transform:translateX(-50%);z-index:6;display:flex;gap:6px;align-items:center;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 380px)}
+.env26Grp{display:flex;gap:2px;align-items:center;background:#0f222ce8;border:1px solid #3a5665;border-radius:9px;padding:3px 5px;box-shadow:0 4px 14px #0005}
+.env26Grp button{font-size:11.5px;padding:5px 8px;min-height:0;border:0;background:transparent;color:#d6e7ee;border-radius:6px;box-shadow:none}
+.env26Grp button:hover{background:#ffffff14}
+.env26Grp button.active{background:#e3a33b;color:#1b2a33}
+.env26Grp input[type=range]{width:120px;accent-color:#e3a33b}
+.env26Time{font:600 12px/1 ui-monospace,Consolas,monospace;color:#ffd38a;min-width:40px;text-align:center}
+.env26Grp select{font-size:11.5px;padding:4px 6px;min-height:0;max-width:200px}
+.env26Grp .sunIco{color:#ffd38a;font-size:13px;padding:0 3px}
+.env26Night .env26Grp{background:#07121ae8}
+@media (max-width:900px){.env26Bar{bottom:118px;max-width:calc(100% - 20px)}.env26Grp input[type=range]{width:80px}}
