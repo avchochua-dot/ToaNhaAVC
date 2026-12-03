@@ -1,4 +1,5 @@
-/* V26.9 · Dựng lại cầu thang bộ 1 và 2 tầng điển hình (T2–T12) theo A-6001 và A-6004 (chi tiết cầu thang 1, 2).
+/* V26.9.3 · hiện đủ 2 vế khi xem từng tầng (lan can cắt ở đỉnh tường); khối C9 áp sát tường trục 1; cửa DC1 x 0,57–1,64.
+   V26.9 · Dựng lại cầu thang bộ 1 và 2 tầng điển hình (T2–T12) theo A-6001 và A-6004 (chi tiết cầu thang 1, 2).
    Mô hình cũ dùng một hàm cầu thang chung: vế thang bắt đầu sát tường, không có chiếu tới, không có tường bao,
    cửa thoát nạn, hộp kỹ thuật; cầu thang 2 lệch gần 2 m về phía trục B và chồng lên phòng đệm.
    CT1 (A-6001): lòng 1000 + giếng 750 + 1000; chiếu tới 1,78 m sau tường trục B, cửa DC1 1100 trên tường trục B;
@@ -16,9 +17,11 @@ function line(lv,axis,fixed,a,b,openings,name,th=.2){const g=floorGroups[lv],e=L
  const seg=(s,t,base,hh,cat,title)=>{if(t-s<.02||hh<.02)return;const m=axis==='x'?box(g,s,fixed-th/2,base,t-s,th,hh,cat,title,undefined,SRC):box(g,fixed-th/2,s,base,th,t-s,hh,cat,title,undefined,SRC);
   if(cat==='door'){if(axis==='x')m.scale.z=.055;else m.scale.x=.055;m.userData.status='DC1 2200 × 1100 · cửa chống cháy thoát nạn';}return m;};
  for(const [s,t,dn] of openings||[]){seg(p,s,e,h,'wall',name);seg(s,t,e+2.25,h-2.25,'wall',name);seg(s,t,e,2.2,'door','Cửa · '+dn);p=t;}seg(p,b,e,h,'wall',name);}
-const railMat=new THREE.MeshStandardMaterial({color:0x3a3f44,metalness:.6,roughness:.35,clippingPlanes:[cutPlane]});
+// Lan can: mỗi tầng một mặt phẳng cắt riêng ở cao độ đỉnh tường khi xem riêng tầng đó (không còn lòi lên)
+const levelClip={},railMats={};
+function railMatFor(lv){if(!railMats[lv]){levelClip[lv]=new THREE.Plane(new THREE.Vector3(0,-1,0),1e5);railMats[lv]=new THREE.MeshStandardMaterial({color:0x3a3f44,metalness:.6,roughness:.35,clippingPlanes:[cutPlane,levelClip[lv]]});}return railMats[lv];}
 const railGroups={};let PART='lower';function railG(g){const lv=g.userData.level??floorGroups.indexOf(g),k=lv+'|'+PART;if(!railGroups[k]){const r=new THREE.Group();r.userData={level:lv,part:PART,stairs26:true};g.add(r);railGroups[k]=r;}return railGroups[k];}
-function rod(g,a,b,r=.025){g=railG(g);const A=new THREE.Vector3(...a),B=new THREE.Vector3(...b),len=A.distanceTo(B);const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,6),railMat);
+function rod(g,a,b,r=.025){g=railG(g);const A=new THREE.Vector3(...a),B=new THREE.Vector3(...b),len=A.distanceTo(B);const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,6),railMatFor(g.userData.level));
  m.position.copy(A).add(B).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),B.clone().sub(A).normalize());m.raycast=()=>{};m.userData={stairs26:true};g.add(m);}
 // Một vế thang: chạy dọc z từ zStart theo hướng dir (+1 về C, −1 về B); bậc là khối đặc
 // Một vế thang theo mặt cắt A-6002: bản thang BTCT đổ chéo dày 120, bậc xây gạch đặc ốp đá granite trên bản thang.
@@ -36,6 +39,8 @@ function flight(lv,name,x0,x1,zStart,dir,n,run,y0,r,railX,upper){const g=floorGr
  if(upper)made.forEach(m=>{m.userData.upperFlight=lv;upperParts.push(m);});PART='lower';}
 function landing(lv,name,x0,x1,z0,z1,top){box(floorGroups[lv],x0,z0,top-.15,x1-x0,z1-z0,.15,'stair',name,undefined,SRC);}
 
+ // Khối BTCT đen góc trục 1/B (A-1015): áp sát tường ngoài, dài 1,0 m dọc trục 1 – mô hình cũ đứng cách tường ~0,5 m
+ for(const m of objects)if(/^C9 · Tầng/.test(m.userData.name||'')){const b=bb(m);if(Math.abs(b.min.x-.45)<.06&&Math.abs(b.min.z-11.5)<.06){m.position.x+=-.08-b.min.x;m.position.z+=11.7-b.min.z;m.updateMatrixWorld(true);m.userData.status='Dời áp tường trục 1 theo A-1015 (V26.9.3)';log.push(m.userData.level+' · C9 dời áp tường');}}
 for(let lv=2;lv<=12;lv++){if(!floorGroups[lv])continue;const e=LEVELS[lv].z,H=(LEVELS[lv+1]?LEVELS[lv+1].z:e+LEVELS[lv].h)-e;
  const mine=objects.filter(m=>m.userData.level===lv);const has={1:false,2:false};
  for(const m of mine){const n=m.userData.name||'';const k=/Cầu thang bộ (1|2)$/.exec(n);if(k&&m.userData.cat==='stair'){has[k[1]]=true;kill(m,'vế/chiếu/lan can cũ');}}
@@ -46,7 +51,7 @@ for(let lv=2;lv<=12;lv++){if(!floorGroups[lv])continue;const e=LEVELS[lv].z,H=(L
   else if(/^(Cửa · )?Lõi kỹ thuật$/.test(n)&&b.min.x>13.1&&b.max.x<13.6&&b.min.z>11.7&&b.max.z<16)kill(m,'vách lõi đoạn phòng đệm vẽ lại');}
  if(has[1]){const n='Cầu thang bộ 1',r=H/18;
   // tường trục B + cửa DC1 1100; hộp kỹ thuật góc trên phải
-  line(lv,'x',11.82,.1,2.8,[[.8,1.85,'Cầu thang bộ 1 · DC1 1100']],'Tường cầu thang bộ 1');
+  line(lv,'x',11.82,.2,2.8,[[.57,1.64,'Cầu thang bộ 1 · DC1 1100']],'Tường cầu thang bộ 1');
   line(lv,'z',1.9,11.92,12.75,[],'Hộp kỹ thuật cầu thang 1',.12);line(lv,'x',12.75,1.84,2.8,[],'Hộp kỹ thuật cầu thang 1',.12);
   landing(lv,'Chiếu tới · '+n,.2,2.8,11.92,13.73,e);
   flight(lv,n,1.85,2.8,13.73,1,8,.25,e,r,1.87);
@@ -77,8 +82,8 @@ for(const d of objects.filter(m=>m.userData.cat==='door'&&(m.userData.v268||m.us
  for(const k of [-1,1]){add(metalMat,.035,.16,.02,w*.34,1.02,k*.045);add(metalMat,.13,.025,.025,w*.29,1.02,k*.075);}}
 const lvVis=lv=>state.floor<0||lv===state.floor||(state.below&&lv<=state.floor);
 function railVis(){const show=!(typeof MEP!=='undefined'&&MEP.active)&&state.mode==='architecture';const cutAt=lv=>state.floor>=0&&lv===state.floor;
- for(const g of Object.values(railGroups)){const lv=g.userData.level;g.visible=show&&lvVis(lv)&&!(g.userData.part==='upper'&&cutAt(lv));}
- for(const m of upperParts)if(cutAt(m.userData.upperFlight))m.visible=false;
+ for(const g of Object.values(railGroups)){const lv=g.userData.level;g.visible=show&&lvVis(lv);}
+ for(const [lv,pl] of Object.entries(levelClip))pl.constant=cutAt(+lv)?LEVELS[lv].z+LEVELS[lv].h-.2:1e5;
  for(const d of doorDetail)d.visible=show&&lvVis(d.userData.level);}
 const prev=sync;sync=function(){prev();railVis();};railVis();
 window.AVC_STAIRS26={log,railGroups,upperParts};
