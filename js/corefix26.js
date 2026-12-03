@@ -1,4 +1,5 @@
-/* V26.8.1 · đối chiếu lại theo A-1015 (mặt bằng kiến trúc tầng 9) do anh Phong gửi.
+/* V26.9.2 · chỉnh kích thước theo A-1014 (mặt bằng tầng 8): vách đứng chân giếng thang, WC nam rộng 2,6 m, P.Van PCCC, hộp KT điện, tủ KT điện, dãy IT · HK · TA.
+   V26.8.1 · đối chiếu lại theo A-1015 (mặt bằng kiến trúc tầng 9) do anh Phong gửi.
    V26.8 · Sửa lõi theo bản vẽ định vị cửa A-1049…1053 và hoàn thiện sàn A-1038.
    1) Phòng kỹ thuật điện T1–T12 (góc trục 2–3 / C, cạnh WC nam):
       - Mô hình cũ: "phòng" chiếm cả dải x 3,0–5,5 · z 17,5–22, cửa mở thẳng vào giếng thang L02, WC nam phải đi xuyên phòng điện.
@@ -37,26 +38,26 @@ for(const lv of LV){
   else if(m.userData.cat==='roomSign'&&/Phòng kỹ thuật điện|WC nam/.test(n)&&b.min.x>3.3&&b.max.x<4.4&&b.min.z>17&&b.max.z<17.7)kill(m,'biển cửa cũ');
   else if(m.userData.cat==='roomSign'&&n==='WC nữ'&&b.max.x-b.min.x<.1)kill(m,'biển cửa WC nữ cũ');
   // Thiết bị: tiểu nam theo vách WC mới, xí bệt WC nữ lùi theo vách mới, biển trần
-  else if(/^Tiểu nam · /.test(n)&&b.min.x>2.4)mv(m,-.42,0);
-  else if(/^Xí bệt · Tầng \d+ · B[12]$/.test(n)&&b.max.z<18.6)mv(m,0,.55);
+  else if(/^Tiểu nam · /.test(n)&&b.min.x>2.4)mv(m,-.24,0);
+  else if(/^Xí bệt · Tầng \d+ · B[12]$/.test(n)&&b.max.z<18.6)mv(m,0,.42);
   else if(m.userData.cat==='roomSign'&&n==='Phòng kỹ thuật điện'&&b.min.z>19)mv(m,-.55,-.2);
   else if(m.userData.cat==='roomSign'&&n==='WC nam'&&b.min.z>19)mv(m,-.25,0);}
  /* Lõi trái (A-1015 · mặt bằng tầng 9, điển hình T2–T12) */
- line(lv,'x',17.5,0,5.6,[],'Khu WC nam');
+ line(lv,'x',17.35,0,5.6,[],'Khu WC nam');
  // Vách sảnh tầng: cửa P.Van PCCC (DKT 700) và tủ KT điện (DC14 1200×1800, 2 cánh); hành lang cuối lõi để thông ra sảnh
- line(lv,'z',5.6,17.3,20.88,[[18.25,18.95,'P.Van PCCC · DKT 700'],[19.62,20.82,'Tủ KT điện · DC14 1200×1800',1.8]],'Sảnh thang');
- line(lv,'z',3.85,17.57,18.97,[],'P.Van PCCC');line(lv,'x',18.97,3.85,5.52,[],'P.Van PCCC');
- line(lv,'z',4.92,19.04,20.81,[],'Tủ KT điện');
+ line(lv,'z',5.6,17.3,20.88,[[17.95,18.6,'P.Van PCCC · DKT 700'],[19.6,20.75,'Tủ KT điện · DC14 1200×1800',1.8]],'Sảnh thang');
+ line(lv,'z',4.0,17.42,18.8,[],'P.Van PCCC');line(lv,'x',18.8,4.0,5.52,[],'P.Van PCCC');line(lv,'x',19.45,5.04,5.52,[],'Hộp kỹ thuật điện',.1);
+ line(lv,'z',5.04,18.87,20.81,[],'Tủ KT điện',.12);
  // P. kỹ thuật điện 6,6 m²: một cửa DC3 900 ra hành lang cuối lõi
- line(lv,'x',20.88,2.45,5.6,[[3.4,4.3,'P.Kỹ thuật điện · DC3 900']],'P.Kỹ thuật điện');
+ line(lv,'x',20.85,2.62,5.6,[[3.6,4.45,'P.Kỹ thuật điện · DC3 900']],'P.Kỹ thuật điện');
  // WC nam 11,5 m²: vách đông x 2,52, cửa DC3 900 ra hành lang cuối lõi; hộp kỹ thuật góc trên
- line(lv,'z',2.52,17.57,22.02,[[21.0,21.9,'WC nam · DC3 900']],'Tường khu vệ sinh · WC nam');
- line(lv,'z',2.15,17.57,18.94,[],'Hộp kỹ thuật WC nam');line(lv,'x',18.94,2.08,2.45,[],'Hộp kỹ thuật WC nam');
- slab(lv,.18,17.62,2.44,21.95,'WC nam');slab(lv,2.6,17.62,4.85,20.8,'Phòng kỹ thuật điện');slab(lv,2.6,20.96,5.52,21.98,'Hành lang cuối lõi');
+ line(lv,'z',2.7,17.42,22.02,[[21.1,21.95,'WC nam · DC3 900']],'Tường khu vệ sinh · WC nam');
+ line(lv,'z',2.28,17.42,18.75,[],'Hộp kỹ thuật WC nam',.1);line(lv,'x',18.75,2.23,2.63,[],'Hộp kỹ thuật WC nam',.1);
+ slab(lv,.18,17.45,2.62,21.95,'WC nam');slab(lv,2.78,17.45,4.97,20.78,'Phòng kỹ thuật điện');slab(lv,2.78,20.93,5.52,21.98,'Hành lang cuối lõi');
  /* Lõi phải: dãy hộp IT · HK · TA rồi WC nữ 10,3 m² (cửa D2 900 ra sảnh) */
- line(lv,'z',8.1,17.3,22.0,[[17.62,18.07,'Hộp IT · DKT 450'],[19.9,20.8,'WC nữ · D2 900']],'Sảnh thang');
- line(lv,'x',18.12,8.1,10.8,[],'Tường khu vệ sinh · WC nữ');
- line(lv,'z',9.2,17.57,18.12,[],'Hộp kỹ thuật IT · HK');line(lv,'z',10.15,17.57,18.12,[],'Hộp kỹ thuật HK · TA');}
+ line(lv,'z',8.1,17.3,22.0,[[17.4,17.92,'Hộp IT · DKT 450'],[19.9,20.75,'WC nữ · D2 900']],'Sảnh thang');
+ line(lv,'x',17.35,8.1,10.86,[],'Hộp kỹ thuật IT · HK · TA');line(lv,'x',18.0,8.1,10.86,[],'Tường khu vệ sinh · WC nữ');
+ line(lv,'z',9.13,17.42,17.93,[],'Hộp kỹ thuật IT · HK',.1);line(lv,'z',10.0,17.42,17.93,[],'Hộp kỹ thuật HK · TA',.1);}
 
 /* Tầng 12 */
 if(floorGroups[12])for(const m of objects.filter(m=>m.userData.level===12)){const n=m.userData.name||'';

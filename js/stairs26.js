@@ -46,11 +46,13 @@ for(let lv=2;lv<=12;lv++){if(!floorGroups[lv])continue;const e=LEVELS[lv].z,H=(L
   else if(/^(Cửa · )?Lõi kỹ thuật$/.test(n)&&b.min.x>13.1&&b.max.x<13.6&&b.min.z>11.7&&b.max.z<16)kill(m,'vách lõi đoạn phòng đệm vẽ lại');}
  if(has[1]){const n='Cầu thang bộ 1',r=H/18;
   // tường trục B + cửa DC1 1100; hộp kỹ thuật góc trên phải
-  line(lv,'x',11.82,.1,2.8,[[.6,1.7,'Cầu thang bộ 1 · DC1 1100']],'Tường cầu thang bộ 1');
+  line(lv,'x',11.82,.1,2.8,[[.8,1.85,'Cầu thang bộ 1 · DC1 1100']],'Tường cầu thang bộ 1');
   line(lv,'z',1.9,11.92,12.75,[],'Hộp kỹ thuật cầu thang 1',.12);line(lv,'x',12.75,1.84,2.8,[],'Hộp kỹ thuật cầu thang 1',.12);
   landing(lv,'Chiếu tới · '+n,.2,2.8,11.92,13.73,e);
   flight(lv,n,1.85,2.8,13.73,1,8,.25,e,r,1.87);
-  landing(lv,'Chiếu nghỉ · '+n,.2,2.8,15.73,17.43,e+9*r);
+  landing(lv,'Chiếu nghỉ · '+n,.2,2.8,15.73,17.28,e+9*r);
+  // hộp kỹ thuật chạy giữa giếng thang (ô gạch chéo X trên A-6001)
+  line(lv,'z',1.22,13.73,15.73,[],'Hộp kỹ thuật giếng thang 1',.1);line(lv,'z',1.78,13.73,15.73,[],'Hộp kỹ thuật giếng thang 1',.1);line(lv,'x',13.78,1.17,1.83,[],'Hộp kỹ thuật giếng thang 1',.1);line(lv,'x',15.68,1.17,1.83,[],'Hộp kỹ thuật giếng thang 1',.1);
   flight(lv,n,.2,1.15,15.73,-1,8,.25,e+9*r,r,1.13,true);
   rod(floorGroups[lv],[1.13,e+H/2+.9,15.73],[1.87,e+H/2+.9,15.73]);}
  if(has[2]){const n='Cầu thang bộ 2',r=H/22;
