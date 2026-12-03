@@ -1,4 +1,5 @@
-/* V26.9.3 · hiện đủ 2 vế khi xem từng tầng (lan can cắt ở đỉnh tường); khối C9 áp sát tường trục 1; cửa DC1 x 0,57–1,64.
+/* V26.9.4 · khối BTCT trục 1 (C6 tại 1/A, C9 tại 1/B) áp sát tường ngoài ở mọi tầng.
+   V26.9.3 · hiện đủ 2 vế khi xem từng tầng (lan can cắt ở đỉnh tường); khối C9 áp sát tường trục 1; cửa DC1 x 0,57–1,64.
    V26.9 · Dựng lại cầu thang bộ 1 và 2 tầng điển hình (T2–T12) theo A-6001 và A-6004 (chi tiết cầu thang 1, 2).
    Mô hình cũ dùng một hàm cầu thang chung: vế thang bắt đầu sát tường, không có chiếu tới, không có tường bao,
    cửa thoát nạn, hộp kỹ thuật; cầu thang 2 lệch gần 2 m về phía trục B và chồng lên phòng đệm.
@@ -39,8 +40,13 @@ function flight(lv,name,x0,x1,zStart,dir,n,run,y0,r,railX,upper){const g=floorGr
  if(upper)made.forEach(m=>{m.userData.upperFlight=lv;upperParts.push(m);});PART='lower';}
 function landing(lv,name,x0,x1,z0,z1,top){box(floorGroups[lv],x0,z0,top-.15,x1-x0,z1-z0,.15,'stair',name,undefined,SRC);}
 
- // Khối BTCT đen góc trục 1/B (A-1015): áp sát tường ngoài, dài 1,0 m dọc trục 1 – mô hình cũ đứng cách tường ~0,5 m
- for(const m of objects)if(/^C9 · Tầng/.test(m.userData.name||'')){const b=bb(m);if(Math.abs(b.min.x-.45)<.06&&Math.abs(b.min.z-11.5)<.06){m.position.x+=-.08-b.min.x;m.position.z+=11.7-b.min.z;m.updateMatrixWorld(true);m.userData.status='Dời áp tường trục 1 theo A-1015 (V26.9.3)';log.push(m.userData.level+' · C9 dời áp tường');}}
+ // Khối BTCT (ô đen trên mặt bằng A-1047…1053) dọc trục 1: áp sát tường ngoài như bản vẽ.
+ // Mô hình cũ đặt C6 (1/A) cách tường ~0,38 m, C9 (1/B) cách ~0,5 m và lệch 0,2 m về phía trục A.
+ function fit(m,x0,x1,z0,z1){const b=bb(m);const sx=(x1-x0)/(b.max.x-b.min.x),sz=(z1-z0)/(b.max.z-b.min.z);m.scale.x*=sx;m.scale.z*=sz;m.updateMatrixWorld(true);
+  const c=bb(m);m.position.x+=x0-c.min.x;m.position.z+=z0-c.min.z;m.updateMatrixWorld(true);m.userData.status='Áp tường trục 1 theo mặt bằng kiến trúc (V26.9.4)';}
+ for(const m of objects){if(m.userData.cat!=='column')continue;const n=m.userData.name||'',b=bb(m);
+  if(/^C9 · /.test(n)&&b.min.x<.6&&b.min.z>11.3&&b.min.z<11.9){fit(m,-.08,.25,11.7,12.7);log.push(m.userData.level+' · C9 áp tường');}
+  else if(/^C6 · /.test(n)&&b.min.x>.1&&b.min.x<.5&&b.min.z<.2&&b.max.z<1.4){fit(m,-.08,.54,0,1.2);log.push(m.userData.level+' · C6 (1/A) áp tường');}}
 for(let lv=2;lv<=12;lv++){if(!floorGroups[lv])continue;const e=LEVELS[lv].z,H=(LEVELS[lv+1]?LEVELS[lv+1].z:e+LEVELS[lv].h)-e;
  const mine=objects.filter(m=>m.userData.level===lv);const has={1:false,2:false};
  for(const m of mine){const n=m.userData.name||'';const k=/Cầu thang bộ (1|2)$/.exec(n);if(k&&m.userData.cat==='stair'){has[k[1]]=true;kill(m,'vế/chiếu/lan can cũ');}}
