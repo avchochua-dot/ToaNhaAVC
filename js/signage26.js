@@ -1,4 +1,5 @@
-/* V26.6 · Biển hiệu – logo mặt đứng trục 1 (mặt sảnh chính) và mái đón kính.
+/* V26.10.2 · mái đón: bán kính kính cong 3.550 + đoạn thẳng 455 trên mũi; 7 sườn + 2 sườn biên theo mặt bằng mái đón.
+   V26.6 · Biển hiệu – logo mặt đứng trục 1 (mặt sảnh chính) và mái đón kính.
    Căn cứ: KT A-2003 Mặt đứng A–C (KT·084) chi tiết 2 Logo lớn 7070×7400, 3 Logo nhỏ 7070×3360 + bảng đèn chữ chạy LED,
    4 Bảng hiệu trên mái đón kính 8518×300, 5 Bản hiệu tầng 11 18050×600;
    KT A-6017 Chi tiết mái đón thép (KT·152): kính cong cường lực 17,52 mm, mũi mái +9,000 vươn 4.005, ốp alu mặt dưới, rộng 8.820.
@@ -63,18 +64,23 @@ function letters(g,text,x0,y0,w,h,depth,color,opt={}){const font=(opt.weight||'7
 /* ---------- 4. Mái đón kính cong theo A-6017 + chữ trên mái đón (chi tiết 4) ---------- */
 {for(const m of [...objects])if(/^Mái đón Đại sảnh · phía trục 1|^Thanh treo mái đón trục 1/.test(m.userData.name||'')&&typeof removeV4==='function')removeV4(m);
  const g=holder(2,'Mái đón kính cong · A-6017'),z0=.72,z1=9.54,N=18,PROJ=4.005;
- const upper=[],lower=[];for(let i=0;i<=N;i++){const t=i/N*Math.PI/2;upper.push([WALL-PROJ*(1-Math.cos(t)),12.3-3.3*Math.sin(t)]);lower.push([WALL-(PROJ-.45)*Math.sin(t),9.0-3.3*Math.cos(t)]);}
+ // MC 2-2: kính cong bán kính ngang 3.550 / đứng 3.300 từ +12,300 xuống +9,000, rồi chạy thẳng 455 trên mũi mái (tổng vươn 4.005)
+ const R=3.55,upper=[],lower=[];for(let i=0;i<=N;i++){const t=i/N*Math.PI/2;upper.push([WALL-R*(1-Math.cos(t)),12.3-3.3*Math.sin(t)]);lower.push([WALL-R*Math.sin(t),9.0-3.3*Math.cos(t)]);}
+ upper.push([WALL-PROJ,9.0]);
  function ribbon(pts,material,name){const pos=[],idx=[];pts.forEach(([x,y])=>{pos.push(x,y,z0,x,y,z1);});for(let i=0;i<pts.length-1;i++){const a=i*2;idx.push(a,a+1,a+2,a+1,a+3,a+2);}const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.Float32BufferAttribute(pos,3));geo.setIndex(idx);geo.computeVertexNormals();const m=new THREE.Mesh(geo,material);return add(g,m,name);}
  const glass=new THREE.MeshStandardMaterial({color:0x9fc2d2,transparent:true,opacity:.42,roughness:.06,metalness:.2,side:THREE.DoubleSide,depthWrite:false,clippingPlanes:[cutPlane]});
  const alu=new THREE.MeshStandardMaterial({color:0xe9ecef,roughness:.35,metalness:.45,side:THREE.DoubleSide,clippingPlanes:[cutPlane]});
  const gm=ribbon(upper,glass,'Kính cong cường lực 17,52 mm · mái đón');gm.castShadow=false;gm.renderOrder=3;
  // Sườn thép cong theo nhịp 1655 / 925 (A-6017 MC 3-3)
  const ribMat=M(0x3b4148,{metalness:.6,roughness:.35});
- for(const z of [z0+.05,z0+.53+1.655,z0+.53+1.655+.925+1.665,z1-.53-1.655,z1-.05]){const curve=new THREE.CatmullRomCurve3(upper.map(([x,y])=>new THREE.Vector3(x,y+.02,z)));add(g,new THREE.Mesh(new THREE.TubeGeometry(curve,24,.035,6,false),ribMat),'Sườn thép hộp mái đón');
+ // Sườn theo mặt bằng mái đón (A-6017 · 1): 530 | 1655 | 925 | 1665 | 950 | 1640 | 950 | 505 → 7 sườn trong + 2 sườn biên
+ const RIBS=[.03,.53,2.185,3.11,4.775,5.725,7.365,8.315,8.79].map(d=>z0+d);
+ for(const z of RIBS){const curve=new THREE.CatmullRomCurve3(upper.map(([x,y])=>new THREE.Vector3(x,y+.02,z)));add(g,new THREE.Mesh(new THREE.TubeGeometry(curve,24,.035,6,false),ribMat),'Sườn thép hộp mái đón');
   // Thanh chống cong ốp alu 4 mm phía dưới (MC 2-2): từ chân tường +5,700 lên mũi mái +9,000
+  if(z===RIBS[0]||z===RIBS[RIBS.length-1])continue;
   const c2=new THREE.CatmullRomCurve3(lower.map(([x,y])=>new THREE.Vector3(x,y,z)));add(g,new THREE.Mesh(new THREE.TubeGeometry(c2,24,.06,8,false),alu),'Thanh chống cong ốp alu · mái đón');}
  // Mũi mái: ốp alu 454×200 và chữ dựng nổi
- const tipX=WALL-PROJ;add(g,new THREE.Mesh(new THREE.BoxGeometry(.454,.2,z1-z0),alu),'Mũi mái đón · ốp alu 454×200').position.set(tipX+.2,8.97,(z0+z1)/2);
+ const tipX=WALL-PROJ;add(g,new THREE.Mesh(new THREE.BoxGeometry(.454,.2,z1-z0),alu),'Mũi mái đón · ốp alu 454×200').position.set(tipX+.227,8.9,(z0+z1)/2);
  const sg=holder(2,'Bảng hiệu trên mái đón kính · 8518×300');sg.position.set(tipX-.03,9.07,(z0+z1)/2-4.259);sg.rotation.y=-Math.PI/2;
  letters(sg,'CÔNG TY CỔ PHẦN THỦY ĐIỆN A VƯƠNG',0,0,8.518,.3,.05,'#f4f6f8',{side:'#7f8b95',glow:'#ffffff',glowMax:1.8});}
 

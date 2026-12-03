@@ -1,4 +1,5 @@
-/* V26.10 · Chế độ xuyên thấu (X-ray) toàn tòa nhà.
+/* V26.10.1 · thêm mặt dựng SketchUp "theo bản vẽ" và ẩn nét viền của vỏ khi xuyên thấu.
+   V26.10 · Chế độ xuyên thấu (X-ray) toàn tòa nhà.
    Vỏ công trình (tường, vách BTCT, sàn, dầm, cột, trần, móng, kính, cửa) mờ đi; bên trong giữ nguyên độ đặc:
    nội thất, người, thang máy, cầu thang, thiết bị vệ sinh, thiết bị kỹ thuật, MEP, biển phòng.
    Bật/tắt: nút "◌ Xuyên thấu" trên thanh công cụ hoặc phím X. Độ mờ chỉnh bằng thanh trượt hiện khi bật. */
@@ -7,20 +8,30 @@ if(typeof THREE==='undefined'||typeof objects==='undefined')return;
 const KEY='AVC_xray26';const SHELL=new Set(['wall','rcwall','slab','beam','column','ceiling','foundation','glass','door']);
 let cfg={on:false,opacity:.14};try{Object.assign(cfg,JSON.parse(localStorage.getItem(KEY)||'{}'));}catch(e){}
 const saved=new Map();// material -> {opacity,transparent,depthWrite}
-function shellMats(){const set=new Set();
- for(const m of objects){if(!SHELL.has(m.userData.cat)||!m.material)continue;(Array.isArray(m.material)?m.material:[m.material]).forEach(x=>set.add(x));}
- // khuôn cửa của các module khác cũng mờ theo cửa
- scene.traverse(o=>{if(o.isMesh&&o.userData&&o.userData.cat==='doorTrim'&&o.material)set.add(o.material);});
- return set;}
-function restore(){for(const [m,v] of saved){m.opacity=v.opacity;m.transparent=v.transparent;m.depthWrite=v.depthWrite;m.needsUpdate=true;}saved.clear();}
+const hiddenEdges=new Map();// edge group -> visible trước đó
+let targets=null;
+function isShell(o){const u=o.userData||{};return SHELL.has(u.cat)||u.cat==='facade26'||!!u.su26Facade||u.cat==='doorTrim';}
+// Danh sách vỏ: cấu kiện trong objects + mặt dựng SketchUp "theo bản vẽ" + khuôn cửa (không nằm trong objects)
+function collect(){const list=[];for(const m of objects)if(isShell(m))list.push(m);
+ scene.traverse(o=>{if(o.isMesh&&(o.userData?.cat==='facade26'||o.userData?.su26Facade||o.userData?.cat==='doorTrim'))list.push(o);});
+ return list;}
+function restore(){for(const [m,v] of saved){m.opacity=v.opacity;m.transparent=v.transparent;m.depthWrite=v.depthWrite;m.needsUpdate=true;}saved.clear();
+ for(const [g,v] of hiddenEdges)g.visible=v;hiddenEdges.clear();}
+function fade(mat){if(!mat)return;if(!saved.has(mat))saved.set(mat,{opacity:mat.opacity,transparent:mat.transparent,depthWrite:mat.depthWrite});
+ const base=saved.get(mat),glassy=base.transparent&&base.opacity<.9,o=glassy?Math.min(base.opacity,cfg.opacity*.6):cfg.opacity;
+ if(mat.opacity!==o||!mat.transparent||mat.depthWrite){mat.opacity=o;mat.transparent=true;mat.depthWrite=false;mat.needsUpdate=true;return true;}return false;}
 function apply(){
- if(!cfg.on){if(saved.size){restore();needsRender=true;}return;}
- for(const m of shellMats()){if(!saved.has(m))saved.set(m,{opacity:m.opacity,transparent:m.transparent,depthWrite:m.depthWrite});
-  const base=saved.get(m),glassy=base.transparent&&base.opacity<.9,o=glassy?Math.min(base.opacity,cfg.opacity*.6):cfg.opacity;
-  if(m.opacity!==o||!m.transparent||m.depthWrite){m.opacity=o;m.transparent=true;m.depthWrite=false;m.needsUpdate=true;}}
- needsRender=true;}
+ if(!cfg.on){if(saved.size||hiddenEdges.size){restore();needsRender=true;}return;}
+ if(!targets)targets=collect();let changed=false;
+ for(const m of targets){(Array.isArray(m.material)?m.material:[m.material]).forEach(x=>{if(fade(x))changed=true;});
+  // nét viền SketchUp của vỏ: ẩn, nếu không tường vẫn hiện thành khung đen dày đặc
+  const eg=m.userData._su26Edges;if(eg&&eg.visible){if(!hiddenEdges.has(eg))hiddenEdges.set(eg,true);eg.visible=false;changed=true;}
+  for(const c of m.children)if(c.isLineSegments&&c.userData?.su26==='facadeEdge'&&c.visible){if(!hiddenEdges.has(c))hiddenEdges.set(c,true);c.visible=false;changed=true;}}
+ if(changed)needsRender=true;}
+// Kiểu SketchUp / render đổi vật liệu hoặc bật lại nét ngoài sync → kiểm tra lại định kỳ khi đang bật
+let tick=0;setInterval(()=>{if(cfg.on&&document.visibilityState!=='hidden'){if(++tick%5===0)targets=null;apply();}},900);
 // Các module khác (SketchUp, kiểu render, sync) đặt lại vật liệu → áp lại sau mỗi lần sync
-const previous=sync;sync=function(){if(cfg.on)restore();previous();apply();};
+const previous=sync;sync=function(){if(cfg.on)restore();previous();targets=null;apply();};
 function save(){try{localStorage.setItem(KEY,JSON.stringify(cfg));}catch(e){}}
 function set(p){Object.assign(cfg,p);save();if(!cfg.on)restore();apply();ui();if(p.on!==undefined&&typeof toast==='function')toast(cfg.on?'Xuyên thấu: vỏ công trình mờ, thấy toàn bộ bên trong.':'Đã tắt xuyên thấu.');}
 let btn,box;
