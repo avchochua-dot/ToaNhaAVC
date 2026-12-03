@@ -17,16 +17,23 @@ function line(lv,axis,fixed,a,b,openings,name,th=.2){const g=floorGroups[lv],e=L
   if(cat==='door'){if(axis==='x')m.scale.z=.055;else m.scale.x=.055;m.userData.status='DC1 2200 × 1100 · cửa chống cháy thoát nạn';}return m;};
  for(const [s,t,dn] of openings||[]){seg(p,s,e,h,'wall',name);seg(s,t,e+2.25,h-2.25,'wall',name);seg(s,t,e,2.2,'door','Cửa · '+dn);p=t;}seg(p,b,e,h,'wall',name);}
 const railMat=new THREE.MeshStandardMaterial({color:0x3a3f44,metalness:.6,roughness:.35,clippingPlanes:[cutPlane]});
-const railGroups={};function railG(g){const lv=g.userData.level??floorGroups.indexOf(g);if(!railGroups[lv]){const r=new THREE.Group();r.userData={level:lv,stairs26:true};g.add(r);railGroups[lv]=r;}return railGroups[lv];}
+const railGroups={};let PART='lower';function railG(g){const lv=g.userData.level??floorGroups.indexOf(g),k=lv+'|'+PART;if(!railGroups[k]){const r=new THREE.Group();r.userData={level:lv,part:PART,stairs26:true};g.add(r);railGroups[k]=r;}return railGroups[k];}
 function rod(g,a,b,r=.025){g=railG(g);const A=new THREE.Vector3(...a),B=new THREE.Vector3(...b),len=A.distanceTo(B);const m=new THREE.Mesh(new THREE.CylinderGeometry(r,r,len,6),railMat);
  m.position.copy(A).add(B).multiplyScalar(.5);m.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),B.clone().sub(A).normalize());m.raycast=()=>{};m.userData={stairs26:true};g.add(m);}
 // Một vế thang: chạy dọc z từ zStart theo hướng dir (+1 về C, −1 về B); bậc là khối đặc
-function flight(lv,name,x0,x1,zStart,dir,n,run,y0,r,railX){const g=floorGroups[lv];
+// Một vế thang theo mặt cắt A-6002: bản thang BTCT đổ chéo dày 120, bậc xây gạch đặc ốp đá granite trên bản thang.
+// upper = vế đi từ chiếu nghỉ lên tầng trên: ẩn khi xem riêng 1 tầng (mặt bằng cắt ở cao độ ~1,2 m như bản vẽ).
+const upperParts=[];
+function flight(lv,name,x0,x1,zStart,dir,n,run,y0,r,railX,upper){const g=floorGroups[lv];PART=upper?'upper':'lower';const made=[];
  for(let i=0;i<n;i++){const top=y0+(i+1)*r,za=zStart+dir*i*run,zb=za+dir*run;const z0=Math.min(za,zb);
-  box(g,x0,z0,top-r-.12,x1-x0,run+.01,r+.12,'stair',name,undefined,SRC);}
- // tay vịn + song chắn phía giếng thang
- const zA=zStart,zB=zStart+dir*n*run,yA=y0+r+.9,yB=y0+(n+1)*r+.9;rod(g,[railX,yA,zA],[railX,yB,zB]);
- for(let i=0;i<=n;i+=2){const z=zStart+dir*(i+.5)*run,yb=y0+(i+1)*r;rod(g,[railX,yb,z],[railX,yb+.9,z],.012);}}
+  made.push(box(g,x0,z0,top-r-.03,x1-x0,run+.01,r+.03,'stair','Bậc xây · '+name,undefined,SRC));}
+ const zA=zStart,zB=zStart+dir*n*run,yA=y0,yB=y0+n*r,L=Math.hypot(zB-zA,yB-yA),t=.12,ang=Math.atan2(yB-yA,Math.abs(zB-zA));
+ let nz=-(yB-yA)/L,ny=(zB-zA)/L;if(ny>0){nz=-nz;ny=-ny;}
+ const slab=box(g,x0,0,0,x1-x0,L+.25,t,'stair','Bản thang BTCT đổ chéo · '+name,0xb7b3aa,SRC);
+ slab.position.set((x0+x1)/2,(yA+yB)/2+ny*t/2-.02,(zA+zB)/2+nz*t/2);slab.rotation.x=dir>0?-ang:ang;slab.updateMatrixWorld(true);made.push(slab);
+ const yR=y0+r+.9,yR2=y0+(n+1)*r+.9;rod(g,[railX,yR,zA],[railX,yR2,zB]);
+ for(let i=0;i<=n;i+=2){const z=zStart+dir*(i+.5)*run,yb=y0+(i+1)*r;rod(g,[railX,yb,z],[railX,yb+.9,z],.012);}
+ if(upper)made.forEach(m=>{m.userData.upperFlight=lv;upperParts.push(m);});PART='lower';}
 function landing(lv,name,x0,x1,z0,z1,top){box(floorGroups[lv],x0,z0,top-.15,x1-x0,z1-z0,.15,'stair',name,undefined,SRC);}
 
 for(let lv=2;lv<=12;lv++){if(!floorGroups[lv])continue;const e=LEVELS[lv].z,H=(LEVELS[lv+1]?LEVELS[lv+1].z:e+LEVELS[lv].h)-e;
@@ -44,7 +51,7 @@ for(let lv=2;lv<=12;lv++){if(!floorGroups[lv])continue;const e=LEVELS[lv].z,H=(L
   landing(lv,'Chiếu tới · '+n,.2,2.8,11.92,13.73,e);
   flight(lv,n,1.85,2.8,13.73,1,8,.25,e,r,1.87);
   landing(lv,'Chiếu nghỉ · '+n,.2,2.8,15.73,17.43,e+9*r);
-  flight(lv,n,.2,1.15,15.73,-1,8,.25,e+9*r,r,1.13);
+  flight(lv,n,.2,1.15,15.73,-1,8,.25,e+9*r,r,1.13,true);
   rod(floorGroups[lv],[1.13,e+H/2+.9,15.73],[1.87,e+H/2+.9,15.73]);}
  if(has[2]){const n='Cầu thang bộ 2',r=H/22;
   line(lv,'x',15.25,10.8,13.35,[[12.05,13.15,'Cầu thang bộ 2 · DC1 1100']],'Tường cầu thang bộ 2 · phòng đệm N3');
@@ -53,16 +60,26 @@ for(let lv=2;lv<=12;lv++){if(!floorGroups[lv])continue;const e=LEVELS[lv].z,H=(L
   landing(lv,'Chiếu tới · '+n,10.92,13.25,15.35,18.6,e);
   flight(lv,n,10.92,11.93,18.6,1,10,.25,e,r,11.95);
   landing(lv,'Chiếu nghỉ · '+n,10.92,13.25,21.1,22.02,e+11*r);
-  flight(lv,n,12.2,13.25,21.1,-1,10,.25,e+11*r,r,12.18);
+  flight(lv,n,12.2,13.25,21.1,-1,10,.25,e+11*r,r,12.18,true);
   rod(floorGroups[lv],[11.95,e+H/2+.9,21.1],[12.18,e+H/2+.9,21.1]);}
  // Phòng đệm N3: tường phía giếng thang kín, tường trục B có cửa DC1 1100 ra sảnh tầng; tường lõi phía phòng bên cạnh
  line(lv,'z',10.9,11.8,15.25,[],'Phòng đệm',.15);
  line(lv,'x',11.78,10.9,13.35,[[12.2,13.2,'Phòng đệm N3 · DC1 1100']],'Phòng đệm',.15);
  line(lv,'z',13.35,11.8,15.85,lv===12?[[13.9,14.85,'Hội trường · từ phòng đệm']]:[],'Lõi kỹ thuật',.2);}
+// Khuôn cửa + tay nắm cho các cửa mới (V26.8–26.9) giống cửa cũ
+const doorDetail=[];const frameMat=new THREE.MeshStandardMaterial({color:0x2b2b2b,roughness:.5,clippingPlanes:[cutPlane]}),metalMat=new THREE.MeshStandardMaterial({color:0xc8ccd0,metalness:.8,roughness:.25,clippingPlanes:[cutPlane]});
+for(const d of objects.filter(m=>m.userData.cat==='door'&&(m.userData.v268||m.userData.v269))){const b=bb(d),lv=d.userData.level,g=new THREE.Group();g.userData={level:lv,stairs26:true};floorGroups[lv].add(g);doorDetail.push(g);
+ const alongX=(b.max.x-b.min.x)>(b.max.z-b.min.z),w=alongX?b.max.x-b.min.x:b.max.z-b.min.z,h=b.max.y-b.min.y,cx=(b.min.x+b.max.x)/2,cz=(b.min.z+b.max.z)/2,y0=b.min.y;
+ const add=(mat,sx,sy,sz,px,py,pz)=>{const m=new THREE.Mesh(new THREE.BoxGeometry(alongX?sx:sz,sy,alongX?sz:sx),mat);m.position.set(alongX?cx+px:cx+pz,y0+py,alongX?cz+pz:cz+px);m.raycast=()=>{};m.castShadow=true;g.add(m);};
+ for(const k of [-1,1])add(frameMat,.04,h+.06,.16,k*(w/2+.02),(h+.06)/2,0);add(frameMat,w+.1,.045,.16,0,h+.03,0);
+ for(const k of [-1,1]){add(metalMat,.035,.16,.02,w*.34,1.02,k*.045);add(metalMat,.13,.025,.025,w*.29,1.02,k*.075);}}
 const lvVis=lv=>state.floor<0||lv===state.floor||(state.below&&lv<=state.floor);
-function railVis(){const show=!(typeof MEP!=='undefined'&&MEP.active)&&state.mode==='architecture';for(const [lv,g] of Object.entries(railGroups))g.visible=show&&lvVis(+lv);}
+function railVis(){const show=!(typeof MEP!=='undefined'&&MEP.active)&&state.mode==='architecture';const cutAt=lv=>state.floor>=0&&lv===state.floor;
+ for(const g of Object.values(railGroups)){const lv=g.userData.level;g.visible=show&&lvVis(lv)&&!(g.userData.part==='upper'&&cutAt(lv));}
+ for(const m of upperParts)if(cutAt(m.userData.upperFlight))m.visible=false;
+ for(const d of doorDetail)d.visible=show&&lvVis(d.userData.level);}
 const prev=sync;sync=function(){prev();railVis();};railVis();
-window.AVC_STAIRS26={log,railGroups};
+window.AVC_STAIRS26={log,railGroups,upperParts};
 if(typeof needsRender!=='undefined')needsRender=true;if(typeof sync==='function')sync();}
 if(document.readyState==='complete')run();else window.addEventListener('load',run,{once:true});
 })();

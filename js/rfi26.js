@@ -30,7 +30,10 @@ const ITEMS=[
  ask:'Xác nhận cốt hoàn thiện bệ trạm và chi tiết bệ (kích thước, cốt thép, chống thấm, thoát nước).',prio:'Cao',refs:[['S-1013','KC · 026'],['L-1005','L-1005']],loc:{at:[11.5,2.5,-3.4],floor:-1,span:22}},
 {id:'TK-09',title:'Kích thước kiosk trạm biến áp 800 kVA và bệ đặt máy',disc:'Điện (Q2.6) · Kết cấu',
  why:'Hồ sơ điện ghi kiosk 3,80 × 2,40 × 2,60 m, tờ chi tiết kiosk ghi 3,70 × 2,30 × 2,60 m; bệ máy trên KC S-1013 chỉ rộng 3,10 m – nhỏ hơn kiosk.',
- ask:'Thông số kiosk được chọn và bản vẽ bệ đặt máy phù hợp.',prio:'Cao',refs:[['S-1013','KC · 026'],['E90 Sơ đồ TBA','Sơ đồ trạm biến áp']],loc:{at:[11.5,2.5,-3.4],floor:-1,span:22}}
+ ask:'Thông số kiosk được chọn và bản vẽ bệ đặt máy phù hợp.',prio:'Cao',refs:[['S-1013','KC · 026'],['E90 Sơ đồ TBA','Sơ đồ trạm biến áp']],loc:{at:[11.5,2.5,-3.4],floor:-1,span:22}},
+{id:'TK-10',title:'Số bậc cầu thang bộ 1, 2 tầng điển hình',disc:'Kiến trúc (A-6001 / 6002 / 6004)',
+ why:'Mặt bằng CT1 ghi mỗi vế 250 × 8 bậc = 2000 mm (khoảng 18 bậc / tầng, cao bậc ~183 mm); mặt cắt MC 1-1 (A-6002) ghi 150 × 22 bậc = 3300 mm. CT2: mặt bằng 250 × 10 bậc / vế. Hai số liệu không khớp nhau và chiều cao bậc 183 mm vượt mức thường dùng cho thang thoát nạn.',
+ ask:'Số bậc, chiều cao bậc và chiều dài vế thang chính xác của CT1, CT2 tầng điển hình; mặt cắt bản thang BTCT tương ứng.',prio:'Trung bình',refs:[['A-6001','Chi tiết cầu thang số 1'],['A-6004','Chi tiết cầu thang số 2']],loc:{find:/Cầu thang bộ 1/,floor:8}}
 ];
 const STATUS=['Chưa gửi','Đã gửi','Đã trả lời','Đã đóng'];
 let st={};try{st=JSON.parse(localStorage.getItem(KEY)||'{}');}catch(e){}
