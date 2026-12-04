@@ -1,4 +1,5 @@
-/* V26.12 · Tường bao tầng hầm + bể nước ngầm, bể tự hoại / XLNT, hố bơm chìm (có thép).
+/* V26.12.1 · bể tự hoại / XLNT dựng đúng 7 ngăn B01–B03, TH01–TH04 theo A-1004, nhìn thấy ở tầng hầm.
+   V26.12 · Tường bao tầng hầm + bể nước ngầm, bể tự hoại / XLNT, hố bơm chìm (có thép).
    Căn cứ:
    - KC S-1003 (KC·016) Mặt bằng định vị dầm móng, đáy bể nước ngầm: đáy bể dày 400 cote −5,250 (toàn bộ dưới nền hầm),
      dầm biên GMX-5A/5B/5C…5H, GMY-13 600×2300 / 600×1500; mép hầm cách trục 5 là 3.950 (phía A) – 3.000 (phía C),
@@ -31,7 +32,7 @@ for(const [x0,z0,x1,z1,n] of [[-24.4,-5.0,24.7,-4.6,'GMX-5A/5B · dầm biên đ
 /* 2. Dải nền hầm + mái hầm còn thiếu (3 m phía trục C, 3,95→3,0 m phía trục 5) */
 const NS='KC S-1004 · nền tầng hầm, nắp bể nước · cote −3,350',RS='KC S-1013 · sàn ngoài nhà trên hầm (D=150–200)';
 add(B0,'slab','slab',23.7,0,FL-.2,27.0,24.9,FL,'Nền tầng hầm · dải phía trục 5',NS,20,0xbcc2c6);
-add(B0,'slab','slab',-1.11,22.4,FL-.2,23.7,24.9,FL,'Nền tầng hầm · dải phía trục C',NS,20,0xbcc2c6);
+add(B0,'slab','slab',8.9,22.4,FL-.2,23.7,24.9,FL,'Nền tầng hầm · dải phía trục C',NS,20,0xbcc2c6);
 if(typeof access!=='undefined'){
  add(access,'slab','slab',23.6,-4.6,-.22,27.15,24.9,-.02,'Sàn mái hầm · dải phía trục 5 · D=150',RS,52,0xc9ccc5);
  add(access,'slab','slab',-1.11,22.3,-.22,23.6,24.9,-.02,'Sàn mái hầm · dải phía trục C · D=150',RS,52,0xc9ccc5);
@@ -44,13 +45,30 @@ add(FD,'foundation','slab',-1.51,-4.6,RAFT-.4,27.0,24.9,RAFT,'Đáy bể nước
 // Vách ngăn chính của bể: dầm móng sâu GMY-4 1000×2300 sát trục 1 (ngăn khối mở rộng / khối chính)
 add(FD,'foundation','wall',-1.1,-4.6,RAFT,-.1,14.0,FL-.2,'Vách ngăn bể · dầm móng GMY-4 1000×2300',GM,22,0x8fa0aa);
 
-/* 4. Bể tự hoại / XLNT phía trục C (3 ngăn, vách VBN dày 300, đáy −4,550) */
-const BN='KC thép 026 · S-5021 vách bể tự hoại, XLNT VBN · Ø12 a150 · đáy dày 300 −4,550';
-const zA=22.55,zB=24.85,xL=.2,xR=11.6;
-add(FD,'foundation','slab',xL,zA,-4.85,xR,zB,-4.55,'Đáy bể tự hoại / XLNT · D=300 · −4,550',BN,26,0x7f8f99);
-for(const [x0,x1] of [[xL,xL+.3],[3.85,4.15],[4.8,5.1],[7.85,8.15],[8.65,8.95],[xR-.3,xR]])
- add(FD,'foundation','wall',x0,zA,-4.55,x1,zB,FL-.2,'Vách bể tự hoại / XLNT VBN',BN,26,0x8fa0aa);
-add(FD,'foundation','wall',xL,zA,-4.55,xR,zA+.3,FL-.2,'Vách bể tự hoại / XLNT VBN',BN,26,0x8fa0aa);
+/* 4. Bể tự hoại / bể xử lý nước thải (bể phốt): 7 ngăn theo mặt bằng tầng hầm A-1004
+   B01 5,4 m² · B02 3,5 m² · B03 2,9 m² dọc mép trái khối chính (trái trục 1, giữa B–C);
+   TH01 4,3 · TH02 7,3 · TH03 3,6 · TH04 3,1 m² dọc mép hầm phía trục C (giữa trục 1–3).
+   Kết cấu theo KC thép 026 (S-5021) vách VBN: BTCT, Ø12 a150 hai lớp; đáy D=300 cote −4,550 (S-1003).
+   Vách VBN theo bản vẽ lên tới +1,400; mô hình dừng dưới sàn sân ±0,000. */
+const BN='KC thép 026 · S-5021 vách bể tự hoại, XLNT (VBN) Ø12 a150 · A-1004 vị trí ngăn bể · S-1003 đáy D=300 −4,550';
+for(const m of [...objects]){const n=m.userData.name||'';if(/^Lối tiếp cận kỹ thuật hầm/.test(n)&&m.userData.level===0){removeV4(m);}}
+add(B0,'slab','slab',.1,21.5,FL-.2,13.4,22.0,FL,'Lối tiếp cận kỹ thuật hầm · trước ngăn bể TH',NS,20,0xbcc2c6);
+add(B0,'slab','slab',8.9,22.0,FL-.2,13.4,23.5,FL,'Lối tiếp cận kỹ thuật hầm · KT',NS,20,0xbcc2c6);
+add(B0,'slab','slab',-1.11,14.3,FL-.2,-.1,15.4,FL,'Nền tầng hầm · dải mép trái khối chính',NS,20,0xbcc2c6);
+const T=.25,TB=-4.55,TT=-.22,CELLS=[['B03 · 2,9 m²',-1.11,.1,15.4,18.2],['B02 · 3,5 m²',-1.11,.1,18.2,20.7],['B01 · 5,4 m²',-1.11,.7,20.7,24.9],
+ ['TH04 · 3,1 m²',.7,2.25,22.0,24.9],['TH03 · 3,6 m²',2.25,3.9,22.0,24.9],['TH02 · 7,3 m²',3.9,7.1,22.0,24.9],['TH01 · 4,3 m²',7.1,8.9,22.0,24.9]];
+const TANK=[];
+add(B0,'slab','slab',-1.11,15.4,TB-.3,.7,24.9,TB,'Đáy bể tự hoại B01–B03 · D=300 · −4,550',BN,26,0x7f8f99);
+add(B0,'slab','slab',.7,22.0,TB-.3,8.9,24.9,TB,'Đáy bể tự hoại TH01–TH04 · D=300 · −4,550',BN,26,0x7f8f99);
+for(const [n,x0,x1,z0,z1] of CELLS){const nm='Vách bể tự hoại '+n.split(' ')[0]+' · VBN',c=0x98a7b0;
+ TANK.push(add(B0,'rcwall','wall',x0,z0,TB,x0+T,z1,TT,nm,BN,26,c),add(B0,'rcwall','wall',x1-T,z0,TB,x1,z1,TT,nm,BN,26,c),
+  add(B0,'rcwall','wall',x0,z0,TB,x1,z0+T,TT,nm,BN,26,c),add(B0,'rcwall','wall',x0,z1-T,TB,x1,z1,TT,nm,BN,26,c));
+ // nước thải trong ngăn bể (chỉ để nhận biết, không phải cấu kiện)
+ const w=new THREE.Mesh(new THREE.BoxGeometry(x1-x0-2*T,.02,z1-z0-2*T),new THREE.MeshStandardMaterial({color:0x5d6b3a,roughness:.3,transparent:true,opacity:.75,clippingPlanes:[cutPlane]}));
+ w.position.set((x0+x1)/2,-3.75,(z0+z1)/2);w.userData={basement26:true,name:'Bể tự hoại '+n};w.raycast=()=>{};B0.add(w);
+ const lbl=document.createElement('canvas');lbl.width=256;lbl.height=96;const g=lbl.getContext('2d');g.fillStyle='#2a6f97';g.fillRect(0,0,256,96);g.fillStyle='#fff';g.font='bold 34px Arial';g.textAlign='center';g.fillText(n.split(' ')[0],128,44);g.font='22px Arial';g.fillText('Bể tự hoại · '+n.split('· ')[1],128,80);
+ const tx=new THREE.CanvasTexture(lbl);tx.colorSpace=THREE.SRGBColorSpace;const sp=new THREE.Mesh(new THREE.PlaneGeometry(1.1,.41),new THREE.MeshBasicMaterial({map:tx,transparent:true,clippingPlanes:[cutPlane]}));
+ sp.rotation.x=-Math.PI/2;sp.position.set((x0+x1)/2,-3.2,(z0+z1)/2);sp.userData={basement26:true};B0.add(sp);}
 
 /* 5. Hố bơm chìm VBC1 (góc khối mở rộng), VBC2 (cạnh lõi, giữa trục 2–3) */
 const VB='KC thép 026 · S-5021 vách hố bơm chìm VBC1 / VBC2 · Ø12 a200';
@@ -64,6 +82,6 @@ const prev=sync;sync=function(){prev();const rebar=state.mode==='rebar',ghost=re
  for(const m of made){const x=m.material;if(x.userData.b26===undefined)x.userData.b26={o:x.opacity,t:x.transparent,d:x.depthWrite};const o=x.userData.b26;
   x.transparent=ghost||o.t;x.opacity=ghost?.22:o.o;x.depthWrite=ghost?false:o.d;}
  if(rebar)for(const m of objects)if(m.userData.level===-3&&FIN.test(m.userData.name||''))m.visible=false;};
-window.AVC_BASEMENT26={made,note:NOTE};
+window.AVC_BASEMENT26={made,note:NOTE,tanks:CELLS};
 if(typeof needsRender!=='undefined')needsRender=true;
 })();
